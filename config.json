@@ -429,18 +429,6 @@
             "created_at": 1796828408,
             "label": "",
             "enabled": true
-        },
-        {
-            "id": "site-verify-1796957358",
-            "key_hash": "85b39c0f1185a95de7bf151c95877d8ad7e5f6084ec1a40b9bc9a478984c974a",
-            "days": 2,
-            "limit": 1,
-            "used": 0,
-            "devices": [],
-            "expires_at": 1797206399,
-            "created_at": 1796957358,
-            "label": "site verify",
-            "enabled": true
         }
     ]
 }

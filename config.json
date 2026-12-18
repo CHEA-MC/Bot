@@ -1,532 +1,532 @@
 {
-  "version": 1,
-  "name": "MKG TUNNEL catalogue",
-  "update_interval": 3600,
-  "servers": [
-    {
-      "id": "V1",
-      "name": "⚡ 𝟏 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "fastdns",
-      "address": "129.121.128.118",
-      "port": 53,
-      "tier": "premium",
-      "config": {
-        "local_port": 8080,
-        "dns_resolver": "129.121.128.118",
-        "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1000\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
-      },
-      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
-    },
-    {
-      "id": "server-2",
-      "name": "⚡ 𝟐 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "",
-      "protocol": "fastdns",
-      "address": "129.121.128.118",
-      "port": 53,
-      "tier": "premium",
-      "config": {
-        "local_port": 8080,
-        "dns_resolver": "129.121.128.118:53",
-        "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1000\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
-      },
-      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
-    },
-    {
-      "id": "server-3",
-      "name": "⚡ 𝟑 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "fastdns",
-      "address": "129.121.128.118",
-      "port": 53,
-      "tier": "premium",
-      "config": {
-        "local_port": 8080,
-        "dns_resolver": "129.121.128.118:53",
-        "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1000\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
-      },
-      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
-    },
-    {
-      "id": "server-4",
-      "name": "⚡ 𝟒 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "fastdns",
-      "address": "129.121.128.118",
-      "port": 53,
-      "tier": "premium",
-      "config": {
-        "local_port": 8080,
-        "dns_resolver": "129.121.128.118:53",
-        "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1000\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
-      },
-      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
-    },
-    {
-      "id": "server-5",
-      "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇰🇭",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "kh.khmer.qzz.io",
-      "port": 443,
-      "tier": "premium",
-      "config": {
-        "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
-        "security": "tls",
-        "network": "grpc",
-        "service_name": "mekong",
-        "host": "kh.khmer.qzz.io",
-        "sni": "kh.khmer.qzz.io"
-      },
-      "icon": "https://cdn-icons-png.flaticon.com/512/197/197505.png"
-    },
-    {
-      "id": "server-6",
-      "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇹🇭",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "th.khmer.qzz.io",
-      "port": 443,
-      "tier": "premium",
-      "config": {
-        "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
-        "security": "tls",
-        "network": "grpc",
-        "path": "/",
-        "service_name": "mekong",
-        "host": "th.khmer.qzz.io",
-        "sni": "th.khmer.qzz.io"
-      },
-      "icon": "https://cdn-icons-png.flaticon.com/512/323/323281.png"
-    },
-    {
-      "id": "server-7",
-      "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇸🇬",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "sg.khmer.qzz.io",
-      "port": 443,
-      "tier": "premium",
-      "config": {
-        "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
-        "security": "tls",
-        "network": "grpc",
-        "path": "/",
-        "service_name": "mekong",
-        "host": "sg.khmer.qzz.io",
-        "sni": "sg.khmer.qzz.io"
-      },
-      "icon": "https://cdn-icons-png.flaticon.com/512/11654/11654477.png"
-    },
-    {
-      "id": "server-8",
-      "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇻🇳",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "vless",
-      "address": "vn.khmer.qzz.io",
-      "port": 443,
-      "tier": "premium",
-      "config": {
-        "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
-        "security": "tls",
-        "network": "grpc",
-        "path": "/",
-        "service_name": "mekong",
-        "host": "vn.khmer.qzz.io",
-        "sni": "vn.khmer.qzz.io"
-      },
-      "icon": "https://cdn-icons-png.flaticon.com/512/323/323319.png"
-    },
-    {
-      "id": "server-10",
-      "name": "⚡ 𝟓 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
-      "country": "Unknown",
-      "country_code": "",
-      "protocol": "fastdns",
-      "address": "129.121.128.118",
-      "port": 53,
-      "tier": "premium",
-      "config": {
-        "local_port": 8080,
-        "dns_resolver": "129.121.128.118:53",
-        "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1000\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
-      },
-      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
-    }
-  ],
-  "networks": [
-    {
-      "id": "cambodia-metfone-5g",
-      "name": "Cambodia Metfone 5G",
-      "address": "172.64.151.167",
-      "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
-    },
-    {
-      "id": "cambodia-metfone-5g-2",
-      "name": "Cambodia Metfone 5G",
-      "address": "104.18.36.89",
-      "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
-    },
-    {
-      "id": "cambodia-metfone-5g---mlbb",
-      "name": "Cambodia Metfone 5G - MLBB",
-      "address": "104.16.125.32",
-      "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
-    },
-    {
-      "id": "cambodia-cellcard-ao5g",
-      "name": "Cambodia Cellcard AO5G",
-      "address": "cdn.yellowmessenger.com",
-      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStwzR2KgukI5SgSlrd-GOj3Ep5hY9joMmVxhaKFhMZaw&s=10"
-    }
-  ],
-  "khrq-key": "sk_745703f88d04abd8f7ab266003671295146f621d37a78dcb",
-  "config_version": "10",
-  "update_notes": "?????? Premium ?????????????????????????????????????????? ??????????????? gRPC serviceName ????????????????????????????????????",
-  "updated_at": "2026-12-12T10:43:56+00:00",
-  "apk_version": "1.0.3",
-  "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.3-final.apk",
-  "update_messages": "apk Update Luna Server",
-  "premium_keys": [
-    {
-      "id": "0ee7e66883ec",
-      "key_hash": "04afd60d17408b731eea464f431501f53b3592c721e5d5993a1e980091eaaa90",
-      "days": 30,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "254eac37-2f01-4d7f-bff3-210682e9db5c"
-      ],
-      "expires_at": 1798131599,
-      "created_at": 1795489665,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "d9483ae4d584",
-      "key_hash": "b10af3fd521a0104491357d2302f738b483d16e3609ce8ecf12ad305ca7ae424",
-      "days": 347,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "c8c98ab9-c307-46de-ab76-e0297dc05ce0"
-      ],
-      "expires_at": 1798131599,
-      "created_at": 1795489741,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "5ea3d65d79d3",
-      "key_hash": "2422f97f80063e3aa68ae32ed82bbeef24f79a05078f45d9cb00a2f142f1af71",
-      "days": 30,
-      "limit": 30,
-      "used": 30,
-      "devices": [
-        "76e85d9f-02d8-4695-84d9-4d5548e8fabf",
-        "008bd0ec-0b8f-4cbd-9962-330a5bfd2553",
-        "602dbfef-f53c-4905-bcae-851b7cd4db76",
-        "29e8bdd0-380d-48ed-9969-363d3a264f18",
-        "b9aee5a2-0326-447a-b115-10ea84c5905a",
-        "2ad6945f-9c19-4961-bbe5-bdd7bc9374b1",
-        "281c4357-8fd9-45bc-b333-76b294c22f1b",
-        "56f4530a-3018-4868-82e4-4a1d922c8dc1",
-        "434344b6-240e-4787-8f3d-e54acf2804b9",
-        "f8ce5bff-6aeb-408f-b994-2dc485461dbf",
-        "66bf3233-3362-4a55-9f67-3792366225e3",
-        "dbe087c7-c915-4f03-878a-2cdb70d37eec",
-        "6fdf145c-1c10-4243-a447-d89ffce528e6",
-        "224fd33a-b488-44a3-afe6-42a8538ec0ff",
-        "451920e1-65ef-457f-8c90-c54979a52a6c",
-        "1ffd6edd-1bbc-42a9-a1e9-0e0afae273f0",
-        "1f927f5f-f5b7-4171-8649-0381557630bc",
-        "baf203d1-aa34-48e9-8aaf-152cc3520df7",
-        "fb9b1bda-5b82-4f6a-8e9e-6d81cdf8e53f",
-        "20b6960b-9935-43ff-b7c5-0166fc716e92",
-        "0e5d9b3e-bb8a-43c2-8de7-15359b419af1",
-        "2d2e399c-a789-4ced-b918-0e704d53570d",
-        "2c4fdd41-a601-4ffd-9ee2-68c9940cd366",
-        "2d41b389-3563-43fe-a177-359670ae2869",
-        "07f7a9f1-1cef-4d3e-8643-655a5e971843",
-        "32be9e94-9135-4c11-87e0-1f22062a1a51",
-        "df67e4f8-04af-4cbe-9d97-b253a1e74617",
-        "e8926cbe-b484-4280-9fb1-bc34a2398037",
-        "c505a4de-45d5-4bc7-a7de-23726eae3301",
-        "e661b57f-0fe6-4c9a-aaf8-c38e8a7996de"
-      ],
-      "expires_at": 1798217999,
-      "created_at": 1795499121,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "82c2e76174e0",
-      "key_hash": "1303154572b764b2092701d63a1e456e36d39319e47ffeb9b51fdfa39d41af3e",
-      "days": 30,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "224fd33a-b488-44a3-afe6-42a8538ec0ff"
-      ],
-      "expires_at": 1798131599,
-      "created_at": 1795502954,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "4761d7400114",
-      "key_hash": "d792fd9c0bc9d1709e37766efcaab8a25b5319f063b2e96f3b271fc59ce36d01",
-      "days": 365,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "b1e02cb5-0379-42d8-b982-86324e4a8a0d"
-      ],
-      "expires_at": 1798217999,
-      "created_at": 1795585195,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "7b25a1710155",
-      "key_hash": "427d27fcfc48add57180cfbf603b8787180e6ac4f19011b99fc51ff18041aea8",
-      "days": 30,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "dad1c82d-78f7-4982-a8a3-98f7dc904e0f"
-      ],
-      "expires_at": 1798390799,
-      "created_at": 1795747341,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "8c02351e1494",
-      "key_hash": "068bb6553d21325d32f123a1d96c167a8d518297e62510ca1915ee2dd2340849",
-      "days": 8,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "11f42756-b998-4565-a661-fc982b3cfe0a"
-      ],
-      "expires_at": 1798390799,
-      "created_at": 1795755524,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "a2b27f423b3d",
-      "key_hash": "7ffa9a8ed1bf6d6bec501d541536170e5bd67feb12a397a2aeb1a1b5c782943c",
-      "days": 30,
-      "limit": 5,
-      "used": 5,
-      "devices": [
-        "4ecb1369-e5eb-439c-b892-4dbe180ab0f5",
-        "3cbed38f-11f5-4ba6-a558-dc7c50f5ef55",
-        "3f4dd5ff-49fe-4995-a51f-82bf4486a49a",
-        "d0abbca0-d7ac-438d-a0f5-e8c4ee65bc6d",
-        "04bd3109-d403-4cfc-a2bd-698d05d2ce35"
-      ],
-      "expires_at": 1799513999,
-      "created_at": 1795768473,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "3e69afc96885",
-      "key_hash": "4b0dae449d5f9d63b0886cfbed20a58a43ca0aea17565117e6b68af128d7cd82",
-      "days": 30,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "5e89a277-7033-43b7-9e58-449cba7128ca"
-      ],
-      "expires_at": 1798477199,
-      "created_at": 1795861759,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "caee65fc22f9",
-      "key_hash": "19cb6a7612b0846990916c9a21f527b29f85471e39544b1c94ed693cd493d8b9",
-      "days": 365,
-      "limit": 99,
-      "used": 8,
-      "devices": [
-        "69ec3fe6-f03a-4a6b-8284-7e842b433228",
-        "9e93bf93-1840-4ef9-b41c-c9120798c251",
-        "2c397a8a-3c75-4f56-86b2-25b5d6013df2",
-        "4f972eb6-2af6-43c6-80e0-3c8220f3e661",
-        "fbaab258-6169-43df-844f-3dd1bbe32657",
-        "ea086c90-88c7-4d0e-8f25-b44eb522c4bd",
-        "355cd8c1-c372-4dc8-a92b-8d9b70c82807",
-        "a1ff1440-31b3-4cb6-81be-1d7e27367fce"
-      ],
-      "expires_at": 1798649999,
-      "created_at": 1796035430,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "4fcceefc3ccb",
-      "key_hash": "2132e953bc3731b91183ad06d607041c63faddc371fa78e3ca1542860943e77f",
-      "days": 7,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "bc8a8276-97f9-47e7-8ebb-09debf6a1da0"
-      ],
-      "expires_at": 1798649999,
-      "created_at": 1796051625,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "861f7a99aa06",
-      "key_hash": "f5f1055c30f521c3c49c732ed8f6399c15d5507a375e99068a0159fe8def92b3",
-      "days": 7,
-      "limit": 1,
-      "used": 0,
-      "devices": [],
-      "expires_at": 1798649999,
-      "created_at": 1796054742,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "c7a55d923393",
-      "key_hash": "35ff2f19749b849ac0c9179ffc382ca1d1baf8937ae99aab947754fb9afb24d6",
-      "days": 30,
-      "limit": 1,
-      "used": 0,
-      "devices": [],
-      "expires_at": 1798995599,
-      "created_at": 1796371901,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "3c181f19b3dc",
-      "key_hash": "fa19565d50e57e06bfd624771d4bd4b184ab1102f2d22330c2f749f47b7017e7",
-      "days": 15,
-      "limit": 99,
-      "used": 8,
-      "devices": [
-        "dbdb3ab2-a91b-427f-ba07-7414e40eac15",
-        "405cefce-552b-436b-9c5a-50f349bd3fa6",
-        "6cb88ec7-7cfd-423e-b86a-22fa19b7cc85",
-        "df3aa8e3-66eb-4fd1-a30c-786d48123f4f",
-        "dc06ff8e-f42f-4a18-804c-b86073a3eab7",
-        "fdb6d8c5-84f4-47e5-8ec2-d3c97376841d",
-        "aa297d6a-66a4-49f1-9cf2-bcb878a7fb54",
-        "24bf133e-9459-49bb-9a8a-0fc1e4174699"
-      ],
-      "expires_at": 1799427599,
-      "created_at": 1796828408,
-      "label": "",
-      "enabled": true
-    },
-    {
-      "id": "tg50238-5017e478",
-      "key_hash": "3a9917c42085fb366d1712d4dc187e994bc854991bcf506868c947a398c0949f",
-      "days": 7,
-      "limit": 1,
-      "used": 0,
-      "devices": [],
-      "expires_at": 1828544399,
-      "created_at": 1796964313,
-      "label": "TG 5039150238",
-      "enabled": true
-    },
-    {
-      "id": "tg50238-abd74086",
-      "key_hash": "61c7833d60dc3e0b845b93de728df035bba33c51a59007054a060d5c4b36cfb1",
-      "days": 7,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "926cd5bc-47d8-41c8-98aa-9afabf5c57af"
-      ],
-      "expires_at": 1828544399,
-      "created_at": 1796964348,
-      "label": "TG 5039150238",
-      "enabled": true
-    },
-    {
-      "id": "tg21281-d670274d",
-      "key_hash": "3f4a9e6d3d4605475f2782310e127a408f760bc88ebf3c2db21af5e337552ee5",
-      "days": 7,
-      "limit": 1,
-      "used": 0,
-      "devices": [],
-      "expires_at": 1828544399,
-      "created_at": 1796976921,
-      "label": "TG 7793121281",
-      "enabled": true
-    },
-    {
-      "id": "tg50238-b8489dd2",
-      "key_hash": "ec68440c8720f6a770bcf33e838ded1b1d5c7e47d0e5036c69c577d609525bf3",
-      "days": 7,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "9ece5f65-9163-4f3d-8825-30c60d96afff"
-      ],
-      "expires_at": 1828630799,
-      "created_at": 1797082625,
-      "label": "TG 5039150238",
-      "enabled": true
-    },
-    {
-      "id": "tg11019-1898940b",
-      "key_hash": "841b4b17726ad63131d62ac4621b53ed1febb8451738dc3c3b9c552ec684ac49",
-      "days": 15,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "72bf7dc3-f6c9-4906-b747-1daf681d8d01"
-      ],
-      "expires_at": 1828717199,
-      "created_at": 1797123851,
-      "label": "TG 7913211019",
-      "enabled": true
-    },
-    {
-      "id": "tg61901-ebb55b16",
-      "key_hash": "eb42c32c34adfcd141c58927994a55369af85a48d70e8b6f838ecb984c3428dd",
-      "days": 7,
-      "limit": 1,
-      "used": 0,
-      "devices": [],
-      "expires_at": 1828803599,
-      "created_at": 1797217245,
-      "label": "TG 5553461901",
-      "enabled": true
-    },
-    {
-      "id": "tg50238-c229ec07",
-      "key_hash": "1d5074b746fac8af413d516fdd15b904da0df946faafbdc224baa4be2f459d68",
-      "days": 30,
-      "limit": 1,
-      "used": 1,
-      "devices": [
-        "d33f96d2-cd65-44d4-8e54-084da7403303"
-      ],
-      "expires_at": 1828803599,
-      "created_at": 1797244292,
-      "label": "TG 5039150238",
-      "enabled": true
-    }
-  ]
+    "version": 1,
+    "name": "MKG TUNNEL catalogue",
+    "update_interval": 3600,
+    "servers": [
+        {
+            "id": "V1",
+            "name": "⚡ 𝟏 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Thailand 🇹🇭",
+            "country_code": "TH",
+            "protocol": "fastdns",
+            "address": "129.121.128.118",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "129.121.128.118",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-2",
+            "name": "⚡ 𝟐 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Cambodia 🇰🇭",
+            "country_code": "",
+            "protocol": "fastdns",
+            "address": "129.121.128.118",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "129.121.128.118:53",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-3",
+            "name": "⚡ 𝟑 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Singapore 🇸🇬",
+            "country_code": "SG",
+            "protocol": "fastdns",
+            "address": "129.121.128.118",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "129.121.128.118:53",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-4",
+            "name": "⚡ 𝟒 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Vietnam 🇻🇳",
+            "country_code": "VN",
+            "protocol": "fastdns",
+            "address": "129.121.128.118",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "129.121.128.118:53",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-5",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇰🇭",
+            "country": "Cambodia 🇰🇭",
+            "country_code": "KH",
+            "protocol": "vless",
+            "address": "kh.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "service_name": "mekong",
+                "host": "kh.khmer.qzz.io",
+                "sni": "kh.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/197/197505.png"
+        },
+        {
+            "id": "server-6",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇹🇭",
+            "country": "Thailand 🇹🇭",
+            "country_code": "TH",
+            "protocol": "vless",
+            "address": "th.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "path": "/",
+                "service_name": "mekong",
+                "host": "th.khmer.qzz.io",
+                "sni": "th.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/323/323281.png"
+        },
+        {
+            "id": "server-7",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇸🇬",
+            "country": "Singapore 🇸🇬",
+            "country_code": "SG",
+            "protocol": "vless",
+            "address": "sg.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "path": "/",
+                "service_name": "mekong",
+                "host": "sg.khmer.qzz.io",
+                "sni": "sg.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/11654/11654477.png"
+        },
+        {
+            "id": "server-8",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇻🇳",
+            "country": "Vietnam 🇻🇳",
+            "country_code": "VN",
+            "protocol": "vless",
+            "address": "vn.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "path": "/",
+                "service_name": "mekong",
+                "host": "vn.khmer.qzz.io",
+                "sni": "vn.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/323/323319.png"
+        },
+        {
+            "id": "server-10",
+            "name": "⚡ 𝟓 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Unknown",
+            "country_code": "",
+            "protocol": "fastdns",
+            "address": "129.121.128.118",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "129.121.128.118:53",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        }
+    ],
+    "networks": [
+        {
+            "id": "cambodia-metfone-5g",
+            "name": "Cambodia Metfone 5G",
+            "address": "172.64.151.167",
+            "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
+        },
+        {
+            "id": "cambodia-metfone-5g-2",
+            "name": "Cambodia Metfone 5G",
+            "address": "104.18.36.89",
+            "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
+        },
+        {
+            "id": "cambodia-metfone-5g---mlbb",
+            "name": "Cambodia Metfone 5G - MLBB",
+            "address": "104.16.125.32",
+            "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
+        },
+        {
+            "id": "cambodia-cellcard-ao5g",
+            "name": "Cambodia Cellcard AO5G",
+            "address": "cdn.yellowmessenger.com",
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStwzR2KgukI5SgSlrd-GOj3Ep5hY9joMmVxhaKFhMZaw&s=10"
+        }
+    ],
+    "khrq-key": "sk_745703f88d04abd8f7ab266003671295146f621d37a78dcb",
+    "config_version": "10",
+    "update_notes": "?????? Premium ?????????????????????????????????????????? ??????????????? gRPC serviceName ????????????????????????????????????",
+    "updated_at": "2026-12-12T10:43:56+00:00",
+    "apk_version": "1.0.3",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.3-final.apk",
+    "update_messages": "apk Update Luna Server",
+    "premium_keys": [
+        {
+            "id": "0ee7e66883ec",
+            "key_hash": "04afd60d17408b731eea464f431501f53b3592c721e5d5993a1e980091eaaa90",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "254eac37-2f01-4d7f-bff3-210682e9db5c"
+            ],
+            "expires_at": 1798131599,
+            "created_at": 1795489665,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "d9483ae4d584",
+            "key_hash": "b10af3fd521a0104491357d2302f738b483d16e3609ce8ecf12ad305ca7ae424",
+            "days": 347,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "c8c98ab9-c307-46de-ab76-e0297dc05ce0"
+            ],
+            "expires_at": 1798131599,
+            "created_at": 1795489741,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "5ea3d65d79d3",
+            "key_hash": "2422f97f80063e3aa68ae32ed82bbeef24f79a05078f45d9cb00a2f142f1af71",
+            "days": 30,
+            "limit": 30,
+            "used": 30,
+            "devices": [
+                "76e85d9f-02d8-4695-84d9-4d5548e8fabf",
+                "008bd0ec-0b8f-4cbd-9962-330a5bfd2553",
+                "602dbfef-f53c-4905-bcae-851b7cd4db76",
+                "29e8bdd0-380d-48ed-9969-363d3a264f18",
+                "b9aee5a2-0326-447a-b115-10ea84c5905a",
+                "2ad6945f-9c19-4961-bbe5-bdd7bc9374b1",
+                "281c4357-8fd9-45bc-b333-76b294c22f1b",
+                "56f4530a-3018-4868-82e4-4a1d922c8dc1",
+                "434344b6-240e-4787-8f3d-e54acf2804b9",
+                "f8ce5bff-6aeb-408f-b994-2dc485461dbf",
+                "66bf3233-3362-4a55-9f67-3792366225e3",
+                "dbe087c7-c915-4f03-878a-2cdb70d37eec",
+                "6fdf145c-1c10-4243-a447-d89ffce528e6",
+                "224fd33a-b488-44a3-afe6-42a8538ec0ff",
+                "451920e1-65ef-457f-8c90-c54979a52a6c",
+                "1ffd6edd-1bbc-42a9-a1e9-0e0afae273f0",
+                "1f927f5f-f5b7-4171-8649-0381557630bc",
+                "baf203d1-aa34-48e9-8aaf-152cc3520df7",
+                "fb9b1bda-5b82-4f6a-8e9e-6d81cdf8e53f",
+                "20b6960b-9935-43ff-b7c5-0166fc716e92",
+                "0e5d9b3e-bb8a-43c2-8de7-15359b419af1",
+                "2d2e399c-a789-4ced-b918-0e704d53570d",
+                "2c4fdd41-a601-4ffd-9ee2-68c9940cd366",
+                "2d41b389-3563-43fe-a177-359670ae2869",
+                "07f7a9f1-1cef-4d3e-8643-655a5e971843",
+                "32be9e94-9135-4c11-87e0-1f22062a1a51",
+                "df67e4f8-04af-4cbe-9d97-b253a1e74617",
+                "e8926cbe-b484-4280-9fb1-bc34a2398037",
+                "c505a4de-45d5-4bc7-a7de-23726eae3301",
+                "e661b57f-0fe6-4c9a-aaf8-c38e8a7996de"
+            ],
+            "expires_at": 1798217999,
+            "created_at": 1795499121,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "82c2e76174e0",
+            "key_hash": "1303154572b764b2092701d63a1e456e36d39319e47ffeb9b51fdfa39d41af3e",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "224fd33a-b488-44a3-afe6-42a8538ec0ff"
+            ],
+            "expires_at": 1798131599,
+            "created_at": 1795502954,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "4761d7400114",
+            "key_hash": "d792fd9c0bc9d1709e37766efcaab8a25b5319f063b2e96f3b271fc59ce36d01",
+            "days": 365,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "b1e02cb5-0379-42d8-b982-86324e4a8a0d"
+            ],
+            "expires_at": 1798217999,
+            "created_at": 1795585195,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "7b25a1710155",
+            "key_hash": "427d27fcfc48add57180cfbf603b8787180e6ac4f19011b99fc51ff18041aea8",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "dad1c82d-78f7-4982-a8a3-98f7dc904e0f"
+            ],
+            "expires_at": 1798390799,
+            "created_at": 1795747341,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "8c02351e1494",
+            "key_hash": "068bb6553d21325d32f123a1d96c167a8d518297e62510ca1915ee2dd2340849",
+            "days": 8,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "11f42756-b998-4565-a661-fc982b3cfe0a"
+            ],
+            "expires_at": 1798390799,
+            "created_at": 1795755524,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "a2b27f423b3d",
+            "key_hash": "7ffa9a8ed1bf6d6bec501d541536170e5bd67feb12a397a2aeb1a1b5c782943c",
+            "days": 30,
+            "limit": 5,
+            "used": 5,
+            "devices": [
+                "4ecb1369-e5eb-439c-b892-4dbe180ab0f5",
+                "3cbed38f-11f5-4ba6-a558-dc7c50f5ef55",
+                "3f4dd5ff-49fe-4995-a51f-82bf4486a49a",
+                "d0abbca0-d7ac-438d-a0f5-e8c4ee65bc6d",
+                "04bd3109-d403-4cfc-a2bd-698d05d2ce35"
+            ],
+            "expires_at": 1799513999,
+            "created_at": 1795768473,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "3e69afc96885",
+            "key_hash": "4b0dae449d5f9d63b0886cfbed20a58a43ca0aea17565117e6b68af128d7cd82",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "5e89a277-7033-43b7-9e58-449cba7128ca"
+            ],
+            "expires_at": 1798477199,
+            "created_at": 1795861759,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "caee65fc22f9",
+            "key_hash": "19cb6a7612b0846990916c9a21f527b29f85471e39544b1c94ed693cd493d8b9",
+            "days": 365,
+            "limit": 99,
+            "used": 8,
+            "devices": [
+                "69ec3fe6-f03a-4a6b-8284-7e842b433228",
+                "9e93bf93-1840-4ef9-b41c-c9120798c251",
+                "2c397a8a-3c75-4f56-86b2-25b5d6013df2",
+                "4f972eb6-2af6-43c6-80e0-3c8220f3e661",
+                "fbaab258-6169-43df-844f-3dd1bbe32657",
+                "ea086c90-88c7-4d0e-8f25-b44eb522c4bd",
+                "355cd8c1-c372-4dc8-a92b-8d9b70c82807",
+                "a1ff1440-31b3-4cb6-81be-1d7e27367fce"
+            ],
+            "expires_at": 1798649999,
+            "created_at": 1796035430,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "4fcceefc3ccb",
+            "key_hash": "2132e953bc3731b91183ad06d607041c63faddc371fa78e3ca1542860943e77f",
+            "days": 7,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "bc8a8276-97f9-47e7-8ebb-09debf6a1da0"
+            ],
+            "expires_at": 1798649999,
+            "created_at": 1796051625,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "861f7a99aa06",
+            "key_hash": "f5f1055c30f521c3c49c732ed8f6399c15d5507a375e99068a0159fe8def92b3",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1798649999,
+            "created_at": 1796054742,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "c7a55d923393",
+            "key_hash": "35ff2f19749b849ac0c9179ffc382ca1d1baf8937ae99aab947754fb9afb24d6",
+            "days": 30,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1798995599,
+            "created_at": 1796371901,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "3c181f19b3dc",
+            "key_hash": "fa19565d50e57e06bfd624771d4bd4b184ab1102f2d22330c2f749f47b7017e7",
+            "days": 15,
+            "limit": 99,
+            "used": 8,
+            "devices": [
+                "dbdb3ab2-a91b-427f-ba07-7414e40eac15",
+                "405cefce-552b-436b-9c5a-50f349bd3fa6",
+                "6cb88ec7-7cfd-423e-b86a-22fa19b7cc85",
+                "df3aa8e3-66eb-4fd1-a30c-786d48123f4f",
+                "dc06ff8e-f42f-4a18-804c-b86073a3eab7",
+                "fdb6d8c5-84f4-47e5-8ec2-d3c97376841d",
+                "aa297d6a-66a4-49f1-9cf2-bcb878a7fb54",
+                "24bf133e-9459-49bb-9a8a-0fc1e4174699"
+            ],
+            "expires_at": 1799427599,
+            "created_at": 1796828408,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-5017e478",
+            "key_hash": "3a9917c42085fb366d1712d4dc187e994bc854991bcf506868c947a398c0949f",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1828544399,
+            "created_at": 1796964313,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-abd74086",
+            "key_hash": "61c7833d60dc3e0b845b93de728df035bba33c51a59007054a060d5c4b36cfb1",
+            "days": 7,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "926cd5bc-47d8-41c8-98aa-9afabf5c57af"
+            ],
+            "expires_at": 1828544399,
+            "created_at": 1796964348,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg21281-d670274d",
+            "key_hash": "3f4a9e6d3d4605475f2782310e127a408f760bc88ebf3c2db21af5e337552ee5",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1828544399,
+            "created_at": 1796976921,
+            "label": "TG 7793121281",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-b8489dd2",
+            "key_hash": "ec68440c8720f6a770bcf33e838ded1b1d5c7e47d0e5036c69c577d609525bf3",
+            "days": 7,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "9ece5f65-9163-4f3d-8825-30c60d96afff"
+            ],
+            "expires_at": 1828630799,
+            "created_at": 1797082625,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg11019-1898940b",
+            "key_hash": "841b4b17726ad63131d62ac4621b53ed1febb8451738dc3c3b9c552ec684ac49",
+            "days": 15,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "72bf7dc3-f6c9-4906-b747-1daf681d8d01"
+            ],
+            "expires_at": 1828717199,
+            "created_at": 1797123851,
+            "label": "TG 7913211019",
+            "enabled": true
+        },
+        {
+            "id": "tg61901-ebb55b16",
+            "key_hash": "eb42c32c34adfcd141c58927994a55369af85a48d70e8b6f838ecb984c3428dd",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1828803599,
+            "created_at": 1797217245,
+            "label": "TG 5553461901",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-c229ec07",
+            "key_hash": "1d5074b746fac8af413d516fdd15b904da0df946faafbdc224baa4be2f459d68",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "d33f96d2-cd65-44d4-8e54-084da7403303"
+            ],
+            "expires_at": 1828803599,
+            "created_at": 1797244292,
+            "label": "TG 5039150238",
+            "enabled": true
+        }
+    ]
 }

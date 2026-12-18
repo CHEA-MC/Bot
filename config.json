@@ -81,6 +81,7 @@
         "security": "tls",
         "network": "grpc",
         "path": "/",
+        "service_name": "mekong",
         "host": "kh.khmer.qzz.io",
         "sni": "kh.khmer.qzz.io"
       },

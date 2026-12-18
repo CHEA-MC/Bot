@@ -80,7 +80,6 @@
         "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
         "security": "tls",
         "network": "grpc",
-        "path": "/",
         "service_name": "mekong",
         "host": "kh.khmer.qzz.io",
         "sni": "kh.khmer.qzz.io"
@@ -101,6 +100,7 @@
         "security": "tls",
         "network": "grpc",
         "path": "/",
+        "service_name": "mekong",
         "host": "th.khmer.qzz.io",
         "sni": "th.khmer.qzz.io"
       },
@@ -120,6 +120,7 @@
         "security": "tls",
         "network": "grpc",
         "path": "/",
+        "service_name": "mekong",
         "host": "sg.khmer.qzz.io",
         "sni": "sg.khmer.qzz.io"
       },
@@ -139,23 +140,11 @@
         "security": "tls",
         "network": "grpc",
         "path": "/",
+        "service_name": "mekong",
         "host": "vn.khmer.qzz.io",
         "sni": "vn.khmer.qzz.io"
       },
       "icon": "https://cdn-icons-png.flaticon.com/512/323/323319.png"
-    },
-    {
-      "id": "server-9",
-      "name": "UDP Custom - 171.244.44.251",
-      "country": "Unknown",
-      "country_code": "",
-      "protocol": "udp_custom",
-      "address": "171.244.44.251",
-      "port": 1,
-      "tier": "free",
-      "config": {
-        "ports": "1-65535"
-      }
     },
     {
       "id": "server-10",

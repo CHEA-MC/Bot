@@ -155,6 +155,22 @@
       "config": {
         "ports": "1-65535"
       }
+    },
+    {
+      "id": "server-10",
+      "name": "⚡ 𝟓 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+      "country": "Unknown",
+      "country_code": "",
+      "protocol": "fastdns",
+      "address": "5223",
+      "port": 53,
+      "tier": "premium",
+      "config": {
+        "local_port": 8080,
+        "dns_resolver": "1.1.1.1:53",
+        "ovpn": "Vv"
+      },
+      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
     }
   ],
   "networks": [

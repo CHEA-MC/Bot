@@ -161,24 +161,6 @@
                 "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\n"
             },
             "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
-        },
-        {
-            "id": "mkg-audit-1797600931",
-            "name": "Audit Test",
-            "country": "Cambodia",
-            "country_code": "KH",
-            "protocol": "vless",
-            "address": "example.com",
-            "port": 443,
-            "tier": "free",
-            "config": {
-                "uuid": "11111111-1111-4111-8111-111111111111",
-                "security": "tls",
-                "network": "grpc",
-                "service_name": "mekong",
-                "host": "example.com",
-                "sni": "example.com"
-            }
         }
     ],
     "networks": [
@@ -210,7 +192,7 @@
     "khrq-key": "sk_745703f88d04abd8f7ab266003671295146f621d37a78dcb",
     "config_version": "10",
     "update_notes": "?????? Premium ?????????????????????????????????????????? ??????????????? gRPC serviceName ????????????????????????????????????",
-    "updated_at": "2026-12-18T13:35:32+00:00",
+    "updated_at": "2026-12-18T13:35:39+00:00",
     "apk_version": "1.0.4",
     "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.4-final.apk",
     "update_messages": "MKG TUNNEL 1.0.4 — FastDNS speed tuning (>80 Mbps), automatic reconnect and OpenVPN stability fixes.",

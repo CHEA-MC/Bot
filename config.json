@@ -1,1 +1,571 @@
-{"version":1,"name":"MKG TUNNEL catalogue","update_interval":3600,"servers":[{"id":"V1","name":"⚡ 𝟏 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥","country":"Thailand 🇹🇭","country_code":"TH","protocol":"fastdns","address":"129.121.128.118","port":53,"tier":"premium","config":{"local_port":8080,"dns_resolver":"129.121.128.118","ovpn":"client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30"},"icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"},{"id":"server-2","name":"⚡ 𝟐 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥","country":"Cambodia 🇰🇭","country_code":"","protocol":"fastdns","address":"175.100.126.183","port":53,"tier":"premium","config":{"local_port":8080,"dns_resolver":"175.100.126.183:53","ovpn":"client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 175.100.126.183 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUd92gEqVcxEuEArYvL2uIhxfkOUUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxNDI1NDFaFw0zNjEy\nMTUxNDI1NDFaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQDNGXQLC5+ehU3GkXSy0QRAXckTvAUjzHpcXUSBhgvo\nQGmPPwDKXgWQpN456ED9L/mPzp3dUfHsOsINsnSCCoWErit5F+pD4F7rNNez+C5/\naTs/wiFDetb48KENq1T6pcV4zUhTvfrPWpi9/UYiBYMBUzN03GcDFNXIax/wvEoh\nNLuNd7aGyRjhBdJByHVLWgLtkVopgxB3j9royV1kSLx9wStP4ARA3a4/+THCl1Nl\n4ZPVoBARcymDrsKIiE9Ir9QWZCtMyqp5pJ8LaMa88VjlVDwQltKO5CQfI9HRUb8X\nD+Q+6wT78x2EvtoUAex4yicYmDxq4RQzPGMTvOl3BD0LAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFO0LjNW8bvAjOcXjxiOKQhQV1odEMFAGA1UdIwRJMEeAFO0LjNW8bvAj\nOcXjxiOKQhQV1odEoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghR33aASpVzE\nS4QCti8va4iHF+Q5RTAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEABYRO0G2F3V+M1RkFeI+lxjpbsXg7spDEIH7fdYsv9wWGNCcn\n26TTQh4uTQJvWjofuOcBghAkGYt81tiGP/zf3LPv+eoAKEvWlqQGVhkppRNBFZjx\ndUfYcMZwFSXc/FpwL6H7r/RuXlLZ0pWf2WY3ojPSOkkwxaZ1BKa5546kgo+TxF9O\n7kjjxksYBAn2ONJDA6tFV50TM/Bak1V9DaD7xNGH1HKr53KViaJkMT7ZVNeR8sat\nYZil+21rcSNgU1lR0KOjBIWnu4AngKorrV67SQXTrR3RqRUP8MnckMr9IVazRma5\nrjqukSfatTTxsE1svJHZkA431sKURT3Klq5vlQ==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            8f:5d:e5:80:41:29:d6:a1:15:e8:a4:df:2f:38:38:ed\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 14:25:43 2026 GMT\n            Not After : Mar 22 14:25:43 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:aa:40:11:e1:dd:92:87:21:7b:6f:f6:e6:4f:e0:\n                    19:26:89:3a:00:4b:a5:24:a4:6d:44:f7:f2:68:bf:\n                    f8:d7:81:d2:05:3b:da:e1:d9:ce:f3:e8:c6:c8:8b:\n                    0d:e7:c1:9b:87:2c:ec:4b:29:1f:a7:02:ad:54:0c:\n                    45:87:22:ba:d5:cd:c0:02:46:b1:81:92:98:44:1c:\n                    3e:3a:42:f5:f9:60:12:e6:21:a7:88:b6:34:a9:28:\n                    09:47:f5:6e:80:fd:6d:6a:83:8a:e3:97:84:e9:7e:\n                    7e:2e:e0:1a:df:42:bd:fc:ca:87:96:43:1f:60:d9:\n                    f5:28:ec:37:90:50:db:d4:aa:6c:73:3a:d7:c6:2f:\n                    6c:df:29:2f:3b:8d:94:33:91:7b:2b:d6:b3:cc:a4:\n                    e9:76:42:34:e4:f5:f9:7f:31:44:07:bc:c7:8c:3a:\n                    31:09:c4:f0:01:0e:2f:89:87:2e:5a:05:89:57:71:\n                    1e:36:00:9a:33:90:b1:c5:4a:a2:71:9c:de:2f:c6:\n                    69:31:ed:ad:fa:aa:c1:da:f6:5e:7a:24:42:ea:a6:\n                    71:d7:56:47:0f:9c:3b:6b:76:6a:41:37:84:39:be:\n                    28:09:e8:db:da:21:e9:f6:c4:01:e7:ee:c8:08:76:\n                    a7:9f:12:75:41:26:1d:d7:2b:34:ab:5f:87:f8:86:\n                    1d:bf\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                1C:88:FC:8E:1F:9C:60:86:4A:C6:80:67:99:3E:E5:97:DC:A6:A4:D1\n            X509v3 Authority Key Identifier: \n                keyid:ED:0B:8C:D5:BC:6E:F0:23:39:C5:E3:C6:23:8A:42:14:15:D6:87:44\n                DirName:/CN=FastDNS-CA\n                serial:77:DD:A0:12:A5:5C:C4:4B:84:02:B6:2F:2F:6B:88:87:17:E4:39:45\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        37:de:a2:6c:d6:6c:37:bd:8f:3c:c2:fb:3f:6c:40:d3:2a:e4:\n        55:0d:ca:7a:46:e9:6a:25:e1:02:91:09:2b:df:fe:9b:15:bb:\n        e8:c1:e0:35:14:59:4c:ea:99:cb:09:75:11:1c:4e:d2:dc:61:\n        06:8c:2f:d4:81:1f:82:01:fc:e1:04:83:37:29:ed:ab:c7:eb:\n        97:58:76:52:ef:59:26:17:09:ac:7a:f4:69:02:da:ce:7e:1b:\n        f3:6f:70:63:6c:13:f8:2e:98:5b:7b:eb:e1:4b:1f:0e:77:a9:\n        df:2a:3e:ea:5b:85:a5:35:79:1f:87:89:c2:3e:19:3c:59:52:\n        e8:63:eb:29:de:ae:cc:cd:ed:13:d9:67:ca:d1:e5:2e:df:06:\n        66:4c:14:2b:66:0c:af:93:db:42:9f:87:11:65:6c:1f:1e:80:\n        a6:0c:28:12:19:cc:d3:45:39:27:77:21:dc:45:48:44:ce:1a:\n        4d:d4:32:77:d7:7f:e6:0a:b7:81:ba:ef:35:ca:27:d9:b4:6c:\n        15:3b:ae:dd:70:9b:85:ac:1f:fc:86:d2:09:ef:04:db:36:83:\n        66:87:d4:5a:6e:59:19:65:ef:01:7b:83:95:3b:af:6b:a2:37:\n        f7:ec:a4:f1:da:87:78:a2:90:2b:14:9e:1f:4c:be:a4:c8:7a:\n        fb:3d:0d:d2\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAI9d5YBBKdahFeik3y84OO0wDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxNDI1NDNaFw0yOTAzMjIx\nNDI1NDNaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAKpAEeHdkoche2/25k/gGSaJOgBLpSSkbUT38mi/+NeB0gU72uHZ\nzvPoxsiLDefBm4cs7EspH6cCrVQMRYciutXNwAJGsYGSmEQcPjpC9flgEuYhp4i2\nNKkoCUf1boD9bWqDiuOXhOl+fi7gGt9CvfzKh5ZDH2DZ9SjsN5BQ29SqbHM618Yv\nbN8pLzuNlDOReyvWs8yk6XZCNOT1+X8xRAe8x4w6MQnE8AEOL4mHLloFiVdxHjYA\nmjOQscVKonGc3i/GaTHtrfqqwdr2XnokQuqmcddWRw+cO2t2akE3hDm+KAno29oh\n6fbEAefuyAh2p58SdUEmHdcrNKtfh/iGHb8CAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQciPyOH5xghkrGgGeZPuWX3Kak0TBQBgNVHSMESTBHgBTtC4zV\nvG7wIznF48YjikIUFdaHRKEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUd92g\nEqVcxEuEArYvL2uIhxfkOUUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQA33qJs1mw3vY88wvs/bEDTKuRVDcp6Rulq\nJeECkQkr3/6bFbvoweA1FFlM6pnLCXURHE7S3GEGjC/UgR+CAfzhBIM3Ke2rx+uX\nWHZS71kmFwmsevRpAtrOfhvzb3BjbBP4Lphbe+vhSx8Od6nfKj7qW4WlNXkfh4nC\nPhk8WVLoY+sp3q7Mze0T2WfK0eUu3wZmTBQrZgyvk9tCn4cRZWwfHoCmDCgSGczT\nRTkndyHcRUhEzhpN1DJ313/mCreBuu81yifZtGwVO67dcJuFrB/8htIJ7wTbNoNm\nh9RablkZZe8Be4OVO69rojf37KTx2od4opArFJ4fTL6kyHr7PQ3S\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCqQBHh3ZKHIXtv\n9uZP4BkmiToAS6UkpG1E9/Jov/jXgdIFO9rh2c7z6MbIiw3nwZuHLOxLKR+nAq1U\nDEWHIrrVzcACRrGBkphEHD46QvX5YBLmIaeItjSpKAlH9W6A/W1qg4rjl4Tpfn4u\n4BrfQr38yoeWQx9g2fUo7DeQUNvUqmxzOtfGL2zfKS87jZQzkXsr1rPMpOl2QjTk\n9fl/MUQHvMeMOjEJxPABDi+Jhy5aBYlXcR42AJozkLHFSqJxnN4vxmkx7a36qsHa\n9l56JELqpnHXVkcPnDtrdmpBN4Q5vigJ6NvaIen2xAHn7sgIdqefEnVBJh3XKzSr\nX4f4hh2/AgMBAAECggEAOMblL84U77vazpwocrrpqFBbZ33StUWgqz+FOCnNcxF4\nWQZ9GJTqz6zxni/Bk2id1ZbFtssgIzJhW4Y8KbULWgIj5p5s1ClvXkeM+SEbpu7D\nXrwagx1AsqkHb1gKYjoiI0N7Lit5x+THcBqM26gGdCeW0CXScRo/CEa+wQI2TdV8\nmRsXRKk69m9310kpZTLkhTGVSYXTbzNCi0D2N4Gpgg7HVY3xIIq28z803sHkJsJf\n9bknIJ1x6kmv1/UdEm8exLUCI74890CCXyesC+d6nvrR9xc8zduM2VFzVgxGqDG4\n4KyW6K7N4KuYCtkzgPxACJDIt8UVuFAju0hZG+WZAQKBgQDdXYKs5YUFKOmEnEhO\n7hrnAZOMSg5PJ52OgMTWWtpQJMqEPQatobiM7KgbNzsmzkbGQND663ByzgqM11xC\nmf5jjFNK0CIaGHVKMY1EstRKVrSNpKFB6pl1vaPQ9sQKj5qDovWY4vuOz99NlLZj\nkM4r4ZyiVcN5sHV4Rm2Ujvm9awKBgQDE4zdp2YnM6pnUhcVzNKPRWlrVG5Ij/lqa\naiXgI09xyAzD0iNRYtmC9odXz/gJUZJ0eCibrjX7E92LnCm5VcohkxnVALaUYa0b\n1eVoorn3wKv6Gjx4h01sOmYg4wGRybaO0nVr8jXViSwBRkZHrLKXa42cGJOVkFb0\nG7bdn4mB/QKBgAt+jomBxX12GWIMZ2jJzlXObCXttn5/tRuwLghfYVSmBGoHbTBY\n5GdU5om7PXQPY/dpaDCPRyB++GdFy4Gd02rB35VT52FpgbWfixFVI9bUV72/Hax5\njQxjE32HQri1qjVJoe0VZDCPNK4nmazj2QDIT0TSpTrNYdwj9A6xueAPAoGBAIly\n9mR28bSUsv+iw81Bmnu00GSl8sgd8bKLGBX5kKSmPAMY2H8guyiqYqHzFf2rbMrS\nd8b3P8ggfjHQu3AfbBU0VHxXGx9LcUZVdOovcBR99ZGMb1rVWj+MJXAgCiB06XWb\nh03ssZh5QrdBEB9JeQQsmZe3sJBhS9Lu5iKiFaUhAoGBALFjmBXDVEeqdJ7VMQCB\nk9fBmVRbovOChqdWBFGanJ5PMUgHQCMjVsLHttGDUqLBAGUtS0R1Yu6hQ371Kfvs\nEEolXYe5z+kQhAKFBCRjBHV4yT9wpFlVHtZ4oVUyL6aX3j5jSTCBMEjAARFa3CWf\nFDeqennlI+cTS9B0NB+cKuqE\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\ne29db6227afc4e820d80adecd61df745\na9a12f4176ebf247fa15c93b76ef30aa\nbf8280ae5dafe2b7a627d1364343d45c\nabd3a469b816a78403f982f28c8a5c96\n590ca3ae1acfcb19b9789f2b5c328c93\n3468f86d7190066a263a9da437fa6949\n8e3d09e103b2842676565cbae49f74f3\n5323616ad9b067ef0af2a396cb0a6d16\n8c29fc2429d679bdaacee2901454095f\n0769416c5105ba7b3777cbfa7b7faed8\nb87d3abc3fdd674b1851f9dd5457f71a\n171bf04be0a4faa80893f8aead77dbae\ne1d759e44dbabf47104c54c9b5bbe901\n67bc68a8579cf09d422ef2bffb2176ba\ncecf60a46493b748c8a00844b6ab77ca\n98574fe97054ac0e6d2df8c6ae71e7f0\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30"},"icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"},{"id":"server-3","name":"⚡ 𝟑 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥","country":"Singapore 🇸🇬","country_code":"SG","protocol":"fastdns","address":"171.244.44.242","port":53,"tier":"premium","config":{"local_port":8080,"dns_resolver":"171.244.44.242:53","ovpn":"client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 171.244.44.242 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUGdnXFhVgdl0PpYLDoX27w5G1T8EwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxNDI2MzNaFw0zNjEy\nMTUxNDI2MzNaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQCg+7wZ5u6Bb5ahgXeJQ5O/MuhZxrS+bsIxH/vVwS+n\ngZlo6AbTHHvmjEqjoD55BfSCnaeB+kQo4pPrRh1aWp1mr1sanrlZvG6yXoDfJ8Ln\n629KYjMWthbUKxqy+xx7jhYl0Gk6ZYuj7vs1CrDzxNcq3zDpu9YpKEyUDRQ6VMFz\nvWv4jgKMiXjkynXkzz+6Vl87gg/VVWOa0jDERxTWQshhINzFg4oN3Icf0K0CA2uc\n94RVrdF9z42U/Aj2OgTWpMtIGYg5CTtAhVIvrhzDZc012EDsXkW9gPaxLbvDOHy1\npd+Qt5ZKsqa4IXGRQMfaVUEhdVQk3aalM1K30d/F0MKnAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFI6ied54D/q9k+7+kd2g2WZ5ni9TMFAGA1UdIwRJMEeAFI6ied54D/q9\nk+7+kd2g2WZ5ni9ToRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQZ2dcWFWB2\nXQ+lgsOhfbvDkbVPwTAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEAIhE7YiHJ1Ms9WDcJPQ3c6MxiLrKJBRSF8MqhFQlYaE+2Ki4y\n7CnEFIX+5ot9+9P0vDqMY2FnYw0Ahlr3qrsDrXR55pulXs9j0pvkwaIQgaHsEI+o\nsYwmb+yeqk5h7Z+Wjw2+FqtBT2Ah1KQqhkpvc3su4wFUBBF1mjytp0SIIrCEKw6e\nwGvB7xrvn66EbZ0fES8A0PeJa+A3/w3C9Avr7erEW3uO6gQ1h39KHe9L4x+XNQCx\n15NUPnrroVEhNLYUQcAJirPfdoH4voFhb3/AIekDkVVSgdXMQTZI6sM9PcAAlf7W\nYUthO22kKSBxqjeUZWP5tG0L96wpgO4u64Fjjg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            53:ee:d5:f4:3d:3f:fc:93:34:81:d9:9e:9a:6a:d3:f1\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 14:26:34 2026 GMT\n            Not After : Mar 22 14:26:34 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:be:0b:ff:62:0d:3b:a1:20:97:97:ee:ec:08:f2:\n                    6d:15:2f:47:fc:3f:4d:c3:6c:88:a9:05:5b:d5:59:\n                    d7:c8:71:06:17:ec:9e:25:8f:26:6d:31:e3:5e:ab:\n                    f3:db:3b:b4:fc:7c:c0:e7:5a:7d:23:d9:ae:6b:de:\n                    99:ed:23:4c:a7:5c:b8:b8:82:02:39:72:8f:0e:d9:\n                    d6:3b:42:2f:25:d3:c2:d4:64:af:86:15:eb:9f:85:\n                    e8:6f:ec:b8:f3:9a:7c:b5:30:52:cc:ed:69:31:54:\n                    f0:d9:f1:08:f0:37:c0:95:0b:b9:4f:ff:f8:b8:48:\n                    fe:0d:5c:5e:48:e7:1b:23:ac:52:0f:32:86:5a:fb:\n                    09:5e:9f:fd:bb:b6:cc:d7:78:12:ca:b2:62:3c:85:\n                    14:51:59:26:af:eb:09:94:ef:cf:92:4d:cf:2e:25:\n                    73:47:36:98:39:89:ba:0e:d5:46:ad:9e:c1:f5:bf:\n                    d3:b0:86:be:3e:f9:75:fa:0a:d7:97:4f:08:f3:42:\n                    2d:43:1f:ce:7a:ac:49:b6:da:61:0a:89:da:c8:fa:\n                    88:4d:9c:6f:7c:a5:b6:c5:bd:5c:7d:4e:a1:d9:18:\n                    ca:04:ac:0e:5e:8b:56:24:ba:81:da:cf:53:9f:92:\n                    ae:48:2e:f5:f6:e3:ca:58:b6:af:af:a0:02:e0:6a:\n                    ec:1d\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                6C:97:92:AC:F1:1C:07:F3:B4:68:8D:5E:E8:6B:64:40:B5:EE:68:E6\n            X509v3 Authority Key Identifier: \n                keyid:8E:A2:79:DE:78:0F:FA:BD:93:EE:FE:91:DD:A0:D9:66:79:9E:2F:53\n                DirName:/CN=FastDNS-CA\n                serial:19:D9:D7:16:15:60:76:5D:0F:A5:82:C3:A1:7D:BB:C3:91:B5:4F:C1\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        83:6f:41:43:7e:80:85:09:d3:63:29:c6:22:2e:8c:b5:4c:ee:\n        98:f5:58:96:9a:a1:5b:ed:81:20:10:a7:55:0b:a4:1f:d1:2b:\n        7a:86:48:4c:d6:29:78:a4:b5:33:45:be:cd:b6:39:4d:1d:f8:\n        bc:7b:be:e5:4a:29:40:0b:71:95:87:04:87:43:56:8e:02:7b:\n        4f:85:67:e9:f4:b2:fb:0d:d7:a2:49:36:2f:d7:ab:63:c3:33:\n        fb:f6:1e:b0:74:7e:6c:53:ac:8c:1f:64:48:c2:69:d2:e9:44:\n        ed:24:9f:90:b7:b1:09:8d:3c:bb:04:2e:61:0a:2c:1e:7a:5a:\n        3c:19:48:ed:ab:c0:41:bd:5d:78:4e:17:79:cf:6a:2d:a7:0f:\n        60:5a:bf:b6:28:3b:c0:f5:f1:44:a8:b3:db:e7:f2:02:f4:3d:\n        b6:d9:f0:69:e5:81:7c:0a:2e:a7:f9:f1:db:b7:94:37:e1:d5:\n        e2:36:1c:41:ca:a5:98:8d:c2:95:dd:fe:ea:ae:e1:74:d5:85:\n        7a:5f:83:df:69:27:0d:74:58:ee:37:bf:35:0a:52:50:09:33:\n        f8:9d:4d:e5:ab:e2:59:09:bd:e5:41:4c:01:7b:65:e8:22:1b:\n        57:24:ab:bb:ef:09:39:67:fa:48:bf:a6:83:dd:de:55:ac:9c:\n        26:8b:df:59\n-----BEGIN CERTIFICATE-----\nMIIDUjCCAjqgAwIBAgIQU+7V9D0//JM0gdmemmrT8TANBgkqhkiG9w0BAQsFADAV\nMRMwEQYDVQQDDApGYXN0RE5TLUNBMB4XDTI2MTIxODE0MjYzNFoXDTI5MDMyMjE0\nMjYzNFowETEPMA0GA1UEAwwGY2xpZW50MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A\nMIIBCgKCAQEAvgv/Yg07oSCXl+7sCPJtFS9H/D9Nw2yIqQVb1VnXyHEGF+yeJY8m\nbTHjXqvz2zu0/HzA51p9I9mua96Z7SNMp1y4uIICOXKPDtnWO0IvJdPC1GSvhhXr\nn4Xob+y485p8tTBSzO1pMVTw2fEI8DfAlQu5T//4uEj+DVxeSOcbI6xSDzKGWvsJ\nXp/9u7bM13gSyrJiPIUUUVkmr+sJlO/Pkk3PLiVzRzaYOYm6DtVGrZ7B9b/TsIa+\nPvl1+grXl08I80ItQx/OeqxJttphConayPqITZxvfKW2xb1cfU6h2RjKBKwOXotW\nJLqB2s9Tn5KuSC719uPKWLavr6AC4GrsHQIDAQABo4GhMIGeMAkGA1UdEwQCMAAw\nHQYDVR0OBBYEFGyXkqzxHAfztGiNXuhrZEC17mjmMFAGA1UdIwRJMEeAFI6ied54\nD/q9k+7+kd2g2WZ5ni9ToRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQZ2dcW\nFWB2XQ+lgsOhfbvDkbVPwTATBgNVHSUEDDAKBggrBgEFBQcDAjALBgNVHQ8EBAMC\nB4AwDQYJKoZIhvcNAQELBQADggEBAINvQUN+gIUJ02MpxiIujLVM7pj1WJaaoVvt\ngSAQp1ULpB/RK3qGSEzWKXiktTNFvs22OU0d+Lx7vuVKKUALcZWHBIdDVo4Ce0+F\nZ+n0svsN16JJNi/Xq2PDM/v2HrB0fmxTrIwfZEjCadLpRO0kn5C3sQmNPLsELmEK\nLB56WjwZSO2rwEG9XXhOF3nPai2nD2Bav7YoO8D18USos9vn8gL0PbbZ8GnlgXwK\nLqf58du3lDfh1eI2HEHKpZiNwpXd/uqu4XTVhXpfg99pJw10WO43vzUKUlAJM/id\nTeWr4lkJveVBTAF7ZegiG1ckq7vvCTln+ki/poPd3lWsnCaL31k=\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC+C/9iDTuhIJeX\n7uwI8m0VL0f8P03DbIipBVvVWdfIcQYX7J4ljyZtMeNeq/PbO7T8fMDnWn0j2a5r\n3pntI0ynXLi4ggI5co8O2dY7Qi8l08LUZK+GFeufhehv7Ljzmny1MFLM7WkxVPDZ\n8QjwN8CVC7lP//i4SP4NXF5I5xsjrFIPMoZa+wlen/27tszXeBLKsmI8hRRRWSav\n6wmU78+STc8uJXNHNpg5iboO1UatnsH1v9Owhr4++XX6CteXTwjzQi1DH856rEm2\n2mEKidrI+ohNnG98pbbFvVx9TqHZGMoErA5ei1YkuoHaz1Ofkq5ILvX248pYtq+v\noALgauwdAgMBAAECggEACmHFEkSvILwTO/a5MztBxUSqII1kFfcXDMYLqxSM4AN4\noJRJsWXoD1KzMpKfMDdLSaMWYK0bT/rjdzttBOeG7PpOPFocfVSU8cE/CEldzP8L\n/NFWm13AMPHo7ZBXgYtLdmnM5CqwsplgIkUeHA1XpRduXgCZmZZMi/X4pUU8FiSK\nsMInDb/ulQxz6T5O4Ekwjrv4+SQ+EUSwnTX4nFGIIgHMvumnAwYAoNVvPdBlsSuu\nREQay6uL1W7+a1WQ6wndpb82O9ziz+nZM9eGX8XtVXGTJexy3BJBkOJoxMWoHgYC\nhuvG8hP+Wx6vq8cKB9OGaizyWZOWjddPg8MVzONtCwKBgQDF7dfGjtzOzYYcP2yf\n65qVuquMzK/r6HtMip3yCUREEDrZcEtH7IgUlARegVao9AL2dVM+4dIU+9o4rSR7\nGEir7DAJSbZXdzuEjl+I2tk46UeVjRjYBh82O8pAweguU5qZxhyq/8AKmdmh5oJJ\n+SJh+IoQIceK48vRE502uNHTZwKBgQD1ziJDARGPgRfnxp2QzqOFYu9FGIJygw4H\n9rWiGgbG5vXpKlUp1w1CbwqgMROJb8POdgR3LDvUTDo4I/bZWTPEiPhH6YFlCEeK\nCJ65fUNpoea/Qa5U17ptxUnnjl6ItbbH9Y43xkQqzAdGrITHFqx89Lk0EborW2BB\nY3F7myt12wKBgEnFs7YrS3u9OO5QaYFVxIFoWUaaiDuKpGJMDEDJWWtxDS48X6LI\nM5RP8yzyUkWY5X3NDyER9Eaj9JtJVZ6X14ZU+zaLBe6l30Yx9sPAplRDBs5kD818\nwqdpM6JdY9fYi3gjUk4eEwsgevCQRSGjPUB87aDDpmdLLo2YHPHngzWjAoGBAInE\nqzda1fjUpg1mKNIMv2H3fZwAjLyZ77dO86aTZ9D7ikDRVUJKIkhl7FK0rvqNBfYl\n94LD7BSlVMw6fBR+BqHVEzNbEQcLiO04v52/M5V1BNuVeJxc/UShGzcJeLqu/m88\nliV0nqhOCpX2A8WCU9MFZvhkJzA92slLb0OUSNuZAoGBAJt64tK8sRMsG48tfVU9\nFMddm+XZg5x0BTSVC15M5fkDgE9vORfGKDLJIUlltwcUP1OBag0bpJpklGEfl2Ki\nCbssGUCHZXzGSD5dEL9DnexSrDFfMJmx38BwkS4FKkoWIdMGwjqD0eUKD8pWeger\noghCY0J6WCxoOBXxAisuZlXf\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\nc0ebe49c8fe22a57242efd62b3009688\na351a235961bc6b0dd25d894f4503bb4\nfa84f6b1d04e05468e596e0d8f0b64d7\n35399c7e4e499bbf6e2ade97a29a9c28\n5a31e296d27132bf7001d6e83b6dc3bd\nb30dd1fbd24c182f5d624e3110f42742\n77f2013d6f7e6172c263eb537f8781c0\nf0ba0f2ea436408ed0f0ecc08b3dbdf6\n4c5d187a3aa0ccd120ff737cac2fa0ec\ne7f143e038065668c7ab8fb3f009d0cc\nb2222cde2710a58cea444fd254e506ac\n100c9c13eb23881849ed653403fe8c6e\n5cbf3970b4c7116168d2d989f9192bc1\nb8f394ef43fa5d8bcda72712bfde0c44\nebae984487eadd86f834347516bcd5dc\nb585d2f25cdaacb3c49f973d3f72f827\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30"},"icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"},{"id":"server-4","name":"⚡ 𝟒 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥","country":"Vietnam 🇻🇳","country_code":"VN","protocol":"fastdns","address":"129.121.146.100","port":53,"tier":"premium","config":{"local_port":8080,"ovpn":"client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.146.100 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUID1LQr6uPlolbubu8oq16ZduV+wwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEyMjdaFw0zNjEy\nMTUxMjEyMjdaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQDJwo6LpN+O8+IWkbF+vhT3uheU6BcW6m1ipu2mMoTB\n2Rto/YDEonQkPLCx5JGG3UMnJ5GWJ0AV4qJtOBcMJQBS/B80J4vIVEF5Xp523765\nKehFoe+7i0yUpzGYp0GJ/l4AT1mkc5Yiok06/lVw7YHk+m6uG7FsquQHiQmo3Sjv\nVFAZHQpN2NtUoNxTTYrNx0riBn8W41K7QE0x0j/+4qWMkDuVpdl3c1wDfPjFwf21\npJcAixb279RN0p8grjuHTvnpmX/9vEJ0n+rEpZRvxVIKoECeq0PZlameZwRbfC/3\n7CS+RulRkmETZckZTpK0zYzIJJNGTJPyElR+ny0/YoGvAgMBAAGjgY8wgYwwDAYD\nVR0TBAUwAwEB/zAdBgNVHQ4EFgQUktUcVsVNqu3WgvkDjyBBCZrsMZYwUAYDVR0j\nBEkwR4AUktUcVsVNqu3WgvkDjyBBCZrsMZahGaQXMBUxEzARBgNVBAMMCkZhc3RE\nTlMtQ0GCFCA9S0K+rj5aJW7m7vKKtemXblfsMAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEAEHZcF2Pdklon0b3VhMDjbi2mOFpKVpN3pu8DqYnBpUqI6H45\nnjZH0kU0uZam10DJo5qV9swWI9C+ch/fgC3+/LjEt/CMzRVglKkyzBVmWzxygHZM\n/k4L00gcxDAgHQJRo7FxiYPQt8K31g1yJwoLXjDGIjyrPliKpIaS4Ud9Zzxtor7k\nsBMrQhv72NcEt05YwmZUcmVGkGIQUZ51+c9WqADP2ucR0B3P1qInTjDLL3v2L51r\nLHnAOQrTufwz92FIGIkTFtxtOUhUYC3kIKDJeqvro9ueFIhoaCq4KvSF0JRT5PuE\nxkv6JeR4v7tvrBsXIhQa0+LX1Z5iJP3HUbsFxw==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            e7:2d:de:64:c8:bc:f6:73:55:bd:dc:d7:15:47:40:d4\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 12:13:49 2026 GMT\n            Not After : Mar 22 12:13:49 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:9f:38:cc:3b:26:1e:13:2c:94:80:b5:57:24:99:\n                    c3:a0:03:04:c8:ba:75:ff:79:fc:36:06:53:b7:70:\n                    af:9d:68:3a:4f:e0:fb:68:61:b3:bf:2f:83:08:d7:\n                    07:07:1e:d5:64:70:d5:49:cb:7a:a5:2c:78:37:2e:\n                    5f:d0:99:15:66:2c:af:f1:3f:3a:9b:fe:59:d7:e6:\n                    98:8e:cd:37:5c:e9:c1:3a:fb:c3:87:f6:25:4a:da:\n                    b5:79:bc:e2:9d:1e:f7:cf:24:97:51:a7:f5:7f:73:\n                    e5:14:99:7b:61:f5:84:aa:16:fe:87:1a:7d:2e:d6:\n                    b1:4a:16:17:c8:4b:99:87:8d:cb:f2:94:33:51:3c:\n                    09:e6:9e:e2:83:bb:95:7a:9d:e3:dd:39:d5:8f:cd:\n                    97:84:0f:0e:cc:33:54:4a:b0:c2:49:d1:4d:58:0e:\n                    56:d7:da:3a:19:d6:d1:ee:4c:d2:3a:a8:a5:de:92:\n                    76:e2:a6:5a:19:b1:f0:d8:b4:1e:76:4e:98:dc:ca:\n                    e2:92:9c:e2:09:f2:d3:75:e6:41:0b:6a:84:21:c7:\n                    28:ca:42:a2:97:cc:05:d3:35:8a:69:d8:e6:1b:aa:\n                    17:44:8c:e9:c7:f7:ab:7c:94:61:54:aa:86:b0:83:\n                    bc:fb:df:86:5d:c6:8e:4e:e9:9a:35:8c:8e:2d:af:\n                    02:61\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                08:47:E8:20:8C:99:68:E5:C2:D0:1D:7D:44:37:C9:3D:AC:88:92:00\n            X509v3 Authority Key Identifier: \n                keyid:92:D5:1C:56:C5:4D:AA:ED:D6:82:F9:03:8F:20:41:09:9A:EC:31:96\n                DirName:/CN=FastDNS-CA\n                serial:20:3D:4B:42:BE:AE:3E:5A:25:6E:E6:EE:F2:8A:B5:E9:97:6E:57:EC\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        58:5c:b4:ca:cf:3f:fb:b4:bf:f5:8f:11:62:48:21:dd:2f:7c:\n        c0:22:fe:9b:47:5c:38:95:a0:41:f8:ac:13:65:02:28:89:29:\n        e4:58:55:64:26:2d:ed:7e:d1:eb:a9:9a:fa:4f:f7:13:e9:14:\n        1c:35:32:a4:e7:68:e5:5a:46:cd:ee:a5:be:aa:3f:27:17:db:\n        c0:1c:a6:fb:63:38:d8:ee:a3:d7:5b:d0:33:65:16:7f:a8:cb:\n        aa:1a:2b:f8:c0:2f:30:b1:e6:90:97:b1:c6:14:d8:bc:4f:ea:\n        4e:0c:05:63:cd:c7:90:35:74:ec:e6:95:92:f3:26:59:5e:7e:\n        06:41:25:b0:46:79:31:23:79:e4:ae:e5:43:7a:d8:9d:28:34:\n        f1:2b:cd:63:81:31:71:c4:35:d6:53:40:50:53:a4:fc:c4:60:\n        3b:79:82:2d:a2:de:ae:9f:ff:e6:a6:dd:8e:15:e4:7a:0a:16:\n        c7:68:fb:ba:40:91:41:d7:b1:13:c9:76:fc:25:57:11:0e:f8:\n        04:f5:fc:84:d4:8d:96:e7:52:96:74:91:0e:6f:2b:3b:99:d8:\n        11:50:67:91:d6:63:af:ae:c8:29:d8:60:a6:00:5c:e7:76:0f:\n        ca:39:9d:40:e4:11:d8:7b:46:b7:3f:b8:7e:88:f4:c9:75:00:\n        22:b3:88:14\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOct3mTIvPZzVb3c1xVHQNQwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEzNDlaFw0yOTAzMjIx\nMjEzNDlaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAJ84zDsmHhMslIC1VySZw6ADBMi6df95/DYGU7dwr51oOk/g+2hh\ns78vgwjXBwce1WRw1UnLeqUseDcuX9CZFWYsr/E/Opv+WdfmmI7NN1zpwTr7w4f2\nJUratXm84p0e988kl1Gn9X9z5RSZe2H1hKoW/ocafS7WsUoWF8hLmYeNy/KUM1E8\nCeae4oO7lXqd49051Y/Nl4QPDswzVEqwwknRTVgOVtfaOhnW0e5M0jqopd6SduKm\nWhmx8Ni0HnZOmNzK4pKc4gny03XmQQtqhCHHKMpCopfMBdM1imnY5huqF0SM6cf3\nq3yUYVSqhrCDvPvfhl3Gjk7pmjWMji2vAmECAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQIR+ggjJlo5cLQHX1EN8k9rIiSADBQBgNVHSMESTBHgBSS1RxW\nxU2q7daC+QOPIEEJmuwxlqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUID1L\nQr6uPlolbubu8oq16ZduV+wwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBYXLTKzz/7tL/1jxFiSCHdL3zAIv6bR1w4\nlaBB+KwTZQIoiSnkWFVkJi3tftHrqZr6T/cT6RQcNTKk52jlWkbN7qW+qj8nF9vA\nHKb7YzjY7qPXW9AzZRZ/qMuqGiv4wC8wseaQl7HGFNi8T+pODAVjzceQNXTs5pWS\n8yZZXn4GQSWwRnkxI3nkruVDetidKDTxK81jgTFxxDXWU0BQU6T8xGA7eYItot6u\nn//mpt2OFeR6ChbHaPu6QJFB17ETyXb8JVcRDvgE9fyE1I2W51KWdJEObys7mdgR\nUGeR1mOvrsgp2GCmAFzndg/KOZ1A5BHYe0a3P7h+iPTJdQAis4gU\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEugIBADANBgkqhkiG9w0BAQEFAASCBKQwggSgAgEAAoIBAQCfOMw7Jh4TLJSA\ntVckmcOgAwTIunX/efw2BlO3cK+daDpP4PtoYbO/L4MI1wcHHtVkcNVJy3qlLHg3\nLl/QmRVmLK/xPzqb/lnX5piOzTdc6cE6+8OH9iVK2rV5vOKdHvfPJJdRp/V/c+UU\nmXth9YSqFv6HGn0u1rFKFhfIS5mHjcvylDNRPAnmnuKDu5V6nePdOdWPzZeEDw7M\nM1RKsMJJ0U1YDlbX2joZ1tHuTNI6qKXeknbiploZsfDYtB52TpjcyuKSnOIJ8tN1\n5kELaoQhxyjKQqKXzAXTNYpp2OYbqhdEjOnH96t8lGFUqoawg7z734Zdxo5O6Zo1\njI4trwJhAgMBAAECgf9CV2gWknX1h0hZAzX2tMV4kR7ChEP7hC2SVRCMs7x4hEpy\nU0vC3PKytm6NQGBX7ID9WLDbY+0LkCaG13ZqHrQhM9LGB5JkF5atCWfcwvpOZxdx\nfB/8hpMDSB2qm7PQbmwn4xcpmXyw85kqUXPCB9/pqasOn/reM+uq8t716zS38F6n\nL+PC5jTmV9OZ33zCLFJMP1PUljv5jDnYQ97s/BGZgLbFuye4VWoqtzPQ5Vpnk1uA\nnQHz1vVWKPwPmx1CR0cu3+LuCRo/9W3NLGbz6BKl8LJwD5T5B9umHAq3j2gk9jTH\nlEyeFUC/C2dLabok3JqnnS0AL9lu9PPMlvla1wECgYEA3q5jf9VqF33r5mX0Z6fG\nz1GegPl6+sfs301TZIitxdzi2qI52vZiHJzcR4U54klawask4e8ZFmVctie/duli\nKM8siOE1uyt52JihjRVbRIQ2Hg07V5c01NhUttXepXRjdoC4ZC84rW53fNKAHoiW\nGJJBpnodcFEE+f/RKeLOg5cCgYEAtwunZgHtOUqUcQzmKrVBSdCkOsztqC/bTcDl\na0zCMwX1sgzDDsxLyq/dp4jWiAV5qZ0ZKGS34OGmDvXwO9/7JiVAlVzKRi8gJqPS\nnUIeYxWJA25o2IWFMoyOXmTuwVzKli+LiFMHTaoy7uUBjgTqPyxLFNBj4IDCGZhu\nVgaGCMcCgYAcSj9t0CkoTuEXZkCEorYJRK9EZ22OSrP3MpWzogGhr4xKhm2fOcoB\nJJR/qZdO/k6/aATJh1zCkaITqj0S2FeWI6vev+3Zl45lTA7KI7pym/FcJAYz/IvD\ntrAcglNE5eJ0/alvYOhscCpR+1Q3jNa0zG/2vHDdAg4FzNA/6AaghQKBgAj/w60a\nLyV/6yhbr/0tiBYu8cQKSyzXnXqHH0BVN772bgvg4L4bgSZn2wffjFyHmGGkXZZE\nzV16+oUFxlfLPTe04SX2t+MXcgc0Sqh8la3dYy0OAo2SkufXTTCK2cob28HieIOt\nQVCqK3LfQ2JOD44niVFupVpmOiSz/8iu7WwFAoGAY2pRQeS+0VjWL2khtyz4iNQi\nifclR1wT4n+l4didO/Iqknm2+fMo/fWmTenwqFb8bnv6fHLkIfvXqdk7WRIGtiMp\nsT/km7dE1q6+RCNU6Lau5VjHZjnN6+M5Cy2iGIVb9G+Gl4NTdZ9Ysylzod/b2EkF\nAwR8RGyzx3VRDCocUqI=\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\n41390fc89330802a2a09d4c4aff2ff6a\neee2db2b2f8e734238c02e9f9f0fadbd\n594e1da88ca6d01b3c233b4c6b86f027\nfa4150238f14057b329978e5f3d900b3\n823ceb724681a6379aa5cc5d714eb5aa\n89be0b52006aacf22410eaadb8ae4a84\nb909a5640c95628f3549e78a5df43a4d\n86ad6f6e862764063c9678c20fd22da6\n9c781a02806e3b94e8df41f0244e11ce\n3329a4ee6d949eddf882fe0dc08bf165\n6bdcd439c8d6b162765d0a6ffd92427d\n471ce5ea232782a691fa4d6e543a714c\n81bb8b2ac4c9701c1332a9c2a19d8475\n6578de0f5e185b6d4766452eb5cdf885\n13acb0b9230d59ceff2135a1784e9cec\nafe2b7f15f0d070f2bcc85d175aafd48\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30","dns_resolver":"129.121.146.100:53"},"icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"},{"id":"server-5","name":"𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇰🇭","country":"Cambodia 🇰🇭","country_code":"KH","protocol":"vless","address":"kh.khmer.qzz.io","port":443,"tier":"premium","config":{"uuid":"088dab95-c623-478d-85b7-86f19254fa1e","security":"tls","network":"grpc","service_name":"mekong","host":"kh.khmer.qzz.io","sni":"kh.khmer.qzz.io"},"icon":"https://cdn-icons-png.flaticon.com/512/197/197505.png"},{"id":"server-6","name":"𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇹🇭","country":"Thailand 🇹🇭","country_code":"TH","protocol":"vless","address":"th.khmer.qzz.io","port":443,"tier":"premium","config":{"uuid":"088dab95-c623-478d-85b7-86f19254fa1e","security":"tls","network":"grpc","path":"/","service_name":"mekong","host":"th.khmer.qzz.io","sni":"th.khmer.qzz.io"},"icon":"https://cdn-icons-png.flaticon.com/512/323/323281.png"},{"id":"server-7","name":"𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇸🇬","country":"Singapore 🇸🇬","country_code":"SG","protocol":"vless","address":"sg.khmer.qzz.io","port":443,"tier":"premium","config":{"uuid":"088dab95-c623-478d-85b7-86f19254fa1e","security":"tls","network":"grpc","path":"/","service_name":"mekong","host":"sg.khmer.qzz.io","sni":"sg.khmer.qzz.io"},"icon":"https://cdn-icons-png.flaticon.com/512/11654/11654477.png"},{"id":"server-8","name":"𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇻🇳","country":"Vietnam 🇻🇳","country_code":"VN","protocol":"vless","address":"vn.khmer.qzz.io","port":443,"tier":"premium","config":{"uuid":"088dab95-c623-478d-85b7-86f19254fa1e","security":"tls","network":"grpc","path":"/","service_name":"mekong","host":"vn.khmer.qzz.io","sni":"vn.khmer.qzz.io"},"icon":"https://cdn-icons-png.flaticon.com/512/323/323319.png"},{"id":"server-10","name":"⚡ 𝟓 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥","country":"Unknown","country_code":"","protocol":"fastdns","address":"129.121.146.100","port":53,"tier":"premium","config":{"local_port":8080,"ovpn":"client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.146.100 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUID1LQr6uPlolbubu8oq16ZduV+wwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEyMjdaFw0zNjEy\nMTUxMjEyMjdaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQDJwo6LpN+O8+IWkbF+vhT3uheU6BcW6m1ipu2mMoTB\n2Rto/YDEonQkPLCx5JGG3UMnJ5GWJ0AV4qJtOBcMJQBS/B80J4vIVEF5Xp523765\nKehFoe+7i0yUpzGYp0GJ/l4AT1mkc5Yiok06/lVw7YHk+m6uG7FsquQHiQmo3Sjv\nVFAZHQpN2NtUoNxTTYrNx0riBn8W41K7QE0x0j/+4qWMkDuVpdl3c1wDfPjFwf21\npJcAixb279RN0p8grjuHTvnpmX/9vEJ0n+rEpZRvxVIKoECeq0PZlameZwRbfC/3\n7CS+RulRkmETZckZTpK0zYzIJJNGTJPyElR+ny0/YoGvAgMBAAGjgY8wgYwwDAYD\nVR0TBAUwAwEB/zAdBgNVHQ4EFgQUktUcVsVNqu3WgvkDjyBBCZrsMZYwUAYDVR0j\nBEkwR4AUktUcVsVNqu3WgvkDjyBBCZrsMZahGaQXMBUxEzARBgNVBAMMCkZhc3RE\nTlMtQ0GCFCA9S0K+rj5aJW7m7vKKtemXblfsMAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEAEHZcF2Pdklon0b3VhMDjbi2mOFpKVpN3pu8DqYnBpUqI6H45\nnjZH0kU0uZam10DJo5qV9swWI9C+ch/fgC3+/LjEt/CMzRVglKkyzBVmWzxygHZM\n/k4L00gcxDAgHQJRo7FxiYPQt8K31g1yJwoLXjDGIjyrPliKpIaS4Ud9Zzxtor7k\nsBMrQhv72NcEt05YwmZUcmVGkGIQUZ51+c9WqADP2ucR0B3P1qInTjDLL3v2L51r\nLHnAOQrTufwz92FIGIkTFtxtOUhUYC3kIKDJeqvro9ueFIhoaCq4KvSF0JRT5PuE\nxkv6JeR4v7tvrBsXIhQa0+LX1Z5iJP3HUbsFxw==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            e7:2d:de:64:c8:bc:f6:73:55:bd:dc:d7:15:47:40:d4\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 12:13:49 2026 GMT\n            Not After : Mar 22 12:13:49 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:9f:38:cc:3b:26:1e:13:2c:94:80:b5:57:24:99:\n                    c3:a0:03:04:c8:ba:75:ff:79:fc:36:06:53:b7:70:\n                    af:9d:68:3a:4f:e0:fb:68:61:b3:bf:2f:83:08:d7:\n                    07:07:1e:d5:64:70:d5:49:cb:7a:a5:2c:78:37:2e:\n                    5f:d0:99:15:66:2c:af:f1:3f:3a:9b:fe:59:d7:e6:\n                    98:8e:cd:37:5c:e9:c1:3a:fb:c3:87:f6:25:4a:da:\n                    b5:79:bc:e2:9d:1e:f7:cf:24:97:51:a7:f5:7f:73:\n                    e5:14:99:7b:61:f5:84:aa:16:fe:87:1a:7d:2e:d6:\n                    b1:4a:16:17:c8:4b:99:87:8d:cb:f2:94:33:51:3c:\n                    09:e6:9e:e2:83:bb:95:7a:9d:e3:dd:39:d5:8f:cd:\n                    97:84:0f:0e:cc:33:54:4a:b0:c2:49:d1:4d:58:0e:\n                    56:d7:da:3a:19:d6:d1:ee:4c:d2:3a:a8:a5:de:92:\n                    76:e2:a6:5a:19:b1:f0:d8:b4:1e:76:4e:98:dc:ca:\n                    e2:92:9c:e2:09:f2:d3:75:e6:41:0b:6a:84:21:c7:\n                    28:ca:42:a2:97:cc:05:d3:35:8a:69:d8:e6:1b:aa:\n                    17:44:8c:e9:c7:f7:ab:7c:94:61:54:aa:86:b0:83:\n                    bc:fb:df:86:5d:c6:8e:4e:e9:9a:35:8c:8e:2d:af:\n                    02:61\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                08:47:E8:20:8C:99:68:E5:C2:D0:1D:7D:44:37:C9:3D:AC:88:92:00\n            X509v3 Authority Key Identifier: \n                keyid:92:D5:1C:56:C5:4D:AA:ED:D6:82:F9:03:8F:20:41:09:9A:EC:31:96\n                DirName:/CN=FastDNS-CA\n                serial:20:3D:4B:42:BE:AE:3E:5A:25:6E:E6:EE:F2:8A:B5:E9:97:6E:57:EC\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        58:5c:b4:ca:cf:3f:fb:b4:bf:f5:8f:11:62:48:21:dd:2f:7c:\n        c0:22:fe:9b:47:5c:38:95:a0:41:f8:ac:13:65:02:28:89:29:\n        e4:58:55:64:26:2d:ed:7e:d1:eb:a9:9a:fa:4f:f7:13:e9:14:\n        1c:35:32:a4:e7:68:e5:5a:46:cd:ee:a5:be:aa:3f:27:17:db:\n        c0:1c:a6:fb:63:38:d8:ee:a3:d7:5b:d0:33:65:16:7f:a8:cb:\n        aa:1a:2b:f8:c0:2f:30:b1:e6:90:97:b1:c6:14:d8:bc:4f:ea:\n        4e:0c:05:63:cd:c7:90:35:74:ec:e6:95:92:f3:26:59:5e:7e:\n        06:41:25:b0:46:79:31:23:79:e4:ae:e5:43:7a:d8:9d:28:34:\n        f1:2b:cd:63:81:31:71:c4:35:d6:53:40:50:53:a4:fc:c4:60:\n        3b:79:82:2d:a2:de:ae:9f:ff:e6:a6:dd:8e:15:e4:7a:0a:16:\n        c7:68:fb:ba:40:91:41:d7:b1:13:c9:76:fc:25:57:11:0e:f8:\n        04:f5:fc:84:d4:8d:96:e7:52:96:74:91:0e:6f:2b:3b:99:d8:\n        11:50:67:91:d6:63:af:ae:c8:29:d8:60:a6:00:5c:e7:76:0f:\n        ca:39:9d:40:e4:11:d8:7b:46:b7:3f:b8:7e:88:f4:c9:75:00:\n        22:b3:88:14\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOct3mTIvPZzVb3c1xVHQNQwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEzNDlaFw0yOTAzMjIx\nMjEzNDlaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAJ84zDsmHhMslIC1VySZw6ADBMi6df95/DYGU7dwr51oOk/g+2hh\ns78vgwjXBwce1WRw1UnLeqUseDcuX9CZFWYsr/E/Opv+WdfmmI7NN1zpwTr7w4f2\nJUratXm84p0e988kl1Gn9X9z5RSZe2H1hKoW/ocafS7WsUoWF8hLmYeNy/KUM1E8\nCeae4oO7lXqd49051Y/Nl4QPDswzVEqwwknRTVgOVtfaOhnW0e5M0jqopd6SduKm\nWhmx8Ni0HnZOmNzK4pKc4gny03XmQQtqhCHHKMpCopfMBdM1imnY5huqF0SM6cf3\nq3yUYVSqhrCDvPvfhl3Gjk7pmjWMji2vAmECAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQIR+ggjJlo5cLQHX1EN8k9rIiSADBQBgNVHSMESTBHgBSS1RxW\nxU2q7daC+QOPIEEJmuwxlqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUID1L\nQr6uPlolbubu8oq16ZduV+wwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBYXLTKzz/7tL/1jxFiSCHdL3zAIv6bR1w4\nlaBB+KwTZQIoiSnkWFVkJi3tftHrqZr6T/cT6RQcNTKk52jlWkbN7qW+qj8nF9vA\nHKb7YzjY7qPXW9AzZRZ/qMuqGiv4wC8wseaQl7HGFNi8T+pODAVjzceQNXTs5pWS\n8yZZXn4GQSWwRnkxI3nkruVDetidKDTxK81jgTFxxDXWU0BQU6T8xGA7eYItot6u\nn//mpt2OFeR6ChbHaPu6QJFB17ETyXb8JVcRDvgE9fyE1I2W51KWdJEObys7mdgR\nUGeR1mOvrsgp2GCmAFzndg/KOZ1A5BHYe0a3P7h+iPTJdQAis4gU\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEugIBADANBgkqhkiG9w0BAQEFAASCBKQwggSgAgEAAoIBAQCfOMw7Jh4TLJSA\ntVckmcOgAwTIunX/efw2BlO3cK+daDpP4PtoYbO/L4MI1wcHHtVkcNVJy3qlLHg3\nLl/QmRVmLK/xPzqb/lnX5piOzTdc6cE6+8OH9iVK2rV5vOKdHvfPJJdRp/V/c+UU\nmXth9YSqFv6HGn0u1rFKFhfIS5mHjcvylDNRPAnmnuKDu5V6nePdOdWPzZeEDw7M\nM1RKsMJJ0U1YDlbX2joZ1tHuTNI6qKXeknbiploZsfDYtB52TpjcyuKSnOIJ8tN1\n5kELaoQhxyjKQqKXzAXTNYpp2OYbqhdEjOnH96t8lGFUqoawg7z734Zdxo5O6Zo1\njI4trwJhAgMBAAECgf9CV2gWknX1h0hZAzX2tMV4kR7ChEP7hC2SVRCMs7x4hEpy\nU0vC3PKytm6NQGBX7ID9WLDbY+0LkCaG13ZqHrQhM9LGB5JkF5atCWfcwvpOZxdx\nfB/8hpMDSB2qm7PQbmwn4xcpmXyw85kqUXPCB9/pqasOn/reM+uq8t716zS38F6n\nL+PC5jTmV9OZ33zCLFJMP1PUljv5jDnYQ97s/BGZgLbFuye4VWoqtzPQ5Vpnk1uA\nnQHz1vVWKPwPmx1CR0cu3+LuCRo/9W3NLGbz6BKl8LJwD5T5B9umHAq3j2gk9jTH\nlEyeFUC/C2dLabok3JqnnS0AL9lu9PPMlvla1wECgYEA3q5jf9VqF33r5mX0Z6fG\nz1GegPl6+sfs301TZIitxdzi2qI52vZiHJzcR4U54klawask4e8ZFmVctie/duli\nKM8siOE1uyt52JihjRVbRIQ2Hg07V5c01NhUttXepXRjdoC4ZC84rW53fNKAHoiW\nGJJBpnodcFEE+f/RKeLOg5cCgYEAtwunZgHtOUqUcQzmKrVBSdCkOsztqC/bTcDl\na0zCMwX1sgzDDsxLyq/dp4jWiAV5qZ0ZKGS34OGmDvXwO9/7JiVAlVzKRi8gJqPS\nnUIeYxWJA25o2IWFMoyOXmTuwVzKli+LiFMHTaoy7uUBjgTqPyxLFNBj4IDCGZhu\nVgaGCMcCgYAcSj9t0CkoTuEXZkCEorYJRK9EZ22OSrP3MpWzogGhr4xKhm2fOcoB\nJJR/qZdO/k6/aATJh1zCkaITqj0S2FeWI6vev+3Zl45lTA7KI7pym/FcJAYz/IvD\ntrAcglNE5eJ0/alvYOhscCpR+1Q3jNa0zG/2vHDdAg4FzNA/6AaghQKBgAj/w60a\nLyV/6yhbr/0tiBYu8cQKSyzXnXqHH0BVN772bgvg4L4bgSZn2wffjFyHmGGkXZZE\nzV16+oUFxlfLPTe04SX2t+MXcgc0Sqh8la3dYy0OAo2SkufXTTCK2cob28HieIOt\nQVCqK3LfQ2JOD44niVFupVpmOiSz/8iu7WwFAoGAY2pRQeS+0VjWL2khtyz4iNQi\nifclR1wT4n+l4didO/Iqknm2+fMo/fWmTenwqFb8bnv6fHLkIfvXqdk7WRIGtiMp\nsT/km7dE1q6+RCNU6Lau5VjHZjnN6+M5Cy2iGIVb9G+Gl4NTdZ9Ysylzod/b2EkF\nAwR8RGyzx3VRDCocUqI=\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\n41390fc89330802a2a09d4c4aff2ff6a\neee2db2b2f8e734238c02e9f9f0fadbd\n594e1da88ca6d01b3c233b4c6b86f027\nfa4150238f14057b329978e5f3d900b3\n823ceb724681a6379aa5cc5d714eb5aa\n89be0b52006aacf22410eaadb8ae4a84\nb909a5640c95628f3549e78a5df43a4d\n86ad6f6e862764063c9678c20fd22da6\n9c781a02806e3b94e8df41f0244e11ce\n3329a4ee6d949eddf882fe0dc08bf165\n6bdcd439c8d6b162765d0a6ffd92427d\n471ce5ea232782a691fa4d6e543a714c\n81bb8b2ac4c9701c1332a9c2a19d8475\n6578de0f5e185b6d4766452eb5cdf885\n13acb0b9230d59ceff2135a1784e9cec\nafe2b7f15f0d070f2bcc85d175aafd48\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30","dns_resolver":"129.121.146.100:53"},"icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"}],"networks":[{"id":"cambodia-metfone-5g","name":"Cambodia Metfone 5G","address":"172.64.151.167","icon":"https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"},{"id":"cambodia-metfone-5g-2","name":"Cambodia Metfone 5G","address":"104.18.36.89","icon":"https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"},{"id":"cambodia-metfone-5g---mlbb","name":"Cambodia Metfone 5G - MLBB","address":"104.16.125.32","icon":"https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"},{"id":"cambodia-cellcard-ao5g","name":"Cambodia Cellcard AO5G","address":"cdn.yellowmessenger.com","icon":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStwzR2KgukI5SgSlrd-GOj3Ep5hY9joMmVxhaKFhMZaw&s=10"}],"khrq-key":"sk_745703f88d04abd8f7ab266003671295146f621d37a78dcb","config_version":"10","update_notes":"?????? Premium ?????????????????????????????????????????? ??????????????? gRPC serviceName ????????????????????????????????????","updated_at":"2026-12-18T15:13:14+00:00","apk_version":"1.0.5","update_apk":"https://mkg.khmer.qzz.io/download/MKG-1.0.5-final.apk","update_messages":"MKG TUNNEL 1.0.5 — FastDNS high-throughput relay, replay-window tuning and >100 Mbps optimization.","premium_keys":[{"id":"0ee7e66883ec","key_hash":"04afd60d17408b731eea464f431501f53b3592c721e5d5993a1e980091eaaa90","days":30,"limit":1,"used":1,"devices":["254eac37-2f01-4d7f-bff3-210682e9db5c"],"expires_at":1798131599,"created_at":1795489665,"label":"","enabled":true},{"id":"d9483ae4d584","key_hash":"b10af3fd521a0104491357d2302f738b483d16e3609ce8ecf12ad305ca7ae424","days":347,"limit":1,"used":1,"devices":["c8c98ab9-c307-46de-ab76-e0297dc05ce0"],"expires_at":1798131599,"created_at":1795489741,"label":"","enabled":true},{"id":"5ea3d65d79d3","key_hash":"2422f97f80063e3aa68ae32ed82bbeef24f79a05078f45d9cb00a2f142f1af71","days":30,"limit":30,"used":30,"devices":["76e85d9f-02d8-4695-84d9-4d5548e8fabf","008bd0ec-0b8f-4cbd-9962-330a5bfd2553","602dbfef-f53c-4905-bcae-851b7cd4db76","29e8bdd0-380d-48ed-9969-363d3a264f18","b9aee5a2-0326-447a-b115-10ea84c5905a","2ad6945f-9c19-4961-bbe5-bdd7bc9374b1","281c4357-8fd9-45bc-b333-76b294c22f1b","56f4530a-3018-4868-82e4-4a1d922c8dc1","434344b6-240e-4787-8f3d-e54acf2804b9","f8ce5bff-6aeb-408f-b994-2dc485461dbf","66bf3233-3362-4a55-9f67-3792366225e3","dbe087c7-c915-4f03-878a-2cdb70d37eec","6fdf145c-1c10-4243-a447-d89ffce528e6","224fd33a-b488-44a3-afe6-42a8538ec0ff","451920e1-65ef-457f-8c90-c54979a52a6c","1ffd6edd-1bbc-42a9-a1e9-0e0afae273f0","1f927f5f-f5b7-4171-8649-0381557630bc","baf203d1-aa34-48e9-8aaf-152cc3520df7","fb9b1bda-5b82-4f6a-8e9e-6d81cdf8e53f","20b6960b-9935-43ff-b7c5-0166fc716e92","0e5d9b3e-bb8a-43c2-8de7-15359b419af1","2d2e399c-a789-4ced-b918-0e704d53570d","2c4fdd41-a601-4ffd-9ee2-68c9940cd366","2d41b389-3563-43fe-a177-359670ae2869","07f7a9f1-1cef-4d3e-8643-655a5e971843","32be9e94-9135-4c11-87e0-1f22062a1a51","df67e4f8-04af-4cbe-9d97-b253a1e74617","e8926cbe-b484-4280-9fb1-bc34a2398037","c505a4de-45d5-4bc7-a7de-23726eae3301","e661b57f-0fe6-4c9a-aaf8-c38e8a7996de"],"expires_at":1798217999,"created_at":1795499121,"label":"","enabled":true},{"id":"82c2e76174e0","key_hash":"1303154572b764b2092701d63a1e456e36d39319e47ffeb9b51fdfa39d41af3e","days":30,"limit":1,"used":1,"devices":["224fd33a-b488-44a3-afe6-42a8538ec0ff"],"expires_at":1798131599,"created_at":1795502954,"label":"","enabled":true},{"id":"4761d7400114","key_hash":"d792fd9c0bc9d1709e37766efcaab8a25b5319f063b2e96f3b271fc59ce36d01","days":365,"limit":1,"used":1,"devices":["b1e02cb5-0379-42d8-b982-86324e4a8a0d"],"expires_at":1798217999,"created_at":1795585195,"label":"","enabled":true},{"id":"7b25a1710155","key_hash":"427d27fcfc48add57180cfbf603b8787180e6ac4f19011b99fc51ff18041aea8","days":30,"limit":1,"used":1,"devices":["dad1c82d-78f7-4982-a8a3-98f7dc904e0f"],"expires_at":1798390799,"created_at":1795747341,"label":"","enabled":true},{"id":"8c02351e1494","key_hash":"068bb6553d21325d32f123a1d96c167a8d518297e62510ca1915ee2dd2340849","days":8,"limit":1,"used":1,"devices":["11f42756-b998-4565-a661-fc982b3cfe0a"],"expires_at":1798390799,"created_at":1795755524,"label":"","enabled":true},{"id":"a2b27f423b3d","key_hash":"7ffa9a8ed1bf6d6bec501d541536170e5bd67feb12a397a2aeb1a1b5c782943c","days":30,"limit":5,"used":5,"devices":["4ecb1369-e5eb-439c-b892-4dbe180ab0f5","3cbed38f-11f5-4ba6-a558-dc7c50f5ef55","3f4dd5ff-49fe-4995-a51f-82bf4486a49a","d0abbca0-d7ac-438d-a0f5-e8c4ee65bc6d","04bd3109-d403-4cfc-a2bd-698d05d2ce35"],"expires_at":1799513999,"created_at":1795768473,"label":"","enabled":true},{"id":"3e69afc96885","key_hash":"4b0dae449d5f9d63b0886cfbed20a58a43ca0aea17565117e6b68af128d7cd82","days":30,"limit":1,"used":1,"devices":["5e89a277-7033-43b7-9e58-449cba7128ca"],"expires_at":1798477199,"created_at":1795861759,"label":"","enabled":true},{"id":"caee65fc22f9","key_hash":"19cb6a7612b0846990916c9a21f527b29f85471e39544b1c94ed693cd493d8b9","days":365,"limit":99,"used":9,"devices":["69ec3fe6-f03a-4a6b-8284-7e842b433228","9e93bf93-1840-4ef9-b41c-c9120798c251","2c397a8a-3c75-4f56-86b2-25b5d6013df2","4f972eb6-2af6-43c6-80e0-3c8220f3e661","fbaab258-6169-43df-844f-3dd1bbe32657","ea086c90-88c7-4d0e-8f25-b44eb522c4bd","355cd8c1-c372-4dc8-a92b-8d9b70c82807","a1ff1440-31b3-4cb6-81be-1d7e27367fce","be03d68c-0cef-4b27-bc78-8d0411d2bec8"],"expires_at":1798649999,"created_at":1796035430,"label":"","enabled":true},{"id":"4fcceefc3ccb","key_hash":"2132e953bc3731b91183ad06d607041c63faddc371fa78e3ca1542860943e77f","days":7,"limit":1,"used":1,"devices":["bc8a8276-97f9-47e7-8ebb-09debf6a1da0"],"expires_at":1798649999,"created_at":1796051625,"label":"","enabled":true},{"id":"861f7a99aa06","key_hash":"f5f1055c30f521c3c49c732ed8f6399c15d5507a375e99068a0159fe8def92b3","days":7,"limit":1,"used":0,"devices":[],"expires_at":1798649999,"created_at":1796054742,"label":"","enabled":true},{"id":"c7a55d923393","key_hash":"35ff2f19749b849ac0c9179ffc382ca1d1baf8937ae99aab947754fb9afb24d6","days":30,"limit":1,"used":0,"devices":[],"expires_at":1798995599,"created_at":1796371901,"label":"","enabled":true},{"id":"3c181f19b3dc","key_hash":"fa19565d50e57e06bfd624771d4bd4b184ab1102f2d22330c2f749f47b7017e7","days":15,"limit":99,"used":8,"devices":["dbdb3ab2-a91b-427f-ba07-7414e40eac15","405cefce-552b-436b-9c5a-50f349bd3fa6","6cb88ec7-7cfd-423e-b86a-22fa19b7cc85","df3aa8e3-66eb-4fd1-a30c-786d48123f4f","dc06ff8e-f42f-4a18-804c-b86073a3eab7","fdb6d8c5-84f4-47e5-8ec2-d3c97376841d","aa297d6a-66a4-49f1-9cf2-bcb878a7fb54","24bf133e-9459-49bb-9a8a-0fc1e4174699"],"expires_at":1799427599,"created_at":1796828408,"label":"","enabled":true},{"id":"tg50238-5017e478","key_hash":"3a9917c42085fb366d1712d4dc187e994bc854991bcf506868c947a398c0949f","days":7,"limit":1,"used":0,"devices":[],"expires_at":1828544399,"created_at":1796964313,"label":"TG 5039150238","enabled":true},{"id":"tg50238-abd74086","key_hash":"61c7833d60dc3e0b845b93de728df035bba33c51a59007054a060d5c4b36cfb1","days":7,"limit":1,"used":1,"devices":["926cd5bc-47d8-41c8-98aa-9afabf5c57af"],"expires_at":1828544399,"created_at":1796964348,"label":"TG 5039150238","enabled":true},{"id":"tg21281-d670274d","key_hash":"3f4a9e6d3d4605475f2782310e127a408f760bc88ebf3c2db21af5e337552ee5","days":7,"limit":1,"used":0,"devices":[],"expires_at":1828544399,"created_at":1796976921,"label":"TG 7793121281","enabled":true},{"id":"tg50238-b8489dd2","key_hash":"ec68440c8720f6a770bcf33e838ded1b1d5c7e47d0e5036c69c577d609525bf3","days":7,"limit":1,"used":1,"devices":["9ece5f65-9163-4f3d-8825-30c60d96afff"],"expires_at":1828630799,"created_at":1797082625,"label":"TG 5039150238","enabled":true},{"id":"tg11019-1898940b","key_hash":"841b4b17726ad63131d62ac4621b53ed1febb8451738dc3c3b9c552ec684ac49","days":15,"limit":1,"used":1,"devices":["72bf7dc3-f6c9-4906-b747-1daf681d8d01"],"expires_at":1828717199,"created_at":1797123851,"label":"TG 7913211019","enabled":true},{"id":"tg61901-ebb55b16","key_hash":"eb42c32c34adfcd141c58927994a55369af85a48d70e8b6f838ecb984c3428dd","days":7,"limit":1,"used":0,"devices":[],"expires_at":1828803599,"created_at":1797217245,"label":"TG 5553461901","enabled":true},{"id":"tg50238-c229ec07","key_hash":"1d5074b746fac8af413d516fdd15b904da0df946faafbdc224baa4be2f459d68","days":30,"limit":1,"used":1,"devices":["d33f96d2-cd65-44d4-8e54-084da7403303"],"expires_at":1828803599,"created_at":1797244292,"label":"TG 5039150238","enabled":true},{"id":"tg50238-3af1ba5a","key_hash":"6022ec62fe7831dc96a7797f15690652feb3f6723de206f998e738c1207249e9","days":7,"limit":1,"used":0,"devices":[],"expires_at":1829235599,"created_at":1797643278,"label":"TG 5039150238","enabled":true},{"id":"tg50238-108398c3","key_hash":"02bad35c5cce973b03e0974d7270a74707a52fb4480e8f5de1808c93e700358c","days":15,"limit":1,"used":1,"devices":["2f3accec-3779-4dd6-ac41-98c6a5b6573e"],"expires_at":1829235599,"created_at":1797643389,"label":"TG 5039150238","enabled":true}]}
+{
+    "version": 1,
+    "name": "MKG TUNNEL catalogue",
+    "update_interval": 3600,
+    "servers": [
+        {
+            "id": "V1",
+            "name": "⚡ 𝟏 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Thailand 🇹🇭",
+            "country_code": "TH",
+            "protocol": "fastdns",
+            "address": "129.121.128.118",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "129.121.128.118",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.128.118 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUIRUj25zYnoyFMn0OrKC3vT6X0uUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0zNjEx\nMTMwMDQzMzBaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQC0ma+pAMUS/Kk10bxOAKnQ3mufBng4wg5PNsgW/+2k\nUFowhk1T+1k9btJLBg4Q5YXeWPzQgyBxLtqbSB8ZxcqC6gWFDGAznyeAO1Eg7dqO\n9uoddSaVw55ZraamklZGPgyY+3BI/IaZQN8DzHTSv9WL91FJRExpGoz9cw/PyEao\nqtrKmDPN+jfEomkkGcXzzQEGwuI7mC9nGQfO7eKaB04Ay1Qt5Bk9U5najaYwa37k\n/XnDUGorq/MzDLNUtBm1kfBNDTxFuKr9XFzMt0S/R42ayH+70HY+kL6APyd2LE4T\nVgPUhy+sMk0JVwNO98dELdN1RtidmL2DJ5MXOZa4o2URAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFCI4cl1nFrJRM9xkg8++6qL6IOwSMFAGA1UdIwRJMEeAFCI4cl1nFrJR\nM9xkg8++6qL6IOwSoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQhFSPbnNie\njIUyfQ6soLe9PpfS5TAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEANpIcKRnNBP2R8FP87LnIeAi31VudDKmGzo5o9sIoX4OLn/+a\neuxbdlqIPBDCZLCT4GJhtQDHfvRWPHTOd8FyFSaKss8tNZR+fKVYR6f9x+5zPltk\nxLSVRBVJ0Afvh+epaWlaNyCGVz44HzNZO+x2Shf95NWcKrsTSk17yh75Gp0R+tRR\nivaxC92GGatLpZfunoNz0b+wjWre0uwud7aMqOfL9hNvb24SH9zObZz8b+jVXtQS\n2RTSRZDqE0lDc53QeCBsIMVPnICuIb0f+0ajOOLsd0Tox3nryVZyQsCqlSycRBvx\n3ERD42Kzt+0z4kNFFl+uNb7jRQr8HkwjnrWvOg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOsjRb0vDNPTSBRoVcM36eYwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjExMTYwMDQzMzBaFw0yOTAyMTgw\nMDQzMzBaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAMw/x7hKHn+PT2aJ9phk03I2G5VOfj4RPzwoUmR5uQqKIiMgZNnZ\nEO23whVejSuZy7027qF3RHoZ1CQIWFjoX3pXfnoeRPzqn3KNc1GDk7AA6TZw1Ry1\nA6ntPbbLSgO1RGvIjYvUz4dshtmxfph/dFNlrC2fMAMuBMXG0a9z/fp2TL1064Yy\nFywd84s2YU9rwg8+nQIAuUnKodXWf8o1KY66UIZFcKKHmi/3smeK5yTvV0RxGcmr\n/H12ADOWy0R2OEXiT0HJBa2ZbiPjwDvSzM6+bp0PyblOLweNmjsqIYgJfGJEkbFG\nqRlhejCOVOGcBPmwLqokZohT5zLRFkAyVzUCAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQXfN52w9NaZsQLDhQsnf+BBzI0fDBQBgNVHSMESTBHgBQiOHJd\nZxayUTPcZIPPvuqi+iDsEqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUIRUj\n25zYnoyFMn0OrKC3vT6X0uUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBSW3FcQ/cVTKN5H7JUxmkvnT3LFPVtaL1K\n6Z7w0zwSVgithxczHsB411QXvOwdFOQJ08emJfiopYjFrVT6KvGv9CWyc4yxHhGd\n3W5Ksp9dDwiVTGwX7zpkkdGr5mIAAKtFtYVeniZgyepUjXw8DgSDkY7rBwXMlFx0\nHb28SkhA8B0jEdKVMdqhdbdlzem50l8zEbORBtXKEn6yF2l1nrh6ozW1CJZLMjpX\n7KTxvusFKcIKPJxxizjkPG5cSPQCV55cw6C/tzehtD6MkwasgLrvKl2eV706wJ7G\nhzwU0a+T+rCLJ3fQ1yTXupr3nUMdBsEtwvuxnL41DaeRbXWl016P\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDMP8e4Sh5/j09m\nifaYZNNyNhuVTn4+ET88KFJkebkKiiIjIGTZ2RDtt8IVXo0rmcu9Nu6hd0R6GdQk\nCFhY6F96V356HkT86p9yjXNRg5OwAOk2cNUctQOp7T22y0oDtURryI2L1M+HbIbZ\nsX6Yf3RTZawtnzADLgTFxtGvc/36dky9dOuGMhcsHfOLNmFPa8IPPp0CALlJyqHV\n1n/KNSmOulCGRXCih5ov97Jniuck71dEcRnJq/x9dgAzlstEdjhF4k9ByQWtmW4j\n48A70szOvm6dD8m5Ti8HjZo7KiGICXxiRJGxRqkZYXowjlThnAT5sC6qJGaIU+cy\n0RZAMlc1AgMBAAECggEADx2BOEAz9ZizdZEsMKb1hvQ+IlSGvy0jkt4hCtJ/QSpr\n0FGrZPvNZuo8cLxokht1mnEgQ87BwI98xZXgg+PefP1QnNT0ogry9dVF/XhRS6sl\nlyPOgatbtA2cjZSJy7B0ec2DvB9ppEoByMZ76ek0wJ87mLy5HuMe80v9ZJCe8RQC\nSLJU4oQtgYDg6IEMG5fpb4ujX4LtPhOcR0sXrjG4yOSVOgbjmezKYjFCKG6IUPgJ\nKSwWtqI+z97AHGUcVQOCx1JKQkSLGE3jlAUy0HaUtRbEI3puafrSk2fpV+p026By\n0FYQDOmaQntPerIgQuLd/WyyqNb7lxtabU5HJ9+/2QKBgQDdHB1+xJN+kJuK7AdS\n+VDeQbwZGQlt3GSguUnK1dPwAcWtBBujNCZgagYctE0+cVKMjgJc0E5AHmzOXupv\nWNghhCYSgEcUSnr+6R+1A9jJS/6kkO8/ni20voMFDNiuodLDU0B5+VLjG1xdvnKk\nNXWbxCDdW2o9YyjQA8y6r6x2owKBgQDsepDgGKf9i919xI6P1U/vjKKPJR+U2Vk2\nRQPXMisEav8VYhCXcYaviLvVKYuHKFnbAwIdoqUg3Ww3rprL66A2EPWwHHbJVSHR\nn2+L0S+vfzAMOZiuMCzMuJmWI+CplB6GWFa7ML09LEfv5Wh+DWxbDD8wFA0CFKZq\n3Q9P8bPQRwKBgQCRET8wytxSb6H9dXogsD6kc9BrTwfmsnC7GpYVpFEW6LK/HzDa\n1P5Qx38XGhyL2WHloc5fArQ0UUHl7FQ3lbzH0KICBXOdFni4Ak+xPcLf3yJE6mpt\n/OPT8CKaD6Gigb18NYTaAgClzG+/eZJRtllhRz6gvLdpa0N9puCNo3CtrQKBgDe7\n82U9qmoxirRXnRn9NmfJB48hOr5EM6h8v5j6c/UImrIZeLuYwBui6FInBoGGWxcp\nMFh3ut9yEE1XU5h4Ijxb5uvo6X4uGFhlcU7MsKZ2HYbkFD4JkKV3ZItkTVDqXf9f\n1qErrY47X4EE2onK9BzJWCMmtqIk58wL6c33s1+FAoGBAL/2gvzTuyYy4OcyUS/p\nPhyzA0VijF0AmO7yeVSIbrSI0Qu0E4bx53Z6+8kb+ctBbwAWfg68YWd5EGpNLi+x\nanvgktWma1WuiBLfV+0ig2sx+RAB2TK6AzAPFqx/R1QvGxXvHHLYFwrJblIZMzAx\nVMyulEGbkLsflP0DS7llbR6O\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n-----BEGIN OpenVPN Static key V1-----\n09d52f118d945af8b539a2bc92097c9d\ne4ed10b1107bd299d34f71daab10a5b2\n27f6710506bf5fc1c2fb3b5ea2e8d8b0\n769317d74803b91054fa77d13f7bb321\nb727dd41f6d7a82d496eec2af94a3ca1\n28719376ccab3be0a78e0497a5e1979e\nf96e4df93cfaf367f319d821b2cb9ddb\nec42c5e250ec32b0c6714857d568d383\n890dfc569a672d3c051cb23517058989\n4830baca4b271eca1c19c0469dd7b15c\n6a46eb072134bc0e4dd9c23ac2c85e93\nc600c3522f566885a38c625dd36c4632\necc33a1d9defba5244e1bafe790702a9\ncc2d0aff2fe9838367bef8248bef64ec\n400098a6740cf673fbac9af2a1d829e9\neff9557945b3e92734a1e041570d6789\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-2",
+            "name": "⚡ 𝟐 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Cambodia 🇰🇭",
+            "country_code": "",
+            "protocol": "fastdns",
+            "address": "175.100.126.183",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "175.100.126.183:53",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 175.100.126.183 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUd92gEqVcxEuEArYvL2uIhxfkOUUwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxNDI1NDFaFw0zNjEy\nMTUxNDI1NDFaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQDNGXQLC5+ehU3GkXSy0QRAXckTvAUjzHpcXUSBhgvo\nQGmPPwDKXgWQpN456ED9L/mPzp3dUfHsOsINsnSCCoWErit5F+pD4F7rNNez+C5/\naTs/wiFDetb48KENq1T6pcV4zUhTvfrPWpi9/UYiBYMBUzN03GcDFNXIax/wvEoh\nNLuNd7aGyRjhBdJByHVLWgLtkVopgxB3j9royV1kSLx9wStP4ARA3a4/+THCl1Nl\n4ZPVoBARcymDrsKIiE9Ir9QWZCtMyqp5pJ8LaMa88VjlVDwQltKO5CQfI9HRUb8X\nD+Q+6wT78x2EvtoUAex4yicYmDxq4RQzPGMTvOl3BD0LAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFO0LjNW8bvAjOcXjxiOKQhQV1odEMFAGA1UdIwRJMEeAFO0LjNW8bvAj\nOcXjxiOKQhQV1odEoRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghR33aASpVzE\nS4QCti8va4iHF+Q5RTAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEABYRO0G2F3V+M1RkFeI+lxjpbsXg7spDEIH7fdYsv9wWGNCcn\n26TTQh4uTQJvWjofuOcBghAkGYt81tiGP/zf3LPv+eoAKEvWlqQGVhkppRNBFZjx\ndUfYcMZwFSXc/FpwL6H7r/RuXlLZ0pWf2WY3ojPSOkkwxaZ1BKa5546kgo+TxF9O\n7kjjxksYBAn2ONJDA6tFV50TM/Bak1V9DaD7xNGH1HKr53KViaJkMT7ZVNeR8sat\nYZil+21rcSNgU1lR0KOjBIWnu4AngKorrV67SQXTrR3RqRUP8MnckMr9IVazRma5\nrjqukSfatTTxsE1svJHZkA431sKURT3Klq5vlQ==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            8f:5d:e5:80:41:29:d6:a1:15:e8:a4:df:2f:38:38:ed\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 14:25:43 2026 GMT\n            Not After : Mar 22 14:25:43 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:aa:40:11:e1:dd:92:87:21:7b:6f:f6:e6:4f:e0:\n                    19:26:89:3a:00:4b:a5:24:a4:6d:44:f7:f2:68:bf:\n                    f8:d7:81:d2:05:3b:da:e1:d9:ce:f3:e8:c6:c8:8b:\n                    0d:e7:c1:9b:87:2c:ec:4b:29:1f:a7:02:ad:54:0c:\n                    45:87:22:ba:d5:cd:c0:02:46:b1:81:92:98:44:1c:\n                    3e:3a:42:f5:f9:60:12:e6:21:a7:88:b6:34:a9:28:\n                    09:47:f5:6e:80:fd:6d:6a:83:8a:e3:97:84:e9:7e:\n                    7e:2e:e0:1a:df:42:bd:fc:ca:87:96:43:1f:60:d9:\n                    f5:28:ec:37:90:50:db:d4:aa:6c:73:3a:d7:c6:2f:\n                    6c:df:29:2f:3b:8d:94:33:91:7b:2b:d6:b3:cc:a4:\n                    e9:76:42:34:e4:f5:f9:7f:31:44:07:bc:c7:8c:3a:\n                    31:09:c4:f0:01:0e:2f:89:87:2e:5a:05:89:57:71:\n                    1e:36:00:9a:33:90:b1:c5:4a:a2:71:9c:de:2f:c6:\n                    69:31:ed:ad:fa:aa:c1:da:f6:5e:7a:24:42:ea:a6:\n                    71:d7:56:47:0f:9c:3b:6b:76:6a:41:37:84:39:be:\n                    28:09:e8:db:da:21:e9:f6:c4:01:e7:ee:c8:08:76:\n                    a7:9f:12:75:41:26:1d:d7:2b:34:ab:5f:87:f8:86:\n                    1d:bf\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                1C:88:FC:8E:1F:9C:60:86:4A:C6:80:67:99:3E:E5:97:DC:A6:A4:D1\n            X509v3 Authority Key Identifier: \n                keyid:ED:0B:8C:D5:BC:6E:F0:23:39:C5:E3:C6:23:8A:42:14:15:D6:87:44\n                DirName:/CN=FastDNS-CA\n                serial:77:DD:A0:12:A5:5C:C4:4B:84:02:B6:2F:2F:6B:88:87:17:E4:39:45\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        37:de:a2:6c:d6:6c:37:bd:8f:3c:c2:fb:3f:6c:40:d3:2a:e4:\n        55:0d:ca:7a:46:e9:6a:25:e1:02:91:09:2b:df:fe:9b:15:bb:\n        e8:c1:e0:35:14:59:4c:ea:99:cb:09:75:11:1c:4e:d2:dc:61:\n        06:8c:2f:d4:81:1f:82:01:fc:e1:04:83:37:29:ed:ab:c7:eb:\n        97:58:76:52:ef:59:26:17:09:ac:7a:f4:69:02:da:ce:7e:1b:\n        f3:6f:70:63:6c:13:f8:2e:98:5b:7b:eb:e1:4b:1f:0e:77:a9:\n        df:2a:3e:ea:5b:85:a5:35:79:1f:87:89:c2:3e:19:3c:59:52:\n        e8:63:eb:29:de:ae:cc:cd:ed:13:d9:67:ca:d1:e5:2e:df:06:\n        66:4c:14:2b:66:0c:af:93:db:42:9f:87:11:65:6c:1f:1e:80:\n        a6:0c:28:12:19:cc:d3:45:39:27:77:21:dc:45:48:44:ce:1a:\n        4d:d4:32:77:d7:7f:e6:0a:b7:81:ba:ef:35:ca:27:d9:b4:6c:\n        15:3b:ae:dd:70:9b:85:ac:1f:fc:86:d2:09:ef:04:db:36:83:\n        66:87:d4:5a:6e:59:19:65:ef:01:7b:83:95:3b:af:6b:a2:37:\n        f7:ec:a4:f1:da:87:78:a2:90:2b:14:9e:1f:4c:be:a4:c8:7a:\n        fb:3d:0d:d2\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAI9d5YBBKdahFeik3y84OO0wDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxNDI1NDNaFw0yOTAzMjIx\nNDI1NDNaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAKpAEeHdkoche2/25k/gGSaJOgBLpSSkbUT38mi/+NeB0gU72uHZ\nzvPoxsiLDefBm4cs7EspH6cCrVQMRYciutXNwAJGsYGSmEQcPjpC9flgEuYhp4i2\nNKkoCUf1boD9bWqDiuOXhOl+fi7gGt9CvfzKh5ZDH2DZ9SjsN5BQ29SqbHM618Yv\nbN8pLzuNlDOReyvWs8yk6XZCNOT1+X8xRAe8x4w6MQnE8AEOL4mHLloFiVdxHjYA\nmjOQscVKonGc3i/GaTHtrfqqwdr2XnokQuqmcddWRw+cO2t2akE3hDm+KAno29oh\n6fbEAefuyAh2p58SdUEmHdcrNKtfh/iGHb8CAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQciPyOH5xghkrGgGeZPuWX3Kak0TBQBgNVHSMESTBHgBTtC4zV\nvG7wIznF48YjikIUFdaHRKEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUd92g\nEqVcxEuEArYvL2uIhxfkOUUwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQA33qJs1mw3vY88wvs/bEDTKuRVDcp6Rulq\nJeECkQkr3/6bFbvoweA1FFlM6pnLCXURHE7S3GEGjC/UgR+CAfzhBIM3Ke2rx+uX\nWHZS71kmFwmsevRpAtrOfhvzb3BjbBP4Lphbe+vhSx8Od6nfKj7qW4WlNXkfh4nC\nPhk8WVLoY+sp3q7Mze0T2WfK0eUu3wZmTBQrZgyvk9tCn4cRZWwfHoCmDCgSGczT\nRTkndyHcRUhEzhpN1DJ313/mCreBuu81yifZtGwVO67dcJuFrB/8htIJ7wTbNoNm\nh9RablkZZe8Be4OVO69rojf37KTx2od4opArFJ4fTL6kyHr7PQ3S\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCqQBHh3ZKHIXtv\n9uZP4BkmiToAS6UkpG1E9/Jov/jXgdIFO9rh2c7z6MbIiw3nwZuHLOxLKR+nAq1U\nDEWHIrrVzcACRrGBkphEHD46QvX5YBLmIaeItjSpKAlH9W6A/W1qg4rjl4Tpfn4u\n4BrfQr38yoeWQx9g2fUo7DeQUNvUqmxzOtfGL2zfKS87jZQzkXsr1rPMpOl2QjTk\n9fl/MUQHvMeMOjEJxPABDi+Jhy5aBYlXcR42AJozkLHFSqJxnN4vxmkx7a36qsHa\n9l56JELqpnHXVkcPnDtrdmpBN4Q5vigJ6NvaIen2xAHn7sgIdqefEnVBJh3XKzSr\nX4f4hh2/AgMBAAECggEAOMblL84U77vazpwocrrpqFBbZ33StUWgqz+FOCnNcxF4\nWQZ9GJTqz6zxni/Bk2id1ZbFtssgIzJhW4Y8KbULWgIj5p5s1ClvXkeM+SEbpu7D\nXrwagx1AsqkHb1gKYjoiI0N7Lit5x+THcBqM26gGdCeW0CXScRo/CEa+wQI2TdV8\nmRsXRKk69m9310kpZTLkhTGVSYXTbzNCi0D2N4Gpgg7HVY3xIIq28z803sHkJsJf\n9bknIJ1x6kmv1/UdEm8exLUCI74890CCXyesC+d6nvrR9xc8zduM2VFzVgxGqDG4\n4KyW6K7N4KuYCtkzgPxACJDIt8UVuFAju0hZG+WZAQKBgQDdXYKs5YUFKOmEnEhO\n7hrnAZOMSg5PJ52OgMTWWtpQJMqEPQatobiM7KgbNzsmzkbGQND663ByzgqM11xC\nmf5jjFNK0CIaGHVKMY1EstRKVrSNpKFB6pl1vaPQ9sQKj5qDovWY4vuOz99NlLZj\nkM4r4ZyiVcN5sHV4Rm2Ujvm9awKBgQDE4zdp2YnM6pnUhcVzNKPRWlrVG5Ij/lqa\naiXgI09xyAzD0iNRYtmC9odXz/gJUZJ0eCibrjX7E92LnCm5VcohkxnVALaUYa0b\n1eVoorn3wKv6Gjx4h01sOmYg4wGRybaO0nVr8jXViSwBRkZHrLKXa42cGJOVkFb0\nG7bdn4mB/QKBgAt+jomBxX12GWIMZ2jJzlXObCXttn5/tRuwLghfYVSmBGoHbTBY\n5GdU5om7PXQPY/dpaDCPRyB++GdFy4Gd02rB35VT52FpgbWfixFVI9bUV72/Hax5\njQxjE32HQri1qjVJoe0VZDCPNK4nmazj2QDIT0TSpTrNYdwj9A6xueAPAoGBAIly\n9mR28bSUsv+iw81Bmnu00GSl8sgd8bKLGBX5kKSmPAMY2H8guyiqYqHzFf2rbMrS\nd8b3P8ggfjHQu3AfbBU0VHxXGx9LcUZVdOovcBR99ZGMb1rVWj+MJXAgCiB06XWb\nh03ssZh5QrdBEB9JeQQsmZe3sJBhS9Lu5iKiFaUhAoGBALFjmBXDVEeqdJ7VMQCB\nk9fBmVRbovOChqdWBFGanJ5PMUgHQCMjVsLHttGDUqLBAGUtS0R1Yu6hQ371Kfvs\nEEolXYe5z+kQhAKFBCRjBHV4yT9wpFlVHtZ4oVUyL6aX3j5jSTCBMEjAARFa3CWf\nFDeqennlI+cTS9B0NB+cKuqE\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\ne29db6227afc4e820d80adecd61df745\na9a12f4176ebf247fa15c93b76ef30aa\nbf8280ae5dafe2b7a627d1364343d45c\nabd3a469b816a78403f982f28c8a5c96\n590ca3ae1acfcb19b9789f2b5c328c93\n3468f86d7190066a263a9da437fa6949\n8e3d09e103b2842676565cbae49f74f3\n5323616ad9b067ef0af2a396cb0a6d16\n8c29fc2429d679bdaacee2901454095f\n0769416c5105ba7b3777cbfa7b7faed8\nb87d3abc3fdd674b1851f9dd5457f71a\n171bf04be0a4faa80893f8aead77dbae\ne1d759e44dbabf47104c54c9b5bbe901\n67bc68a8579cf09d422ef2bffb2176ba\ncecf60a46493b748c8a00844b6ab77ca\n98574fe97054ac0e6d2df8c6ae71e7f0\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-3",
+            "name": "⚡ 𝟑 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Singapore 🇸🇬",
+            "country_code": "SG",
+            "protocol": "fastdns",
+            "address": "171.244.44.242",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "dns_resolver": "171.244.44.242:53",
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 171.244.44.242 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUGdnXFhVgdl0PpYLDoX27w5G1T8EwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxNDI2MzNaFw0zNjEy\nMTUxNDI2MzNaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQCg+7wZ5u6Bb5ahgXeJQ5O/MuhZxrS+bsIxH/vVwS+n\ngZlo6AbTHHvmjEqjoD55BfSCnaeB+kQo4pPrRh1aWp1mr1sanrlZvG6yXoDfJ8Ln\n629KYjMWthbUKxqy+xx7jhYl0Gk6ZYuj7vs1CrDzxNcq3zDpu9YpKEyUDRQ6VMFz\nvWv4jgKMiXjkynXkzz+6Vl87gg/VVWOa0jDERxTWQshhINzFg4oN3Icf0K0CA2uc\n94RVrdF9z42U/Aj2OgTWpMtIGYg5CTtAhVIvrhzDZc012EDsXkW9gPaxLbvDOHy1\npd+Qt5ZKsqa4IXGRQMfaVUEhdVQk3aalM1K30d/F0MKnAgMBAAGjgY8wgYwwHQYD\nVR0OBBYEFI6ied54D/q9k+7+kd2g2WZ5ni9TMFAGA1UdIwRJMEeAFI6ied54D/q9\nk+7+kd2g2WZ5ni9ToRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQZ2dcWFWB2\nXQ+lgsOhfbvDkbVPwTAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEAIhE7YiHJ1Ms9WDcJPQ3c6MxiLrKJBRSF8MqhFQlYaE+2Ki4y\n7CnEFIX+5ot9+9P0vDqMY2FnYw0Ahlr3qrsDrXR55pulXs9j0pvkwaIQgaHsEI+o\nsYwmb+yeqk5h7Z+Wjw2+FqtBT2Ah1KQqhkpvc3su4wFUBBF1mjytp0SIIrCEKw6e\nwGvB7xrvn66EbZ0fES8A0PeJa+A3/w3C9Avr7erEW3uO6gQ1h39KHe9L4x+XNQCx\n15NUPnrroVEhNLYUQcAJirPfdoH4voFhb3/AIekDkVVSgdXMQTZI6sM9PcAAlf7W\nYUthO22kKSBxqjeUZWP5tG0L96wpgO4u64Fjjg==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            53:ee:d5:f4:3d:3f:fc:93:34:81:d9:9e:9a:6a:d3:f1\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 14:26:34 2026 GMT\n            Not After : Mar 22 14:26:34 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:be:0b:ff:62:0d:3b:a1:20:97:97:ee:ec:08:f2:\n                    6d:15:2f:47:fc:3f:4d:c3:6c:88:a9:05:5b:d5:59:\n                    d7:c8:71:06:17:ec:9e:25:8f:26:6d:31:e3:5e:ab:\n                    f3:db:3b:b4:fc:7c:c0:e7:5a:7d:23:d9:ae:6b:de:\n                    99:ed:23:4c:a7:5c:b8:b8:82:02:39:72:8f:0e:d9:\n                    d6:3b:42:2f:25:d3:c2:d4:64:af:86:15:eb:9f:85:\n                    e8:6f:ec:b8:f3:9a:7c:b5:30:52:cc:ed:69:31:54:\n                    f0:d9:f1:08:f0:37:c0:95:0b:b9:4f:ff:f8:b8:48:\n                    fe:0d:5c:5e:48:e7:1b:23:ac:52:0f:32:86:5a:fb:\n                    09:5e:9f:fd:bb:b6:cc:d7:78:12:ca:b2:62:3c:85:\n                    14:51:59:26:af:eb:09:94:ef:cf:92:4d:cf:2e:25:\n                    73:47:36:98:39:89:ba:0e:d5:46:ad:9e:c1:f5:bf:\n                    d3:b0:86:be:3e:f9:75:fa:0a:d7:97:4f:08:f3:42:\n                    2d:43:1f:ce:7a:ac:49:b6:da:61:0a:89:da:c8:fa:\n                    88:4d:9c:6f:7c:a5:b6:c5:bd:5c:7d:4e:a1:d9:18:\n                    ca:04:ac:0e:5e:8b:56:24:ba:81:da:cf:53:9f:92:\n                    ae:48:2e:f5:f6:e3:ca:58:b6:af:af:a0:02:e0:6a:\n                    ec:1d\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                6C:97:92:AC:F1:1C:07:F3:B4:68:8D:5E:E8:6B:64:40:B5:EE:68:E6\n            X509v3 Authority Key Identifier: \n                keyid:8E:A2:79:DE:78:0F:FA:BD:93:EE:FE:91:DD:A0:D9:66:79:9E:2F:53\n                DirName:/CN=FastDNS-CA\n                serial:19:D9:D7:16:15:60:76:5D:0F:A5:82:C3:A1:7D:BB:C3:91:B5:4F:C1\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        83:6f:41:43:7e:80:85:09:d3:63:29:c6:22:2e:8c:b5:4c:ee:\n        98:f5:58:96:9a:a1:5b:ed:81:20:10:a7:55:0b:a4:1f:d1:2b:\n        7a:86:48:4c:d6:29:78:a4:b5:33:45:be:cd:b6:39:4d:1d:f8:\n        bc:7b:be:e5:4a:29:40:0b:71:95:87:04:87:43:56:8e:02:7b:\n        4f:85:67:e9:f4:b2:fb:0d:d7:a2:49:36:2f:d7:ab:63:c3:33:\n        fb:f6:1e:b0:74:7e:6c:53:ac:8c:1f:64:48:c2:69:d2:e9:44:\n        ed:24:9f:90:b7:b1:09:8d:3c:bb:04:2e:61:0a:2c:1e:7a:5a:\n        3c:19:48:ed:ab:c0:41:bd:5d:78:4e:17:79:cf:6a:2d:a7:0f:\n        60:5a:bf:b6:28:3b:c0:f5:f1:44:a8:b3:db:e7:f2:02:f4:3d:\n        b6:d9:f0:69:e5:81:7c:0a:2e:a7:f9:f1:db:b7:94:37:e1:d5:\n        e2:36:1c:41:ca:a5:98:8d:c2:95:dd:fe:ea:ae:e1:74:d5:85:\n        7a:5f:83:df:69:27:0d:74:58:ee:37:bf:35:0a:52:50:09:33:\n        f8:9d:4d:e5:ab:e2:59:09:bd:e5:41:4c:01:7b:65:e8:22:1b:\n        57:24:ab:bb:ef:09:39:67:fa:48:bf:a6:83:dd:de:55:ac:9c:\n        26:8b:df:59\n-----BEGIN CERTIFICATE-----\nMIIDUjCCAjqgAwIBAgIQU+7V9D0//JM0gdmemmrT8TANBgkqhkiG9w0BAQsFADAV\nMRMwEQYDVQQDDApGYXN0RE5TLUNBMB4XDTI2MTIxODE0MjYzNFoXDTI5MDMyMjE0\nMjYzNFowETEPMA0GA1UEAwwGY2xpZW50MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A\nMIIBCgKCAQEAvgv/Yg07oSCXl+7sCPJtFS9H/D9Nw2yIqQVb1VnXyHEGF+yeJY8m\nbTHjXqvz2zu0/HzA51p9I9mua96Z7SNMp1y4uIICOXKPDtnWO0IvJdPC1GSvhhXr\nn4Xob+y485p8tTBSzO1pMVTw2fEI8DfAlQu5T//4uEj+DVxeSOcbI6xSDzKGWvsJ\nXp/9u7bM13gSyrJiPIUUUVkmr+sJlO/Pkk3PLiVzRzaYOYm6DtVGrZ7B9b/TsIa+\nPvl1+grXl08I80ItQx/OeqxJttphConayPqITZxvfKW2xb1cfU6h2RjKBKwOXotW\nJLqB2s9Tn5KuSC719uPKWLavr6AC4GrsHQIDAQABo4GhMIGeMAkGA1UdEwQCMAAw\nHQYDVR0OBBYEFGyXkqzxHAfztGiNXuhrZEC17mjmMFAGA1UdIwRJMEeAFI6ied54\nD/q9k+7+kd2g2WZ5ni9ToRmkFzAVMRMwEQYDVQQDDApGYXN0RE5TLUNBghQZ2dcW\nFWB2XQ+lgsOhfbvDkbVPwTATBgNVHSUEDDAKBggrBgEFBQcDAjALBgNVHQ8EBAMC\nB4AwDQYJKoZIhvcNAQELBQADggEBAINvQUN+gIUJ02MpxiIujLVM7pj1WJaaoVvt\ngSAQp1ULpB/RK3qGSEzWKXiktTNFvs22OU0d+Lx7vuVKKUALcZWHBIdDVo4Ce0+F\nZ+n0svsN16JJNi/Xq2PDM/v2HrB0fmxTrIwfZEjCadLpRO0kn5C3sQmNPLsELmEK\nLB56WjwZSO2rwEG9XXhOF3nPai2nD2Bav7YoO8D18USos9vn8gL0PbbZ8GnlgXwK\nLqf58du3lDfh1eI2HEHKpZiNwpXd/uqu4XTVhXpfg99pJw10WO43vzUKUlAJM/id\nTeWr4lkJveVBTAF7ZegiG1ckq7vvCTln+ki/poPd3lWsnCaL31k=\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC+C/9iDTuhIJeX\n7uwI8m0VL0f8P03DbIipBVvVWdfIcQYX7J4ljyZtMeNeq/PbO7T8fMDnWn0j2a5r\n3pntI0ynXLi4ggI5co8O2dY7Qi8l08LUZK+GFeufhehv7Ljzmny1MFLM7WkxVPDZ\n8QjwN8CVC7lP//i4SP4NXF5I5xsjrFIPMoZa+wlen/27tszXeBLKsmI8hRRRWSav\n6wmU78+STc8uJXNHNpg5iboO1UatnsH1v9Owhr4++XX6CteXTwjzQi1DH856rEm2\n2mEKidrI+ohNnG98pbbFvVx9TqHZGMoErA5ei1YkuoHaz1Ofkq5ILvX248pYtq+v\noALgauwdAgMBAAECggEACmHFEkSvILwTO/a5MztBxUSqII1kFfcXDMYLqxSM4AN4\noJRJsWXoD1KzMpKfMDdLSaMWYK0bT/rjdzttBOeG7PpOPFocfVSU8cE/CEldzP8L\n/NFWm13AMPHo7ZBXgYtLdmnM5CqwsplgIkUeHA1XpRduXgCZmZZMi/X4pUU8FiSK\nsMInDb/ulQxz6T5O4Ekwjrv4+SQ+EUSwnTX4nFGIIgHMvumnAwYAoNVvPdBlsSuu\nREQay6uL1W7+a1WQ6wndpb82O9ziz+nZM9eGX8XtVXGTJexy3BJBkOJoxMWoHgYC\nhuvG8hP+Wx6vq8cKB9OGaizyWZOWjddPg8MVzONtCwKBgQDF7dfGjtzOzYYcP2yf\n65qVuquMzK/r6HtMip3yCUREEDrZcEtH7IgUlARegVao9AL2dVM+4dIU+9o4rSR7\nGEir7DAJSbZXdzuEjl+I2tk46UeVjRjYBh82O8pAweguU5qZxhyq/8AKmdmh5oJJ\n+SJh+IoQIceK48vRE502uNHTZwKBgQD1ziJDARGPgRfnxp2QzqOFYu9FGIJygw4H\n9rWiGgbG5vXpKlUp1w1CbwqgMROJb8POdgR3LDvUTDo4I/bZWTPEiPhH6YFlCEeK\nCJ65fUNpoea/Qa5U17ptxUnnjl6ItbbH9Y43xkQqzAdGrITHFqx89Lk0EborW2BB\nY3F7myt12wKBgEnFs7YrS3u9OO5QaYFVxIFoWUaaiDuKpGJMDEDJWWtxDS48X6LI\nM5RP8yzyUkWY5X3NDyER9Eaj9JtJVZ6X14ZU+zaLBe6l30Yx9sPAplRDBs5kD818\nwqdpM6JdY9fYi3gjUk4eEwsgevCQRSGjPUB87aDDpmdLLo2YHPHngzWjAoGBAInE\nqzda1fjUpg1mKNIMv2H3fZwAjLyZ77dO86aTZ9D7ikDRVUJKIkhl7FK0rvqNBfYl\n94LD7BSlVMw6fBR+BqHVEzNbEQcLiO04v52/M5V1BNuVeJxc/UShGzcJeLqu/m88\nliV0nqhOCpX2A8WCU9MFZvhkJzA92slLb0OUSNuZAoGBAJt64tK8sRMsG48tfVU9\nFMddm+XZg5x0BTSVC15M5fkDgE9vORfGKDLJIUlltwcUP1OBag0bpJpklGEfl2Ki\nCbssGUCHZXzGSD5dEL9DnexSrDFfMJmx38BwkS4FKkoWIdMGwjqD0eUKD8pWeger\noghCY0J6WCxoOBXxAisuZlXf\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\nc0ebe49c8fe22a57242efd62b3009688\na351a235961bc6b0dd25d894f4503bb4\nfa84f6b1d04e05468e596e0d8f0b64d7\n35399c7e4e499bbf6e2ade97a29a9c28\n5a31e296d27132bf7001d6e83b6dc3bd\nb30dd1fbd24c182f5d624e3110f42742\n77f2013d6f7e6172c263eb537f8781c0\nf0ba0f2ea436408ed0f0ecc08b3dbdf6\n4c5d187a3aa0ccd120ff737cac2fa0ec\ne7f143e038065668c7ab8fb3f009d0cc\nb2222cde2710a58cea444fd254e506ac\n100c9c13eb23881849ed653403fe8c6e\n5cbf3970b4c7116168d2d989f9192bc1\nb8f394ef43fa5d8bcda72712bfde0c44\nebae984487eadd86f834347516bcd5dc\nb585d2f25cdaacb3c49f973d3f72f827\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-4",
+            "name": "⚡ 𝟒 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Vietnam 🇻🇳",
+            "country_code": "VN",
+            "protocol": "fastdns",
+            "address": "129.121.146.100",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.146.100 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUID1LQr6uPlolbubu8oq16ZduV+wwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEyMjdaFw0zNjEy\nMTUxMjEyMjdaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQDJwo6LpN+O8+IWkbF+vhT3uheU6BcW6m1ipu2mMoTB\n2Rto/YDEonQkPLCx5JGG3UMnJ5GWJ0AV4qJtOBcMJQBS/B80J4vIVEF5Xp523765\nKehFoe+7i0yUpzGYp0GJ/l4AT1mkc5Yiok06/lVw7YHk+m6uG7FsquQHiQmo3Sjv\nVFAZHQpN2NtUoNxTTYrNx0riBn8W41K7QE0x0j/+4qWMkDuVpdl3c1wDfPjFwf21\npJcAixb279RN0p8grjuHTvnpmX/9vEJ0n+rEpZRvxVIKoECeq0PZlameZwRbfC/3\n7CS+RulRkmETZckZTpK0zYzIJJNGTJPyElR+ny0/YoGvAgMBAAGjgY8wgYwwDAYD\nVR0TBAUwAwEB/zAdBgNVHQ4EFgQUktUcVsVNqu3WgvkDjyBBCZrsMZYwUAYDVR0j\nBEkwR4AUktUcVsVNqu3WgvkDjyBBCZrsMZahGaQXMBUxEzARBgNVBAMMCkZhc3RE\nTlMtQ0GCFCA9S0K+rj5aJW7m7vKKtemXblfsMAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEAEHZcF2Pdklon0b3VhMDjbi2mOFpKVpN3pu8DqYnBpUqI6H45\nnjZH0kU0uZam10DJo5qV9swWI9C+ch/fgC3+/LjEt/CMzRVglKkyzBVmWzxygHZM\n/k4L00gcxDAgHQJRo7FxiYPQt8K31g1yJwoLXjDGIjyrPliKpIaS4Ud9Zzxtor7k\nsBMrQhv72NcEt05YwmZUcmVGkGIQUZ51+c9WqADP2ucR0B3P1qInTjDLL3v2L51r\nLHnAOQrTufwz92FIGIkTFtxtOUhUYC3kIKDJeqvro9ueFIhoaCq4KvSF0JRT5PuE\nxkv6JeR4v7tvrBsXIhQa0+LX1Z5iJP3HUbsFxw==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            e7:2d:de:64:c8:bc:f6:73:55:bd:dc:d7:15:47:40:d4\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 12:13:49 2026 GMT\n            Not After : Mar 22 12:13:49 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:9f:38:cc:3b:26:1e:13:2c:94:80:b5:57:24:99:\n                    c3:a0:03:04:c8:ba:75:ff:79:fc:36:06:53:b7:70:\n                    af:9d:68:3a:4f:e0:fb:68:61:b3:bf:2f:83:08:d7:\n                    07:07:1e:d5:64:70:d5:49:cb:7a:a5:2c:78:37:2e:\n                    5f:d0:99:15:66:2c:af:f1:3f:3a:9b:fe:59:d7:e6:\n                    98:8e:cd:37:5c:e9:c1:3a:fb:c3:87:f6:25:4a:da:\n                    b5:79:bc:e2:9d:1e:f7:cf:24:97:51:a7:f5:7f:73:\n                    e5:14:99:7b:61:f5:84:aa:16:fe:87:1a:7d:2e:d6:\n                    b1:4a:16:17:c8:4b:99:87:8d:cb:f2:94:33:51:3c:\n                    09:e6:9e:e2:83:bb:95:7a:9d:e3:dd:39:d5:8f:cd:\n                    97:84:0f:0e:cc:33:54:4a:b0:c2:49:d1:4d:58:0e:\n                    56:d7:da:3a:19:d6:d1:ee:4c:d2:3a:a8:a5:de:92:\n                    76:e2:a6:5a:19:b1:f0:d8:b4:1e:76:4e:98:dc:ca:\n                    e2:92:9c:e2:09:f2:d3:75:e6:41:0b:6a:84:21:c7:\n                    28:ca:42:a2:97:cc:05:d3:35:8a:69:d8:e6:1b:aa:\n                    17:44:8c:e9:c7:f7:ab:7c:94:61:54:aa:86:b0:83:\n                    bc:fb:df:86:5d:c6:8e:4e:e9:9a:35:8c:8e:2d:af:\n                    02:61\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                08:47:E8:20:8C:99:68:E5:C2:D0:1D:7D:44:37:C9:3D:AC:88:92:00\n            X509v3 Authority Key Identifier: \n                keyid:92:D5:1C:56:C5:4D:AA:ED:D6:82:F9:03:8F:20:41:09:9A:EC:31:96\n                DirName:/CN=FastDNS-CA\n                serial:20:3D:4B:42:BE:AE:3E:5A:25:6E:E6:EE:F2:8A:B5:E9:97:6E:57:EC\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        58:5c:b4:ca:cf:3f:fb:b4:bf:f5:8f:11:62:48:21:dd:2f:7c:\n        c0:22:fe:9b:47:5c:38:95:a0:41:f8:ac:13:65:02:28:89:29:\n        e4:58:55:64:26:2d:ed:7e:d1:eb:a9:9a:fa:4f:f7:13:e9:14:\n        1c:35:32:a4:e7:68:e5:5a:46:cd:ee:a5:be:aa:3f:27:17:db:\n        c0:1c:a6:fb:63:38:d8:ee:a3:d7:5b:d0:33:65:16:7f:a8:cb:\n        aa:1a:2b:f8:c0:2f:30:b1:e6:90:97:b1:c6:14:d8:bc:4f:ea:\n        4e:0c:05:63:cd:c7:90:35:74:ec:e6:95:92:f3:26:59:5e:7e:\n        06:41:25:b0:46:79:31:23:79:e4:ae:e5:43:7a:d8:9d:28:34:\n        f1:2b:cd:63:81:31:71:c4:35:d6:53:40:50:53:a4:fc:c4:60:\n        3b:79:82:2d:a2:de:ae:9f:ff:e6:a6:dd:8e:15:e4:7a:0a:16:\n        c7:68:fb:ba:40:91:41:d7:b1:13:c9:76:fc:25:57:11:0e:f8:\n        04:f5:fc:84:d4:8d:96:e7:52:96:74:91:0e:6f:2b:3b:99:d8:\n        11:50:67:91:d6:63:af:ae:c8:29:d8:60:a6:00:5c:e7:76:0f:\n        ca:39:9d:40:e4:11:d8:7b:46:b7:3f:b8:7e:88:f4:c9:75:00:\n        22:b3:88:14\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOct3mTIvPZzVb3c1xVHQNQwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEzNDlaFw0yOTAzMjIx\nMjEzNDlaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAJ84zDsmHhMslIC1VySZw6ADBMi6df95/DYGU7dwr51oOk/g+2hh\ns78vgwjXBwce1WRw1UnLeqUseDcuX9CZFWYsr/E/Opv+WdfmmI7NN1zpwTr7w4f2\nJUratXm84p0e988kl1Gn9X9z5RSZe2H1hKoW/ocafS7WsUoWF8hLmYeNy/KUM1E8\nCeae4oO7lXqd49051Y/Nl4QPDswzVEqwwknRTVgOVtfaOhnW0e5M0jqopd6SduKm\nWhmx8Ni0HnZOmNzK4pKc4gny03XmQQtqhCHHKMpCopfMBdM1imnY5huqF0SM6cf3\nq3yUYVSqhrCDvPvfhl3Gjk7pmjWMji2vAmECAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQIR+ggjJlo5cLQHX1EN8k9rIiSADBQBgNVHSMESTBHgBSS1RxW\nxU2q7daC+QOPIEEJmuwxlqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUID1L\nQr6uPlolbubu8oq16ZduV+wwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBYXLTKzz/7tL/1jxFiSCHdL3zAIv6bR1w4\nlaBB+KwTZQIoiSnkWFVkJi3tftHrqZr6T/cT6RQcNTKk52jlWkbN7qW+qj8nF9vA\nHKb7YzjY7qPXW9AzZRZ/qMuqGiv4wC8wseaQl7HGFNi8T+pODAVjzceQNXTs5pWS\n8yZZXn4GQSWwRnkxI3nkruVDetidKDTxK81jgTFxxDXWU0BQU6T8xGA7eYItot6u\nn//mpt2OFeR6ChbHaPu6QJFB17ETyXb8JVcRDvgE9fyE1I2W51KWdJEObys7mdgR\nUGeR1mOvrsgp2GCmAFzndg/KOZ1A5BHYe0a3P7h+iPTJdQAis4gU\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEugIBADANBgkqhkiG9w0BAQEFAASCBKQwggSgAgEAAoIBAQCfOMw7Jh4TLJSA\ntVckmcOgAwTIunX/efw2BlO3cK+daDpP4PtoYbO/L4MI1wcHHtVkcNVJy3qlLHg3\nLl/QmRVmLK/xPzqb/lnX5piOzTdc6cE6+8OH9iVK2rV5vOKdHvfPJJdRp/V/c+UU\nmXth9YSqFv6HGn0u1rFKFhfIS5mHjcvylDNRPAnmnuKDu5V6nePdOdWPzZeEDw7M\nM1RKsMJJ0U1YDlbX2joZ1tHuTNI6qKXeknbiploZsfDYtB52TpjcyuKSnOIJ8tN1\n5kELaoQhxyjKQqKXzAXTNYpp2OYbqhdEjOnH96t8lGFUqoawg7z734Zdxo5O6Zo1\njI4trwJhAgMBAAECgf9CV2gWknX1h0hZAzX2tMV4kR7ChEP7hC2SVRCMs7x4hEpy\nU0vC3PKytm6NQGBX7ID9WLDbY+0LkCaG13ZqHrQhM9LGB5JkF5atCWfcwvpOZxdx\nfB/8hpMDSB2qm7PQbmwn4xcpmXyw85kqUXPCB9/pqasOn/reM+uq8t716zS38F6n\nL+PC5jTmV9OZ33zCLFJMP1PUljv5jDnYQ97s/BGZgLbFuye4VWoqtzPQ5Vpnk1uA\nnQHz1vVWKPwPmx1CR0cu3+LuCRo/9W3NLGbz6BKl8LJwD5T5B9umHAq3j2gk9jTH\nlEyeFUC/C2dLabok3JqnnS0AL9lu9PPMlvla1wECgYEA3q5jf9VqF33r5mX0Z6fG\nz1GegPl6+sfs301TZIitxdzi2qI52vZiHJzcR4U54klawask4e8ZFmVctie/duli\nKM8siOE1uyt52JihjRVbRIQ2Hg07V5c01NhUttXepXRjdoC4ZC84rW53fNKAHoiW\nGJJBpnodcFEE+f/RKeLOg5cCgYEAtwunZgHtOUqUcQzmKrVBSdCkOsztqC/bTcDl\na0zCMwX1sgzDDsxLyq/dp4jWiAV5qZ0ZKGS34OGmDvXwO9/7JiVAlVzKRi8gJqPS\nnUIeYxWJA25o2IWFMoyOXmTuwVzKli+LiFMHTaoy7uUBjgTqPyxLFNBj4IDCGZhu\nVgaGCMcCgYAcSj9t0CkoTuEXZkCEorYJRK9EZ22OSrP3MpWzogGhr4xKhm2fOcoB\nJJR/qZdO/k6/aATJh1zCkaITqj0S2FeWI6vev+3Zl45lTA7KI7pym/FcJAYz/IvD\ntrAcglNE5eJ0/alvYOhscCpR+1Q3jNa0zG/2vHDdAg4FzNA/6AaghQKBgAj/w60a\nLyV/6yhbr/0tiBYu8cQKSyzXnXqHH0BVN772bgvg4L4bgSZn2wffjFyHmGGkXZZE\nzV16+oUFxlfLPTe04SX2t+MXcgc0Sqh8la3dYy0OAo2SkufXTTCK2cob28HieIOt\nQVCqK3LfQ2JOD44niVFupVpmOiSz/8iu7WwFAoGAY2pRQeS+0VjWL2khtyz4iNQi\nifclR1wT4n+l4didO/Iqknm2+fMo/fWmTenwqFb8bnv6fHLkIfvXqdk7WRIGtiMp\nsT/km7dE1q6+RCNU6Lau5VjHZjnN6+M5Cy2iGIVb9G+Gl4NTdZ9Ysylzod/b2EkF\nAwR8RGyzx3VRDCocUqI=\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\n41390fc89330802a2a09d4c4aff2ff6a\neee2db2b2f8e734238c02e9f9f0fadbd\n594e1da88ca6d01b3c233b4c6b86f027\nfa4150238f14057b329978e5f3d900b3\n823ceb724681a6379aa5cc5d714eb5aa\n89be0b52006aacf22410eaadb8ae4a84\nb909a5640c95628f3549e78a5df43a4d\n86ad6f6e862764063c9678c20fd22da6\n9c781a02806e3b94e8df41f0244e11ce\n3329a4ee6d949eddf882fe0dc08bf165\n6bdcd439c8d6b162765d0a6ffd92427d\n471ce5ea232782a691fa4d6e543a714c\n81bb8b2ac4c9701c1332a9c2a19d8475\n6578de0f5e185b6d4766452eb5cdf885\n13acb0b9230d59ceff2135a1784e9cec\nafe2b7f15f0d070f2bcc85d175aafd48\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30",
+                "dns_resolver": "129.121.146.100:53"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        },
+        {
+            "id": "server-5",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇰🇭",
+            "country": "Cambodia 🇰🇭",
+            "country_code": "KH",
+            "protocol": "vless",
+            "address": "kh.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "service_name": "mekong",
+                "host": "kh.khmer.qzz.io",
+                "sni": "kh.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/197/197505.png"
+        },
+        {
+            "id": "server-6",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇹🇭",
+            "country": "Thailand 🇹🇭",
+            "country_code": "TH",
+            "protocol": "vless",
+            "address": "th.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "path": "/",
+                "service_name": "mekong",
+                "host": "th.khmer.qzz.io",
+                "sni": "th.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/323/323281.png"
+        },
+        {
+            "id": "server-7",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇸🇬",
+            "country": "Singapore 🇸🇬",
+            "country_code": "SG",
+            "protocol": "vless",
+            "address": "sg.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "path": "/",
+                "service_name": "mekong",
+                "host": "sg.khmer.qzz.io",
+                "sni": "sg.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/11654/11654477.png"
+        },
+        {
+            "id": "server-8",
+            "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇻🇳",
+            "country": "Vietnam 🇻🇳",
+            "country_code": "VN",
+            "protocol": "vless",
+            "address": "vn.khmer.qzz.io",
+            "port": 443,
+            "tier": "premium",
+            "config": {
+                "uuid": "088dab95-c623-478d-85b7-86f19254fa1e",
+                "security": "tls",
+                "network": "grpc",
+                "path": "/",
+                "service_name": "mekong",
+                "host": "vn.khmer.qzz.io",
+                "sni": "vn.khmer.qzz.io"
+            },
+            "icon": "https://cdn-icons-png.flaticon.com/512/323/323319.png"
+        },
+        {
+            "id": "server-10",
+            "name": "⚡ 𝟓 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+            "country": "Unknown",
+            "country_code": "",
+            "protocol": "fastdns",
+            "address": "129.121.146.100",
+            "port": 53,
+            "tier": "premium",
+            "config": {
+                "local_port": 8080,
+                "ovpn": "client\ndev tun\nproto udp\nremote 127.0.0.1 8080\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ntun-mtu 1300\nmssfix 1320\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\nauth SHA512\ncompress lz4-v2\nroute 129.121.146.100 255.255.255.255 net_gateway\nverb 3\n\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDSDCCAjCgAwIBAgIUID1LQr6uPlolbubu8oq16ZduV+wwDQYJKoZIhvcNAQEL\nBQAwFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEyMjdaFw0zNjEy\nMTUxMjEyMjdaMBUxEzARBgNVBAMMCkZhc3RETlMtQ0EwggEiMA0GCSqGSIb3DQEB\nAQUAA4IBDwAwggEKAoIBAQDJwo6LpN+O8+IWkbF+vhT3uheU6BcW6m1ipu2mMoTB\n2Rto/YDEonQkPLCx5JGG3UMnJ5GWJ0AV4qJtOBcMJQBS/B80J4vIVEF5Xp523765\nKehFoe+7i0yUpzGYp0GJ/l4AT1mkc5Yiok06/lVw7YHk+m6uG7FsquQHiQmo3Sjv\nVFAZHQpN2NtUoNxTTYrNx0riBn8W41K7QE0x0j/+4qWMkDuVpdl3c1wDfPjFwf21\npJcAixb279RN0p8grjuHTvnpmX/9vEJ0n+rEpZRvxVIKoECeq0PZlameZwRbfC/3\n7CS+RulRkmETZckZTpK0zYzIJJNGTJPyElR+ny0/YoGvAgMBAAGjgY8wgYwwDAYD\nVR0TBAUwAwEB/zAdBgNVHQ4EFgQUktUcVsVNqu3WgvkDjyBBCZrsMZYwUAYDVR0j\nBEkwR4AUktUcVsVNqu3WgvkDjyBBCZrsMZahGaQXMBUxEzARBgNVBAMMCkZhc3RE\nTlMtQ0GCFCA9S0K+rj5aJW7m7vKKtemXblfsMAsGA1UdDwQEAwIBBjANBgkqhkiG\n9w0BAQsFAAOCAQEAEHZcF2Pdklon0b3VhMDjbi2mOFpKVpN3pu8DqYnBpUqI6H45\nnjZH0kU0uZam10DJo5qV9swWI9C+ch/fgC3+/LjEt/CMzRVglKkyzBVmWzxygHZM\n/k4L00gcxDAgHQJRo7FxiYPQt8K31g1yJwoLXjDGIjyrPliKpIaS4Ud9Zzxtor7k\nsBMrQhv72NcEt05YwmZUcmVGkGIQUZ51+c9WqADP2ucR0B3P1qInTjDLL3v2L51r\nLHnAOQrTufwz92FIGIkTFtxtOUhUYC3kIKDJeqvro9ueFIhoaCq4KvSF0JRT5PuE\nxkv6JeR4v7tvrBsXIhQa0+LX1Z5iJP3HUbsFxw==\n-----END CERTIFICATE-----\n</ca>\n\n<cert>\nCertificate:\n    Data:\n        Version: 3 (0x2)\n        Serial Number:\n            e7:2d:de:64:c8:bc:f6:73:55:bd:dc:d7:15:47:40:d4\n        Signature Algorithm: sha256WithRSAEncryption\n        Issuer: CN=FastDNS-CA\n        Validity\n            Not Before: Dec 18 12:13:49 2026 GMT\n            Not After : Mar 22 12:13:49 2029 GMT\n        Subject: CN=client\n        Subject Public Key Info:\n            Public Key Algorithm: rsaEncryption\n                Public-Key: (2048 bit)\n                Modulus:\n                    00:9f:38:cc:3b:26:1e:13:2c:94:80:b5:57:24:99:\n                    c3:a0:03:04:c8:ba:75:ff:79:fc:36:06:53:b7:70:\n                    af:9d:68:3a:4f:e0:fb:68:61:b3:bf:2f:83:08:d7:\n                    07:07:1e:d5:64:70:d5:49:cb:7a:a5:2c:78:37:2e:\n                    5f:d0:99:15:66:2c:af:f1:3f:3a:9b:fe:59:d7:e6:\n                    98:8e:cd:37:5c:e9:c1:3a:fb:c3:87:f6:25:4a:da:\n                    b5:79:bc:e2:9d:1e:f7:cf:24:97:51:a7:f5:7f:73:\n                    e5:14:99:7b:61:f5:84:aa:16:fe:87:1a:7d:2e:d6:\n                    b1:4a:16:17:c8:4b:99:87:8d:cb:f2:94:33:51:3c:\n                    09:e6:9e:e2:83:bb:95:7a:9d:e3:dd:39:d5:8f:cd:\n                    97:84:0f:0e:cc:33:54:4a:b0:c2:49:d1:4d:58:0e:\n                    56:d7:da:3a:19:d6:d1:ee:4c:d2:3a:a8:a5:de:92:\n                    76:e2:a6:5a:19:b1:f0:d8:b4:1e:76:4e:98:dc:ca:\n                    e2:92:9c:e2:09:f2:d3:75:e6:41:0b:6a:84:21:c7:\n                    28:ca:42:a2:97:cc:05:d3:35:8a:69:d8:e6:1b:aa:\n                    17:44:8c:e9:c7:f7:ab:7c:94:61:54:aa:86:b0:83:\n                    bc:fb:df:86:5d:c6:8e:4e:e9:9a:35:8c:8e:2d:af:\n                    02:61\n                Exponent: 65537 (0x10001)\n        X509v3 extensions:\n            X509v3 Basic Constraints: \n                CA:FALSE\n            X509v3 Subject Key Identifier: \n                08:47:E8:20:8C:99:68:E5:C2:D0:1D:7D:44:37:C9:3D:AC:88:92:00\n            X509v3 Authority Key Identifier: \n                keyid:92:D5:1C:56:C5:4D:AA:ED:D6:82:F9:03:8F:20:41:09:9A:EC:31:96\n                DirName:/CN=FastDNS-CA\n                serial:20:3D:4B:42:BE:AE:3E:5A:25:6E:E6:EE:F2:8A:B5:E9:97:6E:57:EC\n            X509v3 Extended Key Usage: \n                TLS Web Client Authentication\n            X509v3 Key Usage: \n                Digital Signature\n    Signature Algorithm: sha256WithRSAEncryption\n    Signature Value:\n        58:5c:b4:ca:cf:3f:fb:b4:bf:f5:8f:11:62:48:21:dd:2f:7c:\n        c0:22:fe:9b:47:5c:38:95:a0:41:f8:ac:13:65:02:28:89:29:\n        e4:58:55:64:26:2d:ed:7e:d1:eb:a9:9a:fa:4f:f7:13:e9:14:\n        1c:35:32:a4:e7:68:e5:5a:46:cd:ee:a5:be:aa:3f:27:17:db:\n        c0:1c:a6:fb:63:38:d8:ee:a3:d7:5b:d0:33:65:16:7f:a8:cb:\n        aa:1a:2b:f8:c0:2f:30:b1:e6:90:97:b1:c6:14:d8:bc:4f:ea:\n        4e:0c:05:63:cd:c7:90:35:74:ec:e6:95:92:f3:26:59:5e:7e:\n        06:41:25:b0:46:79:31:23:79:e4:ae:e5:43:7a:d8:9d:28:34:\n        f1:2b:cd:63:81:31:71:c4:35:d6:53:40:50:53:a4:fc:c4:60:\n        3b:79:82:2d:a2:de:ae:9f:ff:e6:a6:dd:8e:15:e4:7a:0a:16:\n        c7:68:fb:ba:40:91:41:d7:b1:13:c9:76:fc:25:57:11:0e:f8:\n        04:f5:fc:84:d4:8d:96:e7:52:96:74:91:0e:6f:2b:3b:99:d8:\n        11:50:67:91:d6:63:af:ae:c8:29:d8:60:a6:00:5c:e7:76:0f:\n        ca:39:9d:40:e4:11:d8:7b:46:b7:3f:b8:7e:88:f4:c9:75:00:\n        22:b3:88:14\n-----BEGIN CERTIFICATE-----\nMIIDUzCCAjugAwIBAgIRAOct3mTIvPZzVb3c1xVHQNQwDQYJKoZIhvcNAQELBQAw\nFTETMBEGA1UEAwwKRmFzdEROUy1DQTAeFw0yNjEyMTgxMjEzNDlaFw0yOTAzMjIx\nMjEzNDlaMBExDzANBgNVBAMMBmNsaWVudDCCASIwDQYJKoZIhvcNAQEBBQADggEP\nADCCAQoCggEBAJ84zDsmHhMslIC1VySZw6ADBMi6df95/DYGU7dwr51oOk/g+2hh\ns78vgwjXBwce1WRw1UnLeqUseDcuX9CZFWYsr/E/Opv+WdfmmI7NN1zpwTr7w4f2\nJUratXm84p0e988kl1Gn9X9z5RSZe2H1hKoW/ocafS7WsUoWF8hLmYeNy/KUM1E8\nCeae4oO7lXqd49051Y/Nl4QPDswzVEqwwknRTVgOVtfaOhnW0e5M0jqopd6SduKm\nWhmx8Ni0HnZOmNzK4pKc4gny03XmQQtqhCHHKMpCopfMBdM1imnY5huqF0SM6cf3\nq3yUYVSqhrCDvPvfhl3Gjk7pmjWMji2vAmECAwEAAaOBoTCBnjAJBgNVHRMEAjAA\nMB0GA1UdDgQWBBQIR+ggjJlo5cLQHX1EN8k9rIiSADBQBgNVHSMESTBHgBSS1RxW\nxU2q7daC+QOPIEEJmuwxlqEZpBcwFTETMBEGA1UEAwwKRmFzdEROUy1DQYIUID1L\nQr6uPlolbubu8oq16ZduV+wwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQD\nAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQBYXLTKzz/7tL/1jxFiSCHdL3zAIv6bR1w4\nlaBB+KwTZQIoiSnkWFVkJi3tftHrqZr6T/cT6RQcNTKk52jlWkbN7qW+qj8nF9vA\nHKb7YzjY7qPXW9AzZRZ/qMuqGiv4wC8wseaQl7HGFNi8T+pODAVjzceQNXTs5pWS\n8yZZXn4GQSWwRnkxI3nkruVDetidKDTxK81jgTFxxDXWU0BQU6T8xGA7eYItot6u\nn//mpt2OFeR6ChbHaPu6QJFB17ETyXb8JVcRDvgE9fyE1I2W51KWdJEObys7mdgR\nUGeR1mOvrsgp2GCmAFzndg/KOZ1A5BHYe0a3P7h+iPTJdQAis4gU\n-----END CERTIFICATE-----\n</cert>\n\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEugIBADANBgkqhkiG9w0BAQEFAASCBKQwggSgAgEAAoIBAQCfOMw7Jh4TLJSA\ntVckmcOgAwTIunX/efw2BlO3cK+daDpP4PtoYbO/L4MI1wcHHtVkcNVJy3qlLHg3\nLl/QmRVmLK/xPzqb/lnX5piOzTdc6cE6+8OH9iVK2rV5vOKdHvfPJJdRp/V/c+UU\nmXth9YSqFv6HGn0u1rFKFhfIS5mHjcvylDNRPAnmnuKDu5V6nePdOdWPzZeEDw7M\nM1RKsMJJ0U1YDlbX2joZ1tHuTNI6qKXeknbiploZsfDYtB52TpjcyuKSnOIJ8tN1\n5kELaoQhxyjKQqKXzAXTNYpp2OYbqhdEjOnH96t8lGFUqoawg7z734Zdxo5O6Zo1\njI4trwJhAgMBAAECgf9CV2gWknX1h0hZAzX2tMV4kR7ChEP7hC2SVRCMs7x4hEpy\nU0vC3PKytm6NQGBX7ID9WLDbY+0LkCaG13ZqHrQhM9LGB5JkF5atCWfcwvpOZxdx\nfB/8hpMDSB2qm7PQbmwn4xcpmXyw85kqUXPCB9/pqasOn/reM+uq8t716zS38F6n\nL+PC5jTmV9OZ33zCLFJMP1PUljv5jDnYQ97s/BGZgLbFuye4VWoqtzPQ5Vpnk1uA\nnQHz1vVWKPwPmx1CR0cu3+LuCRo/9W3NLGbz6BKl8LJwD5T5B9umHAq3j2gk9jTH\nlEyeFUC/C2dLabok3JqnnS0AL9lu9PPMlvla1wECgYEA3q5jf9VqF33r5mX0Z6fG\nz1GegPl6+sfs301TZIitxdzi2qI52vZiHJzcR4U54klawask4e8ZFmVctie/duli\nKM8siOE1uyt52JihjRVbRIQ2Hg07V5c01NhUttXepXRjdoC4ZC84rW53fNKAHoiW\nGJJBpnodcFEE+f/RKeLOg5cCgYEAtwunZgHtOUqUcQzmKrVBSdCkOsztqC/bTcDl\na0zCMwX1sgzDDsxLyq/dp4jWiAV5qZ0ZKGS34OGmDvXwO9/7JiVAlVzKRi8gJqPS\nnUIeYxWJA25o2IWFMoyOXmTuwVzKli+LiFMHTaoy7uUBjgTqPyxLFNBj4IDCGZhu\nVgaGCMcCgYAcSj9t0CkoTuEXZkCEorYJRK9EZ22OSrP3MpWzogGhr4xKhm2fOcoB\nJJR/qZdO/k6/aATJh1zCkaITqj0S2FeWI6vev+3Zl45lTA7KI7pym/FcJAYz/IvD\ntrAcglNE5eJ0/alvYOhscCpR+1Q3jNa0zG/2vHDdAg4FzNA/6AaghQKBgAj/w60a\nLyV/6yhbr/0tiBYu8cQKSyzXnXqHH0BVN772bgvg4L4bgSZn2wffjFyHmGGkXZZE\nzV16+oUFxlfLPTe04SX2t+MXcgc0Sqh8la3dYy0OAo2SkufXTTCK2cob28HieIOt\nQVCqK3LfQ2JOD44niVFupVpmOiSz/8iu7WwFAoGAY2pRQeS+0VjWL2khtyz4iNQi\nifclR1wT4n+l4didO/Iqknm2+fMo/fWmTenwqFb8bnv6fHLkIfvXqdk7WRIGtiMp\nsT/km7dE1q6+RCNU6Lau5VjHZjnN6+M5Cy2iGIVb9G+Gl4NTdZ9Ysylzod/b2EkF\nAwR8RGyzx3VRDCocUqI=\n-----END PRIVATE KEY-----\n</key>\n\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\n41390fc89330802a2a09d4c4aff2ff6a\neee2db2b2f8e734238c02e9f9f0fadbd\n594e1da88ca6d01b3c233b4c6b86f027\nfa4150238f14057b329978e5f3d900b3\n823ceb724681a6379aa5cc5d714eb5aa\n89be0b52006aacf22410eaadb8ae4a84\nb909a5640c95628f3549e78a5df43a4d\n86ad6f6e862764063c9678c20fd22da6\n9c781a02806e3b94e8df41f0244e11ce\n3329a4ee6d949eddf882fe0dc08bf165\n6bdcd439c8d6b162765d0a6ffd92427d\n471ce5ea232782a691fa4d6e543a714c\n81bb8b2ac4c9701c1332a9c2a19d8475\n6578de0f5e185b6d4766452eb5cdf885\n13acb0b9230d59ceff2135a1784e9cec\nafe2b7f15f0d070f2bcc85d175aafd48\n-----END OpenVPN Static key V1-----\n</tls-crypt>\nreplay-window 1024 30",
+                "dns_resolver": "129.121.146.100:53"
+            },
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
+        }
+    ],
+    "networks": [
+        {
+            "id": "cambodia-metfone-5g",
+            "name": "Cambodia Metfone 5G",
+            "address": "172.64.151.167",
+            "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
+        },
+        {
+            "id": "cambodia-metfone-5g-2",
+            "name": "Cambodia Metfone 5G",
+            "address": "104.18.36.89",
+            "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
+        },
+        {
+            "id": "cambodia-metfone-5g---mlbb",
+            "name": "Cambodia Metfone 5G - MLBB",
+            "address": "104.16.125.32",
+            "icon": "https://metfone.com.kh/image/5G/5G_MetfoneIcon.png"
+        },
+        {
+            "id": "cambodia-cellcard-ao5g",
+            "name": "Cambodia Cellcard AO5G",
+            "address": "cdn.yellowmessenger.com",
+            "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStwzR2KgukI5SgSlrd-GOj3Ep5hY9joMmVxhaKFhMZaw&s=10"
+        }
+    ],
+    "khrq-key": "sk_745703f88d04abd8f7ab266003671295146f621d37a78dcb",
+    "config_version": "10",
+    "update_notes": "?????? Premium ?????????????????????????????????????????? ??????????????? gRPC serviceName ????????????????????????????????????",
+    "updated_at": "2026-12-18T15:13:14+00:00",
+    "apk_version": "1.0.5",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.5-final.apk",
+    "update_messages": "MKG TUNNEL 1.0.5 — FastDNS high-throughput relay, replay-window tuning and >100 Mbps optimization.",
+    "premium_keys": [
+        {
+            "id": "0ee7e66883ec",
+            "key_hash": "04afd60d17408b731eea464f431501f53b3592c721e5d5993a1e980091eaaa90",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "254eac37-2f01-4d7f-bff3-210682e9db5c"
+            ],
+            "expires_at": 1798131599,
+            "created_at": 1795489665,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "d9483ae4d584",
+            "key_hash": "b10af3fd521a0104491357d2302f738b483d16e3609ce8ecf12ad305ca7ae424",
+            "days": 347,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "c8c98ab9-c307-46de-ab76-e0297dc05ce0"
+            ],
+            "expires_at": 1798131599,
+            "created_at": 1795489741,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "5ea3d65d79d3",
+            "key_hash": "2422f97f80063e3aa68ae32ed82bbeef24f79a05078f45d9cb00a2f142f1af71",
+            "days": 30,
+            "limit": 30,
+            "used": 30,
+            "devices": [
+                "76e85d9f-02d8-4695-84d9-4d5548e8fabf",
+                "008bd0ec-0b8f-4cbd-9962-330a5bfd2553",
+                "602dbfef-f53c-4905-bcae-851b7cd4db76",
+                "29e8bdd0-380d-48ed-9969-363d3a264f18",
+                "b9aee5a2-0326-447a-b115-10ea84c5905a",
+                "2ad6945f-9c19-4961-bbe5-bdd7bc9374b1",
+                "281c4357-8fd9-45bc-b333-76b294c22f1b",
+                "56f4530a-3018-4868-82e4-4a1d922c8dc1",
+                "434344b6-240e-4787-8f3d-e54acf2804b9",
+                "f8ce5bff-6aeb-408f-b994-2dc485461dbf",
+                "66bf3233-3362-4a55-9f67-3792366225e3",
+                "dbe087c7-c915-4f03-878a-2cdb70d37eec",
+                "6fdf145c-1c10-4243-a447-d89ffce528e6",
+                "224fd33a-b488-44a3-afe6-42a8538ec0ff",
+                "451920e1-65ef-457f-8c90-c54979a52a6c",
+                "1ffd6edd-1bbc-42a9-a1e9-0e0afae273f0",
+                "1f927f5f-f5b7-4171-8649-0381557630bc",
+                "baf203d1-aa34-48e9-8aaf-152cc3520df7",
+                "fb9b1bda-5b82-4f6a-8e9e-6d81cdf8e53f",
+                "20b6960b-9935-43ff-b7c5-0166fc716e92",
+                "0e5d9b3e-bb8a-43c2-8de7-15359b419af1",
+                "2d2e399c-a789-4ced-b918-0e704d53570d",
+                "2c4fdd41-a601-4ffd-9ee2-68c9940cd366",
+                "2d41b389-3563-43fe-a177-359670ae2869",
+                "07f7a9f1-1cef-4d3e-8643-655a5e971843",
+                "32be9e94-9135-4c11-87e0-1f22062a1a51",
+                "df67e4f8-04af-4cbe-9d97-b253a1e74617",
+                "e8926cbe-b484-4280-9fb1-bc34a2398037",
+                "c505a4de-45d5-4bc7-a7de-23726eae3301",
+                "e661b57f-0fe6-4c9a-aaf8-c38e8a7996de"
+            ],
+            "expires_at": 1798217999,
+            "created_at": 1795499121,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "82c2e76174e0",
+            "key_hash": "1303154572b764b2092701d63a1e456e36d39319e47ffeb9b51fdfa39d41af3e",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "224fd33a-b488-44a3-afe6-42a8538ec0ff"
+            ],
+            "expires_at": 1798131599,
+            "created_at": 1795502954,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "4761d7400114",
+            "key_hash": "d792fd9c0bc9d1709e37766efcaab8a25b5319f063b2e96f3b271fc59ce36d01",
+            "days": 365,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "b1e02cb5-0379-42d8-b982-86324e4a8a0d"
+            ],
+            "expires_at": 1798217999,
+            "created_at": 1795585195,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "7b25a1710155",
+            "key_hash": "427d27fcfc48add57180cfbf603b8787180e6ac4f19011b99fc51ff18041aea8",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "dad1c82d-78f7-4982-a8a3-98f7dc904e0f"
+            ],
+            "expires_at": 1798390799,
+            "created_at": 1795747341,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "8c02351e1494",
+            "key_hash": "068bb6553d21325d32f123a1d96c167a8d518297e62510ca1915ee2dd2340849",
+            "days": 8,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "11f42756-b998-4565-a661-fc982b3cfe0a"
+            ],
+            "expires_at": 1798390799,
+            "created_at": 1795755524,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "a2b27f423b3d",
+            "key_hash": "7ffa9a8ed1bf6d6bec501d541536170e5bd67feb12a397a2aeb1a1b5c782943c",
+            "days": 30,
+            "limit": 5,
+            "used": 5,
+            "devices": [
+                "4ecb1369-e5eb-439c-b892-4dbe180ab0f5",
+                "3cbed38f-11f5-4ba6-a558-dc7c50f5ef55",
+                "3f4dd5ff-49fe-4995-a51f-82bf4486a49a",
+                "d0abbca0-d7ac-438d-a0f5-e8c4ee65bc6d",
+                "04bd3109-d403-4cfc-a2bd-698d05d2ce35"
+            ],
+            "expires_at": 1799513999,
+            "created_at": 1795768473,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "3e69afc96885",
+            "key_hash": "4b0dae449d5f9d63b0886cfbed20a58a43ca0aea17565117e6b68af128d7cd82",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "5e89a277-7033-43b7-9e58-449cba7128ca"
+            ],
+            "expires_at": 1798477199,
+            "created_at": 1795861759,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "caee65fc22f9",
+            "key_hash": "19cb6a7612b0846990916c9a21f527b29f85471e39544b1c94ed693cd493d8b9",
+            "days": 365,
+            "limit": 99,
+            "used": 9,
+            "devices": [
+                "69ec3fe6-f03a-4a6b-8284-7e842b433228",
+                "9e93bf93-1840-4ef9-b41c-c9120798c251",
+                "2c397a8a-3c75-4f56-86b2-25b5d6013df2",
+                "4f972eb6-2af6-43c6-80e0-3c8220f3e661",
+                "fbaab258-6169-43df-844f-3dd1bbe32657",
+                "ea086c90-88c7-4d0e-8f25-b44eb522c4bd",
+                "355cd8c1-c372-4dc8-a92b-8d9b70c82807",
+                "a1ff1440-31b3-4cb6-81be-1d7e27367fce",
+                "be03d68c-0cef-4b27-bc78-8d0411d2bec8"
+            ],
+            "expires_at": 1798649999,
+            "created_at": 1796035430,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "4fcceefc3ccb",
+            "key_hash": "2132e953bc3731b91183ad06d607041c63faddc371fa78e3ca1542860943e77f",
+            "days": 7,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "bc8a8276-97f9-47e7-8ebb-09debf6a1da0"
+            ],
+            "expires_at": 1798649999,
+            "created_at": 1796051625,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "861f7a99aa06",
+            "key_hash": "f5f1055c30f521c3c49c732ed8f6399c15d5507a375e99068a0159fe8def92b3",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1798649999,
+            "created_at": 1796054742,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "c7a55d923393",
+            "key_hash": "35ff2f19749b849ac0c9179ffc382ca1d1baf8937ae99aab947754fb9afb24d6",
+            "days": 30,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1798995599,
+            "created_at": 1796371901,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "3c181f19b3dc",
+            "key_hash": "fa19565d50e57e06bfd624771d4bd4b184ab1102f2d22330c2f749f47b7017e7",
+            "days": 15,
+            "limit": 99,
+            "used": 8,
+            "devices": [
+                "dbdb3ab2-a91b-427f-ba07-7414e40eac15",
+                "405cefce-552b-436b-9c5a-50f349bd3fa6",
+                "6cb88ec7-7cfd-423e-b86a-22fa19b7cc85",
+                "df3aa8e3-66eb-4fd1-a30c-786d48123f4f",
+                "dc06ff8e-f42f-4a18-804c-b86073a3eab7",
+                "fdb6d8c5-84f4-47e5-8ec2-d3c97376841d",
+                "aa297d6a-66a4-49f1-9cf2-bcb878a7fb54",
+                "24bf133e-9459-49bb-9a8a-0fc1e4174699"
+            ],
+            "expires_at": 1799427599,
+            "created_at": 1796828408,
+            "label": "",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-5017e478",
+            "key_hash": "3a9917c42085fb366d1712d4dc187e994bc854991bcf506868c947a398c0949f",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1828544399,
+            "created_at": 1796964313,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-abd74086",
+            "key_hash": "61c7833d60dc3e0b845b93de728df035bba33c51a59007054a060d5c4b36cfb1",
+            "days": 7,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "926cd5bc-47d8-41c8-98aa-9afabf5c57af"
+            ],
+            "expires_at": 1828544399,
+            "created_at": 1796964348,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg21281-d670274d",
+            "key_hash": "3f4a9e6d3d4605475f2782310e127a408f760bc88ebf3c2db21af5e337552ee5",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1828544399,
+            "created_at": 1796976921,
+            "label": "TG 7793121281",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-b8489dd2",
+            "key_hash": "ec68440c8720f6a770bcf33e838ded1b1d5c7e47d0e5036c69c577d609525bf3",
+            "days": 7,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "9ece5f65-9163-4f3d-8825-30c60d96afff"
+            ],
+            "expires_at": 1828630799,
+            "created_at": 1797082625,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg11019-1898940b",
+            "key_hash": "841b4b17726ad63131d62ac4621b53ed1febb8451738dc3c3b9c552ec684ac49",
+            "days": 15,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "72bf7dc3-f6c9-4906-b747-1daf681d8d01"
+            ],
+            "expires_at": 1828717199,
+            "created_at": 1797123851,
+            "label": "TG 7913211019",
+            "enabled": true
+        },
+        {
+            "id": "tg61901-ebb55b16",
+            "key_hash": "eb42c32c34adfcd141c58927994a55369af85a48d70e8b6f838ecb984c3428dd",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1828803599,
+            "created_at": 1797217245,
+            "label": "TG 5553461901",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-c229ec07",
+            "key_hash": "1d5074b746fac8af413d516fdd15b904da0df946faafbdc224baa4be2f459d68",
+            "days": 30,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "d33f96d2-cd65-44d4-8e54-084da7403303"
+            ],
+            "expires_at": 1828803599,
+            "created_at": 1797244292,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-3af1ba5a",
+            "key_hash": "6022ec62fe7831dc96a7797f15690652feb3f6723de206f998e738c1207249e9",
+            "days": 7,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1829235599,
+            "created_at": 1797643278,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-108398c3",
+            "key_hash": "02bad35c5cce973b03e0974d7270a74707a52fb4480e8f5de1808c93e700358c",
+            "days": 15,
+            "limit": 1,
+            "used": 1,
+            "devices": [
+                "2f3accec-3779-4dd6-ac41-98c6a5b6573e"
+            ],
+            "expires_at": 1829235599,
+            "created_at": 1797643389,
+            "label": "TG 5039150238",
+            "enabled": true
+        },
+        {
+            "id": "tg50238-0efd9a60",
+            "key_hash": "4fdfc0a73939e213e7f765b25bc93072450e4e09fbd49c5ea7b030fa2e81b81a",
+            "days": 30,
+            "limit": 1,
+            "used": 0,
+            "devices": [],
+            "expires_at": 1829235599,
+            "created_at": 1797679798,
+            "label": "TG 5039150238",
+            "enabled": true
+        }
+    ]
+}

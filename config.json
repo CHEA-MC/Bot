@@ -191,11 +191,11 @@
         }
     ],
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
-    "config_version": "17",
-    "update_notes": "🎄 Christmas Wonderland UI — snowfall, glowing lights, festive cards, splash tree and Settings → Christmas Theme toggle.",
-    "updated_at": "2026-12-23T02:16:51+00:00",
-    "apk_version": "1.0.12",
-    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.12-final.apk",
+    "config_version": "18",
+    "update_notes": "🎄 Christmas Wonderland UI + Folder update: all Smart Axiata servers in one folder (no country split) and local servers in one local folder.",
+    "updated_at": "2026-12-23T02:32:06+00:00",
+    "apk_version": "1.0.13",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.13-final.apk",
     "update_messages": "MKG TUNNEL 1.0.11 — Menu Server បែងចែក Server ជា Folder បើក/បិទបាន (Smart Sub, Local, Subscription) ហើយ imported servers នៅ Lock មិនអាចកែបាន។",
     "premium_keys": [
         {

@@ -191,11 +191,11 @@
         }
     ],
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
-    "config_version": "16",
-    "update_notes": "MKG TUNNEL 1.0.11 — Servers menu now groups servers into collapsible folders (Smart sub folder, Local servers, subscriptions); imported servers remain read-only locked.",
-    "updated_at": "2026-12-23T02:03:33+00:00",
-    "apk_version": "1.0.11",
-    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.11-final.apk",
+    "config_version": "17",
+    "update_notes": "🎄 Christmas Wonderland UI — snowfall, glowing lights, festive cards, splash tree and Settings → Christmas Theme toggle.",
+    "updated_at": "2026-12-23T02:16:51+00:00",
+    "apk_version": "1.0.12",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.12-final.apk",
     "update_messages": "MKG TUNNEL 1.0.11 — Menu Server បែងចែក Server ជា Folder បើក/បិទបាន (Smart Sub, Local, Subscription) ហើយ imported servers នៅ Lock មិនអាចកែបាន។",
     "premium_keys": [
         {

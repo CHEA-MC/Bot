@@ -164,19 +164,33 @@
             "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIn5bZWiyQO5anF8JlmILMiyqLYHfAEVNTmx93WM0-dEtp7UnUhL9fWI&s=10"
         },
         {
-            "id": "mkg-udp-test-hy2",
-            "name": "⚡ MKG UDP TEST - Hysteria2 🔥",
+            "id": "mkg-udp-test-udpcustom",
+            "name": "⚡ MKG UDP TEST - UDP CUSTOM 🔥",
+            "protocol": "udp_custom",
+            "address": "129.121.128.118",
+            "port": 36712,
+            "tier": "premium",
             "country": "Thailand",
             "country_code": "TH",
-            "protocol": "hysteria",
-            "address": "129.121.128.118",
-            "port": 443,
-            "tier": "premium",
             "config": {
-                "auth": "eeae115c87411f6e36443ca1110878c2af04482722e4c2496d7f6102468ce8d4",
-                "sni": "mkg.tunnel",
-                "insecure": true,
-                "pinSHA256": "91:63:48:04:3A:F2:33:D2:42:8E:1A:EE:B4:E0:36:EA:12:F1:4C:71:CC:BC:04:F9:A6:F3:6E:6A:23:D6:0C:32"
+                "user": "mkgudp",
+                "auth": "736bb37a677597897e0034ab1506823c",
+                "ports": "36712",
+                "sni": "129.121.128.118",
+                "insecure": true
+            }
+        },
+        {
+            "id": "mkg-udp-test-ovpn",
+            "name": "⚡ MKG UDP TEST - OVPN 🔥",
+            "protocol": "openvpn",
+            "address": "129.121.128.118",
+            "port": 1196,
+            "tier": "premium",
+            "country": "Thailand",
+            "country_code": "TH",
+            "config": {
+                "ovpn": "client\ndev tun\nproto udp\nremote 129.121.128.118 1196\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\nauth-nocache\nverb 3\ndata-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305\ndata-ciphers-fallback AES-256-GCM\nauth SHA256\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDXTCCAkWgAwIBAgIUe8QvfBITalHd7QJ82xuqjXxfOY0wDQYJKoZIhvcNAQEL\nBQAwHDEaMBgGA1UEAwwRTUtHIFVEUCBUdW5uZWwgQ0EwHhcNMjYxMjIzMDcxOTA5\nWhcNMzYxMjIwMDcxOTA5WjAcMRowGAYDVQQDDBFNS0cgVURQIFR1bm5lbCBDQTCC\nASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAK02IKnvUMpq2PbvIMOv805Q\nePxG9sTFJkXr950jG8q2TbmuJeLVxQmWKQoNsRGUQg73jy93gqlbUaBlYctQtnRN\nhoOtIUpMtBQ0fwbaDJRBZyHL95OLLTh6wnQK6Iw8RRSduee78rbNyBi0r3OORIsR\nZsherMNZiEVvgtAWyGEFBv/Hp2WLZHkS3TpzO6SABo9YrN0qGOd3Btv2SwekOHsn\nMTQ229ZlTjyiatO/Sf2rxzobj2kAXOLyFsjDFaRlu0gwRDji6K9xXQPUBoCz08Ds\nK9p68z6sSJjR6S4jcbK5BDISIK04tC6vLx3Q85zd4+qYxl7hOjHtwPDuxLQ3gVcC\nAwEAAaOBljCBkzAdBgNVHQ4EFgQUGB7E0mw8e/5qMbHDcmf4IO2sHJIwVwYDVR0j\nBFAwToAUGB7E0mw8e/5qMbHDcmf4IO2sHJKhIKQeMBwxGjAYBgNVBAMMEU1LRyBV\nRFAgVHVubmVsIENBghR7xC98EhNqUd3tAnzbG6qNfF85jTAMBgNVHRMEBTADAQH/\nMAsGA1UdDwQEAwIBBjANBgkqhkiG9w0BAQsFAAOCAQEAcX+gw+1/dVZusS1XGVnv\ntIVyibB/RlgLxRFmgPJgew4iBMLLJGnNMp3zB4BX1u8nRUvpAFOo2gTaWmiaKK9c\nN/lxae4uqaKK1vKZ6GAkXVy/2q+SRE02mp/BMCwsl+dh1jVsfKa7tw/RyEIgw1ly\n5/TtLMLHyDCVvdEtyTvxRhkMeo2nOvY7CD56JhsbotIRe1fRial0uaUJWNG9AcDi\nGU61E2eGBZx76+voMd+bfiQbYlOOAx2th7YNU4ctwh7rxudTliD8Bl9Ee1IuNiIm\nY4uc02/+FgEEG9LxGrc5vNrIZKEQtea1NUB+h93jNRmYD8W+BTKzG3nssCb7qw7B\npQ==\n-----END CERTIFICATE-----\n</ca>\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDYDCCAkigAwIBAgIRANZzJOqe6Q/ZyhnOrBpBtgswDQYJKoZIhvcNAQELBQAw\nHDEaMBgGA1UEAwwRTUtHIFVEUCBUdW5uZWwgQ0EwHhcNMjYxMjIzMDcyMTE0WhcN\nMjkwMzI3MDcyMTE0WjAQMQ4wDAYDVQQDDAV0ZXN0MTCCASIwDQYJKoZIhvcNAQEB\nBQADggEPADCCAQoCggEBALTuvf6w/0x7JjJ2TgPJd842tKGiTfZ7C3mNQdhs1AWZ\n6Dg0mGiWGwAKkyJtj3+tlvXQK5oNamnm/INkwC0SoiQO2gUFQlwcI1jV6mw2SQOK\nKtYFFjRTgEtINn1xaC2bHMiTrih7PiAarV8+jIEp0mrmq8gzzVae+nMyt+yagZeK\nJM+59yzoyvPHWuUjmhKqioYJjqx15JPclCm9iTyBVva1xvviIqKzjCon4fQKZWZr\nx+wXDYxMEkqSw9oinuyOWlHmY7lkER14GVlr+cKMzKP61hTalvA4S1DBV5rPoA6T\nuvYwnTeTCSNdfNJH839M42BiYLwQtOYazDFNsU2D3ScCAwEAAaOBqDCBpTAJBgNV\nHRMEAjAAMB0GA1UdDgQWBBQQUYN7Jc/eV2elQyJPbeYpnN0ZfTBXBgNVHSMEUDBO\ngBQYHsTSbDx7/moxscNyZ/gg7awckqEgpB4wHDEaMBgGA1UEAwwRTUtHIFVEUCBU\ndW5uZWwgQ0GCFHvEL3wSE2pR3e0CfNsbqo18XzmNMBMGA1UdJQQMMAoGCCsGAQUF\nBwMCMAsGA1UdDwQEAwIHgDANBgkqhkiG9w0BAQsFAAOCAQEAd4zQ4TkOyf3btgSV\nZS4kcGjSy0IEfiECROdW1yLz8kv5dF6EabPoghcALpZRkjiU7aXTeNaPaa5WG/Ay\nZwIxrGweKLE/ZyJJBctPaRZ57wCqsiZ9AyCWxhR4hT5TzZw/MrKrYHOWZgnhz5c5\n3GCDCjX4qd52kAVMSkpuNi07IovQDK0g+uihAjCIth0ae4P7M43O7lqsAg/gWict\nQMEmr51FTmeX22U/oEgP1pv5ysAKrwzRzAQ9b4jymMTIq293upXqeTvxqBXsptNC\nsT1zTvhlsC2fkDvjinjA12xt/qJijIoTQDT3nDeMpzLiiTlsO9GZKibi+lNPTbES\nonSSQA==\n-----END CERTIFICATE-----\n</cert>\n<key>\n-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC07r3+sP9MeyYy\ndk4DyXfONrShok32ewt5jUHYbNQFmeg4NJholhsACpMibY9/rZb10CuaDWpp5vyD\nZMAtEqIkDtoFBUJcHCNY1epsNkkDiirWBRY0U4BLSDZ9cWgtmxzIk64oez4gGq1f\nPoyBKdJq5qvIM81WnvpzMrfsmoGXiiTPufcs6Mrzx1rlI5oSqoqGCY6sdeST3JQp\nvYk8gVb2tcb74iKis4wqJ+H0CmVma8fsFw2MTBJKksPaIp7sjlpR5mO5ZBEdeBlZ\na/nCjMyj+tYU2pbwOEtQwVeaz6AOk7r2MJ03kwkjXXzSR/N/TONgYmC8ELTmGswx\nTbFNg90nAgMBAAECggEAJIgp65FwUtBws3KoqOIWYxgvm40qYbCRbg8D8v9yRdlA\nBo00ErXwKK956tMlTLnPh71q+FVqHYzqglsm5FLlUxN+mNHphrCVwHuctBG351OP\n95uaUqFjf4/KlMR/rOmrQ6Jx4TGVJyVLyTXXZ8L6feQqXid7d9hsqDLe6RJ/RQnk\nIM2+R9siBcYf+fsUPZvGBG+0FBFg2vBvQZ66iMf1KMzLPp/BUhiCawTQFbsViQvU\nAdDu2YXo7LCQ9T2Ao5RmMsQGLkHOX9H9E5f52u12gyMAoM0S/xLM+N/lKeZwUzuW\nJKCXQLkRkOaFnILZhW8+waASzlkHYVsI3BsUbNyajQKBgQDXyUtj6cj8DNFvJNb3\nuBwJlVRARWuAdxaFh1vEosnfNarfDmsI14STS5YSlHq/bOg92odxy+45UA4gxQZm\nWFkwvDrvU7O1ume3PAWJSqDBOQTc1Op+fkGFMx3Nq1qvxb1bVajEVQCRxAgzdunn\n7oy1kq5oS5Ah5wdv7PKteMcEDQKBgQDWpqaeryzPsAEs9LKfpruCqu528nXo3srL\nEPc3F3o85cq0Uqpv752paeC7Nq3aOfzvthfBPFof2hMUvundauSUZu83VbgBguGz\n3uka8zDIfzxIXFCjMauhx6+NWCM+ldtUHx5iFT5aRrGlRUPUjvJDR8qKDQvLpQUs\n54/oPBDVAwKBgQCRV2XOIDNdgYy3HcslAv7vfYNH3vovhwbGXYt0AGmUTGOQ5fc1\n92O2ilzEmvmqYcJzlvNPtJn6RG+fptVOrgc1CjNv66LJrooZIvZfqMJqIuuhik9/\nb67V9r4GP3pPlhKaqDGKO+6sP6t+boPR0h04V1ndqbek/iVGQASczxLNKQKBgBrQ\niMIMCiILz6nJC8Nr9cK2DcIoOdiUdGr3vJpSQX/4COGL7iS7n0t5oYxhoUhAtDtR\n2RfXrT6LZJTT4K07XEC5tyqHd8wgiIeK0j3+oVp6opI7jgtE+jbklianGwgHenXA\nyW/hTX/Dkw+dXoLgNJ15C3FBffa7r7DTYKPXVRb3AoGAJnlvKu4KzIBGqcmAJHCw\ncx4IVmpEpYn0+oI8H1RZBNSsTJj9hUkLEmwkb75DeqlGwBw1lmPpbxQdOCo1XQPf\ncRJ3eTvBLUbk75oxPxqn8ayppZ+bpe3kn1BxxgOE4n/0gj0iFXaPId7Iw9iuf093\nK2bnMKlAkzMzYbvX+rC1E+g=\n-----END PRIVATE KEY-----\n</key>\n<tls-crypt>\n#\n# 2048 bit OpenVPN static key\n#\n-----BEGIN OpenVPN Static key V1-----\n85208702fb76a36644df3c58a7e37f9a\n2a4c334d2491f04dd14e8ee8000d7d8a\n8c93c95d5f39190f0d281563fa1ddb55\nf909aad96fe6727f3cde9e774378c759\nb2a1db89b4d92e29ec2a9566998f960e\nbd42acee4efa92ffdde0cc1537ec0fa5\n2d0180201900753d4007899ac9430a75\nc8b812ff183091a9ac692ccea6176d11\n0da5977ea6cac5baccb01737268d324f\n0c381402c43425c83cf991966fcbd66e\nf6f6fb6bd4bc956972d312005deb70fd\n7f23434c380d506df6a94e188077e481\n372f002aa2feef72dd0cf603647200c2\n15e58efc8620b1a553ff1b97d911726a\n8bfbdf24b62544b879a8ccfcc2c22178\nf62256efd2c332bf5249d0af8b789bd9\n-----END OpenVPN Static key V1-----\n</tls-crypt>"
             }
         }
     ],
@@ -209,7 +223,7 @@
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
     "config_version": "20",
     "update_notes": "Hysteria 2 engine added: official apernet/hysteria v2.14.1 client + normal-mode hev TUN (arm64-v8a), loopback SOCKS5 TCP+UDP, TLS sni/insecure/pinSHA256, salamander obfs, bandwidth and a real SOCKS5 readiness probe. The MKG UDP TEST Hysteria2 server is now connectable in MKG TUNNEL 1.0.15.",
-    "updated_at": "2026-12-23T08:23:01+00:00",
+    "updated_at": "2026-12-23T13:45:25+00:00",
     "apk_version": "1.0.15",
     "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.15-release.apk",
     "update_messages": "MKG TUNNEL 1.0.15 — បន្ថែម Hysteria 2 ពិតប្រាកដ (UDP/QUIC)៖ គាំទ្រ Server MKG UDP TEST ជាមួយ TLS SNI/PIN, obfs salamander និង bandwidth។ សូម Update APK ទៅ 1.0.15។",

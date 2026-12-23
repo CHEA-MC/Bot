@@ -207,12 +207,12 @@
         }
     ],
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
-    "config_version": "19",
-    "update_notes": "FastDNS speed update: high-flow-limit qdisc + UDP tuning on nodes, 8MB OpenVPN socket buffers, and a new 4-stream 10s speed test (replaces the 20MB/8MB single-stream test).",
-    "updated_at": "2026-12-23T07:24:58+00:00",
-    "apk_version": "1.0.14",
-    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.14-release.apk",
-    "update_messages": "MKG TUNNEL 1.0.11 — Menu Server បែងចែក Server ជា Folder បើក/បិទបាន (Smart Sub, Local, Subscription) ហើយ imported servers នៅ Lock មិនអាចកែបាន។",
+    "config_version": "20",
+    "update_notes": "Hysteria 2 engine added: official apernet/hysteria v2.14.1 client + normal-mode hev TUN (arm64-v8a), loopback SOCKS5 TCP+UDP, TLS sni/insecure/pinSHA256, salamander obfs, bandwidth and a real SOCKS5 readiness probe. The MKG UDP TEST Hysteria2 server is now connectable in MKG TUNNEL 1.0.15.",
+    "updated_at": "2026-12-23T08:23:01+00:00",
+    "apk_version": "1.0.15",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.15-release.apk",
+    "update_messages": "MKG TUNNEL 1.0.15 — បន្ថែម Hysteria 2 ពិតប្រាកដ (UDP/QUIC)៖ គាំទ្រ Server MKG UDP TEST ជាមួយ TLS SNI/PIN, obfs salamander និង bandwidth។ សូម Update APK ទៅ 1.0.15។",
     "premium_keys": [
         {
             "id": "0ee7e66883ec",

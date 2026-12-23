@@ -191,12 +191,12 @@
         }
     ],
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
-    "config_version": "11",
-    "update_notes": "MKG TUNNEL 1.0.6 — FastDNS 500 Mbps relay optimization + updated OVPN profiles in config.json.",
-    "updated_at": "2026-12-22T17:20:00+00:00",
-    "apk_version": "1.0.6",
-    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.6-final.apk",
-    "update_messages": "MKG TUNNEL 1.0.6 — FastDNS high-throughput relay: allocation-free packet path, 8MB UDP buffers, updated OVPN profiles (AES-128-GCM, no compression, clean certificates).",
+    "config_version": "12",
+    "update_notes": "MKG TUNNEL 1.0.7 — Premium key fixes: supports mkg://v3 keys from the Telegram bot (auto device) and Admin Panel (bound Device ID), while keeping mkg://v2 compatibility.",
+    "updated_at": "2026-12-23T01:07:19+00:00",
+    "apk_version": "1.0.7",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.7-final.apk",
+    "update_messages": "MKG TUNNEL 1.0.7 — Fix Premium key ពី Telegram bot (mkg://v3) និង Admin Panel. គាំទ្រ v2/v3, Device ID binding និង bot key ដែលមិនបាន pre-bind។",
     "premium_keys": [
         {
             "id": "0ee7e66883ec",

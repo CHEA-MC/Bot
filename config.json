@@ -221,11 +221,11 @@
         }
     ],
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
-    "config_version": "22",
-    "update_notes": "FastDNS fix: removed conflicting UDP DNAT redirect on TH and reverted the OpenVPN socket-buffer hook; FastDNS works again. Includes all UDP Tunnel / Hysteria / OpenVPN UDP features.",
-    "updated_at": "2026-12-23T14:21:56+00:00",
-    "apk_version": "1.0.17",
-    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.17-release.apk",
+    "config_version": "23",
+    "update_notes": "Mobile-data latency fix: longer DNS/TCP probe timeout, IPv4-first cached host resolution, and all-address fallback so servers show ms instead of Timeout on cellular data.",
+    "updated_at": "2026-12-23T14:43:09+00:00",
+    "apk_version": "1.0.18",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.18-release.apk",
     "update_messages": "MKG TUNNEL 1.0.16 — បន្ថែម OVPN (OpenVPN) ផ្ទាល់ និង UDP CUSTOM សម្រាប់ Smart SIM។ Server ពីរ: UDP CUSTOM + OVPN ដាក់ក្នុង App។ សូម Update APK ទៅ 1.0.16។",
     "premium_keys": [
         {

@@ -223,7 +223,7 @@
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
     "config_version": "25",
     "update_notes": "FastDNS certificates updated for new VPS: KH 36.37.133.233 · VN 171.244.44.253",
-    "updated_at": "2026-12-24T23:36:00+00:00",
+    "updated_at": "2026-12-24T23:41:09+00:00",
     "apk_version": "1.0.22",
     "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.22-release.apk",
     "update_messages": "MKG TUNNEL 1.0.22 — បន្ថែម Live Line Graph លើ World Map បង្ហាញ Downlink (ខៀវ) និង Uplink (លឿង) ដែលខ្សែរត់តាមល្បឿនបណ្តាញជាក់ស្តែងរៀងរាល់ 0.5 វិនាទី។ សូម Update APK ទៅ 1.0.22។",
@@ -795,7 +795,7 @@
             "enabled": true
         }
     ],
-    "windows_version": "1.0.10",
-    "update_windows": "https://mkg.khmer.qzz.io/download/MKG-TUNNEL-Setup-1.0.10.exe",
-    "windows_messages": "MKG TUNNEL Windows 1.0.10 â€” áž›áž»áž” Scrollbar áž…áŸáž‰áž–áž¸ UI áž“áž·áž„áž€áŸ‚áž¢áž€áŸ’ážŸážšážáŸ’áž˜áŸ‚ážšáž“áŸ…ážŸáž›áŸ‹áž›áž¾ HomeáŸ” ážŸáž¼áž˜ Update áž‘áŸ… 1.0.10áŸ”"
+    "windows_version": "1.0.11",
+    "update_windows": "https://mkg.khmer.qzz.io/download/MKG-TUNNEL-Setup-1.0.11.exe",
+    "windows_messages": "MKG TUNNEL Windows 1.0.11 â€” áž€áŸ‚áž”áž‰áŸ’áž áž¶ Crash Dialog SizeToContent áž“áž·áž„áž›áž»áž” Scrollbar áž…áŸáž‰áž–áž¸ UIáŸ” ážŸáž¼áž˜ Update áž‘áŸ… 1.0.11áŸ”"
 }

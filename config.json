@@ -223,10 +223,10 @@
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
     "config_version": "25",
     "update_notes": "FastDNS certificates updated for new VPS: KH 36.37.133.233 · VN 171.244.44.253",
-    "updated_at": "2026-12-24T15:12:03+00:00",
-    "apk_version": "1.0.20",
-    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.20-release.apk",
-    "update_messages": "MKG TUNNEL 1.0.20 — ដាក់អក្សរ Mekong Technology ត្រឡប់មកវិញ និងលុបឈ្មោះ Server ចេញពីកណ្ដាល World Map។ សូម Update APK ទៅ 1.0.20។",
+    "updated_at": "2026-12-24T15:31:52+00:00",
+    "apk_version": "1.0.21",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.21-release.apk",
+    "update_messages": "MKG TUNNEL 1.0.21 — លុបទង់ជាតិ និងឈ្មោះប្រទេសចេញពី World Map ដោយទុកតែ World Map ឱ្យចុចជ្រើស Server បានដដែល។ សូម Update APK ទៅ 1.0.21។",
     "premium_keys": [
         {
             "id": "0ee7e66883ec",

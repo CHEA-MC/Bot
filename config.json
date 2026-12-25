@@ -5,7 +5,7 @@
   "servers": [
     {
       "id": "V1",
-      "name": "⚡ 𝟏 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+      "name": "SMART AXIATA CO., LTD (SMART-AXIATA)",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "fastdns",
@@ -21,7 +21,7 @@
     },
     {
       "id": "server-2",
-      "name": "⚡ 𝟐 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+      "name": "SMART AXIATA CO., LTD (SMART-AXIATA)",
       "country": "Cambodia 🇰🇭",
       "country_code": "",
       "protocol": "fastdns",
@@ -37,7 +37,7 @@
     },
     {
       "id": "server-3",
-      "name": "⚡ 𝟑 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+      "name": "SMART AXIATA CO., LTD (SMART-AXIATA)",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "fastdns",
@@ -53,7 +53,7 @@
     },
     {
       "id": "server-4",
-      "name": "⚡ 𝟒 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+      "name": "SMART AXIATA CO., LTD (SMART-AXIATA)",
       "country": "Vietnam 🇻🇳",
       "country_code": "VN",
       "protocol": "fastdns",
@@ -149,7 +149,7 @@
     },
     {
       "id": "server-10",
-      "name": "⚡ 𝟓 𝐒𝐌𝐀𝐑𝐓 𝐅𝐑𝐄𝐄 - 𝐌𝐊𝐆 🔥",
+      "name": "SMART AXIATA CO., LTD (SMART-AXIATA)",
       "country": "Unknown",
       "country_code": "",
       "protocol": "fastdns",

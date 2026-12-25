@@ -190,6 +190,66 @@
         "network": "ws",
         "path": "/"
       }
+    },
+    {
+      "id": "server-12",
+      "name": "SINGAPORE WARP TOP SPEED",
+      "country": "CAMBODIA FREE NET NPC ⚡",
+      "country_code": "",
+      "protocol": "vless",
+      "address": "104.18.36.89",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "925102a6-785c-0a58-5a35-2cab00000000",
+        "security": "tls",
+        "network": "ws",
+        "path": "/SG",
+        "host": "shield-shield-665.sara-rah-ma0011.workers.dev",
+        "sni": "shield-shield-665.sara-rah-ma0011.workers.dev",
+        "fingerprint": "chrome"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/11654/11654477.png"
+    },
+    {
+      "id": "server-13",
+      "name": "SINGAPORE WARP TOP SPEED",
+      "country": "CAMBODIA FREE NET NPC ⚡",
+      "country_code": "",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "6e74e84f-2565-4cba-93f3-e87d4d283616",
+        "security": "tls",
+        "network": "ws",
+        "path": "/6e74e84f-2565-4cba-93f3-e87d4d283616",
+        "host": "fati-d5b.pages.dev",
+        "sni": "fati-d5b.pages.dev",
+        "fingerprint": "chrome"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/11654/11654477.png"
+    },
+    {
+      "id": "server-14",
+      "name": "SINGAPORE WARP TOP SPEED",
+      "country": "CAMBODIA FREE NET NPC ⚡",
+      "country_code": "",
+      "protocol": "vless",
+      "address": "104.18.36.89",
+      "port": 443,
+      "tier": "free",
+      "config": {
+        "uuid": "b803113e-5234-4a52-beb7-0e1b95f13841",
+        "security": "tls",
+        "network": "ws",
+        "path": "/SG",
+        "host": "tes.wrkr-336.workers.dev",
+        "sni": "tes.wrkr-336.workers.dev",
+        "fingerprint": "chrome"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/11654/11654477.png"
     }
   ],
   "networks": [

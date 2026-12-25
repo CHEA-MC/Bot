@@ -70,7 +70,7 @@
     {
       "id": "server-5",
       "name": "PHNOM PENH VIETTEL SPEED",
-      "country": "CAMBODIA FREE NET NPC",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "KH",
       "protocol": "vless",
       "address": "kh.khmer.qzz.io",
@@ -89,8 +89,8 @@
     },
     {
       "id": "server-6",
-      "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇹🇭",
-      "country": "Thailand 🇹🇭",
+      "name": "SINGAPORE ORACLE CORPORATION SPEED",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "TH",
       "protocol": "vless",
       "address": "th.khmer.qzz.io",
@@ -105,12 +105,12 @@
         "host": "th.khmer.qzz.io",
         "sni": "th.khmer.qzz.io"
       },
-      "icon": "https://cdn-icons-png.flaticon.com/512/323/323281.png"
+      "icon": "https://cdn-icons-png.flaticon.com/512/11654/11654477.png"
     },
     {
       "id": "server-7",
-      "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇸🇬",
-      "country": "Singapore 🇸🇬",
+      "name": "SINGAPORE ORACLE CORPORATION SPEED",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "SG",
       "protocol": "vless",
       "address": "sg.khmer.qzz.io",
@@ -129,8 +129,8 @@
     },
     {
       "id": "server-8",
-      "name": "𝐌𝐊𝐆 𝐍𝐏𝐂 𝐃𝐀𝐓𝐀 🇻🇳",
-      "country": "Vietnam 🇻🇳",
+      "name": "HANOI VIETTEL CORPORATION SPEED",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "VN",
       "protocol": "vless",
       "address": "vn.khmer.qzz.io",

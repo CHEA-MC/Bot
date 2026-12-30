@@ -201,12 +201,12 @@
       "port": 443,
       "tier": "premium",
       "config": {
-        "uuid": "925102a6-785c-0a58-5a35-2cab00000000",
+        "uuid": "50414e45-4c5f-5a45-5553-65149dd85ea1",
         "security": "tls",
         "network": "ws",
-        "path": "/SG",
-        "host": "shield-shield-665.sara-rah-ma0011.workers.dev",
-        "sni": "shield-shield-665.sara-rah-ma0011.workers.dev",
+        "path": "/stream/PANEL_ZEUS/65149dd85ea1",
+        "host": "7ezuige1u00s.apsarabot3.workers.dev",
+        "sni": "7ezuige1u00s.apsarabot3.workers.dev",
         "fingerprint": "chrome"
       },
       "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZwpR6B3bcXh0_6sGz7mS-658k8mz4d4Xl-cFbf9FgMA&s=10"
@@ -241,12 +241,12 @@
       "port": 443,
       "tier": "premium",
       "config": {
-        "uuid": "b803113e-5234-4a52-beb7-0e1b95f13841",
+        "uuid": "50414e45-4c5f-5a45-5553-6da1dc26aa78",
         "security": "tls",
         "network": "ws",
-        "path": "/SG",
-        "host": "tes.wrkr-336.workers.dev",
-        "sni": "tes.wrkr-336.workers.dev",
+        "path": "/stream/PANEL_ZEUS/6da1dc26aa78\"",
+        "host": "9yz3cyevukas.sokc7618.workers.dev",
+        "sni": "9yz3cyevukas.sokc7618.workers.dev",
         "fingerprint": "chrome"
       },
       "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4TnscJoHlbt0VT9gVuFZqKYDYhP2ETWzfhg0-QF9Ljg&s=10"
@@ -261,12 +261,12 @@
       "port": 443,
       "tier": "premium",
       "config": {
-        "uuid": "50414e45-4c5f-5a45-5553-b0351bd8e331",
+        "uuid": "50414e45-4c5f-5a45-5553-1ecf612aa9c3",
         "security": "tls",
         "network": "ws",
-        "path": "/stream/PANEL_ZEUS/b0351bd8e331",
-        "host": "mdzd1beyuf0s.pages.dev",
-        "sni": "mdzd1beyuf0s.pages.dev"
+        "path": "/stream/PANEL_ZEUS/1ecf612aa9c3",
+        "host": "xrzdsxemum8s.u8z98tebu0ps.workers.dev",
+        "sni": "xrzdsxemum8s.u8z98tebu0ps.workers.dev"
       },
       "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVqC4dAWCOJKfhfByB-8Ux5hx3Nk6DqMnSu5oTibbMDg&s=10"
     },

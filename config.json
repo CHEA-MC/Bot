@@ -233,7 +233,7 @@
     },
     {
       "id": "server-14",
-      "name": "🇩🇪 DE",
+      "name": "germany",
       "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "",
       "protocol": "vless",
@@ -249,31 +249,32 @@
         "sni": "mkg-worker-168.govkh.workers.dev",
         "fingerprint": "chrome"
       },
-      "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4TnscJoHlbt0VT9gVuFZqKYDYhP2ETWzfhg0-QF9Ljg&s=10"
+      "icon": "https://upload.wikimedia.org/wikipedia/en/b/ba/Flag_of_Germany.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     {
       "id": "server-15",
-      "name": "INODO TURBO TOP SPEED",
-      "country": "Unknown",
+      "name": "INDO",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "",
       "protocol": "vless",
-      "address": "172.64.151.167",
+      "address": "ggghhgcdf.thlangeun.workers.dev",
       "port": 443,
       "tier": "premium",
       "config": {
-        "uuid": "50414e45-4c5f-5a45-5553-1ecf612aa9c3",
+        "uuid": "3e224a37-79b9-4cfc-9dce-74ecad0b4253",
         "security": "tls",
         "network": "ws",
-        "path": "/stream/PANEL_ZEUS/1ecf612aa9c3",
-        "host": "xrzdsxemum8s.u8z98tebu0ps.workers.dev",
-        "sni": "xrzdsxemum8s.u8z98tebu0ps.workers.dev"
+        "path": "/stream/MKG",
+        "host": "ggghhgcdf.thlangeun.workers.dev",
+        "sni": "ggghhgcdf.thlangeun.workers.dev",
+        "fingerprint": "chrome"
       },
       "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVqC4dAWCOJKfhfByB-8Ux5hx3Nk6DqMnSu5oTibbMDg&s=10"
     },
     {
       "id": "server-16",
-      "name": "🇯🇵 hfdsjsjsnhaba",
-      "country": "Unknown",
+      "name": "JAPAN",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "",
       "protocol": "vless",
       "address": "hfdsjsjsnhaba.a5ziybezuyys.workers.dev",
@@ -292,8 +293,8 @@
     },
     {
       "id": "server-17",
-      "name": "🇺🇸 tttttt",
-      "country": "Unknown",
+      "name": "USA",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "",
       "protocol": "vless",
       "address": "tttttt.u8z98tebu0ps.workers.dev",
@@ -307,12 +308,13 @@
         "host": "tttttt.u8z98tebu0ps.workers.dev",
         "sni": "tttttt.u8z98tebu0ps.workers.dev",
         "fingerprint": "chrome"
-      }
+      },
+      "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/250px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
     },
     {
       "id": "server-18",
-      "name": "🇰🇷 hfdc8659",
-      "country": "Unknown",
+      "name": "korea",
+      "country": "CAMBODIA FREE NET NPC ⚡",
       "country_code": "",
       "protocol": "vless",
       "address": "hfdc8659.thlangeun.workers.dev",
@@ -326,7 +328,8 @@
         "host": "hfdc8659.thlangeun.workers.dev",
         "sni": "hfdc8659.thlangeun.workers.dev",
         "fingerprint": "chrome"
-      }
+      },
+      "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/250px-Flag_of_South_Korea.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
     }
   ],
   "networks": [

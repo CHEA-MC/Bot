@@ -342,12 +342,12 @@
         }
     ],
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
-    "config_version": "35",
-    "update_notes": "MKG TUNNEL 1.0.28 — UDP Tunnel ប្រើ Protocol ZiVPN/Hysteria v1 ដូច Demo (server: 20000-50000, obfs/auth_str, ca, resolver, hop_interval, recv_window_conn, recv_window, socks5.listen 127.0.0.1:1080)។ Server ដំណើរការ Hysteria v1 លើ UDP 36712 ជាមួយ Port Hopping 20000-50000 និង OpenVPN Fallback។",
-    "updated_at": "2027-01-02T15:04:14+00:00",
-    "apk_version": "1.0.28",
-    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.28-release.apk",
-    "update_messages": "MKG TUNNEL 1.0.28 — UDP Tunnel ដំណើរការជាមួយ Protocol ZiVPN/Hysteria v1 ដូច Demo (Port 20000-50000, Obfs/Auth, Resolver, Hop Interval, SOCKS5 1080)។ សូម Update App ទៅ 1.0.28។",
+    "config_version": "36",
+    "update_notes": "MKG TUNNEL 1.0.29 — UDP Tunnel ដំណើរការជាមួយ Protocol ZiVPN/Hysteria v1 ពិតប្រាកដដូច Demo (server 20000-50000, obfs/auth_str, ca, resolver, hop_interval, recv_window_conn, recv_window, socks5 127.0.0.1:1080) ជាមួយ Server Hysteria v1 លើ UDP 36712 និង Port Hopping ដែលបានសាកល្បងជោគជ័យ។",
+    "updated_at": "2027-01-02T16:18:13+00:00",
+    "apk_version": "1.0.29",
+    "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.29-release.apk",
+    "update_messages": "MKG TUNNEL 1.0.29 — ជួសជុល UDP Tunnel ឱ្យប្រើ Protocol ZiVPN/Hysteria v1 ដូច Demo ពេញលេញ (Port 20000-50000, Obfs/Auth, Resolver, Hop Interval, SOCKS5 1080) និង Port Hopping ដំណើរការត្រឹមត្រូវ។ សូម Update App ទៅ 1.0.29។",
     "premium_keys": [
         {
             "id": "0ee7e66883ec",

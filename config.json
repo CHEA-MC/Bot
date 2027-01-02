@@ -329,12 +329,12 @@
         }
     ],
     "khrq-key": "sk_f1c030816517c0959167e4127108e228aaadd269906d3928",
-    "config_version": "32",
-    "update_notes": "UDP Custom + OVPN៖ Port 1-65535 (ចាប់ផ្តើមសាក 443 → 80 → 8080 → 8443 → 5228 → 3478 → 4500 → 1701 → 500 → 123 → 36712 រួចទើបរត់ពេញ 1-65535) ហើយ Lock Port ដែលឆ្លើយតបដើម្បីភ្ជាប់លឿនលើ SIM អស់ data ដូច HTTP Custom។ Server បើក UDP 443 ឱ្យ UDP Custom ហើយការពារ OVPN/DNS ដដែល។",
-    "updated_at": "2027-01-02T13:24:44+00:00",
+    "config_version": "33",
+    "update_notes": "UDP Custom + OVPN រួមជា Protocol តែមួយ (udp_ovpn)៖ IP, Port 1-65535, Username, Password និង OVPN Config ក្នុង Node តែមួយដូច FastDNS។ សាក UDP Custom មុន (ចាប់ផ្តើម 443 → 80 → 8080 → 8443 → 5228 → 3478 → 4500 → 1701 → 500 → 123 → 36712 រួច 1-65535) ហើយ Lock Port ដែលឆ្លើយតប រួច Fallback ទៅ OVPN បើចាំបាច់។",
+    "updated_at": "2027-01-02T13:52:59+00:00",
     "apk_version": "1.0.26",
     "update_apk": "https://mkg.khmer.qzz.io/download/MKG-1.0.26-release.apk",
-    "update_messages": "MKG TUNNEL 1.0.26 — UDP Custom សាក Port 1-65535 ដូច HTTP Custom (ចាប់ផ្តើមពី 443) សម្រាប់ SIM អស់ data។ សូម Update App។",
+    "update_messages": "MKG TUNNEL 1.0.26 — Config Version 33 ត្រឹមត្រូវរួចរាល់។ UDP Custom + OVPN ជា Node តែមួយ, Port 1-65535 ដូច HTTP Custom។ សូម Refresh Config ។",
     "premium_keys": [
         {
             "id": "0ee7e66883ec",
